@@ -32,7 +32,3 @@ To regenerate the distance analysis and figures from the included document table
 ```
 
 For a full rebuild, follow [the script dependency table](agent.md#runtime-and-analysis-order). Run in a working copy because scripts overwrite exports. CSV and corpus text files retain their original bytes for reproducibility. Published tables and narrative reports may need separate updates when the data change.
-
-## Data use
-
-The corpus contains third-party software documentation. Keep this research repository private unless redistribution rights for the source materials and research notes have been confirmed.
