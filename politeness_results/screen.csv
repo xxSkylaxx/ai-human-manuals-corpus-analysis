@@ -1,0 +1,51 @@
+﻿ID,Pair_ID,Software,Task,Author,Offset,Node,Left,Right,Included
+A005,P005,Inkscape,Installation,AI,941,welcome,"e installer file.
+Double-click the installer to launch the setup wizard.
+On the "," screen, click Next.
+Leave the installation path unchanged if you wish to use the default location, ",0
+A005,P005,Inkscape,Installation,AI,1007,if you wish,"izard.
+On the welcome screen, click Next.
+Leave the installation path unchanged "," to use the default location, then click Next.
+Click Install to begin the installation.
+Wait for the",0
+A006,P006,Audacity,Configuration and Setting,AI,809,you may,"r recording music.
+Set the sample rate to 48,000 Hz. If you encounter problems, "," reduce it to 44,100 Hz.
+Set the default sample format to 32-bit float. Alternatively, select 24-bit",0
+A007,P007,Blender,Configuration and Setting,AI,3508,Consider,"g a mouse.
+Navigation
+The Navigation tab controls viewport navigation behavior.
+", disabling Auto Perspective if automatic changes to the viewport perspective interfere with your wor,0
+A018,P018,Zotero,Troubleshooting,AI,434,You may,"torage location, such as a USB drive, an external hard drive, or cloud storage. "," create a folder named Zotero Backup to store your backup files.
+Open Zotero.
+Open the Preferences w",0
+A020,P020,GIMP,Troubleshooting,AI,2600,you may," projects.
+If an export warning appears when exporting to one of these formats, "," need to flatten the image or merge the visible layers before attempting to export again.
+Reinstall ",0
+H002,P002,Reaper,Installation,Human,1260,if you wish,"s. When prompted, click on Close to close the Install program. You will beasked "," to run the program now: in this case, choose No.8. Follow any other on-screen instructions",0
+H004,P004,Zotero,Installation,Human,1436,You may,"he grid icon (“Show Applications”), from which you can drag it to the launcher.
+"," need to re-run set_launcher_icon after certain Zotero updates. If something isn't working, it may h",0
+H004,P004,Zotero,Installation,Human,2835,let us know,"e sure Zotero is compatible with your system.
+If something still isn't working, ", in the Zotero Forums.,0
+H007,P007,Blender,Configuration and Setting,Human,1274,If you wish," of accidentally auto-saving over the preferences you have manually configured.
+"," to save these as your preferences, run Save Preferences manually.
+Note
+This only resets the prefere",0
+H008,P008,Reaper,Configuration and Setting,Human,835,you might,WaveOut will usually give better performance than will theDirect Sound setting: , need to set WASAPI to Exclusive mode.Enable Inputs This option needs to be turned on (ticked) if yo,0
+H008,P008,Reaper,Configuration and Setting,Human,939,if you wish,SAPI to Exclusive mode.Enable Inputs This option needs to be turned on (ticked) ," to use REAPER for recording.Input Range If your device has multiple inputs (up to 512), specify the",0
+H008,P008,Reaper,Configuration and Setting,Human,1466,if you wish," will direct output to a single pair of outputs,but you can use the others also ",.Request samplerate/block sizeTick these to set sample rate and block size for your audio device her,0
+H008,P008,Reaper,Configuration and Setting,Human,1622,if you wish,"lock size for your audio device here (generallypreferred), or leave these blank "," to use your sound card's own controlsoftware to set these. If unsure, start with 44100 and 512.ASIO",0
+H009,P009,GIMP,Configuration and Setting,Human,339,If you prefer," Preferences, then go to the Interface section; Language can be set at the top.
+"," to change language by setting environment variables, you can use:
+Under Linux
+In LINUX: in console ",0
+H010,P010,OBS Studio,Configuration and Setting,Human,435,Welcome,"nes as you want, and name them to easily distinguish between them. For example: ",", Desktop, Game, Break, End. The arrow buttons can be used to change the order. As an important note",0
+H012,P012,Reaper,Feature Operation,Human,4223,perhaps,", then select the MIDI device, then thechannel selection (e.g. for four tracks, ", channels 1 to 4).,0
+H013,P013,VS Code,Feature Operation,Human,3037,you could,"n provide hints about what code you expect by using code comments. For example, "," specify a type of algorithm or concept to use (for example, ""use recursion"" or ""use a singleton pat",0
+H016,P016,VS Code,Troubleshooting,Human,8836,welcome,"detects a repository in a parent folder, use the notification or Source Control "," view to open it. To always open repositories in parent folders, set the
+git.openRepositoryInParentF",0
+H017,P017,Audacity,Troubleshooting,Human,883,possibly,".
+These messages can suggest a problem with the drivers of the sound device, or ", that you are asking the device to do something it cannot do. For example you will see this error if,0
+H018,P018,Zotero,Troubleshooting,Human,370,possibly,"ly store the most recent version of your libraries, and it takes just a single (", automatic) sync to change the server copy (though some inadvertent changes can be restored from Zot,0
+H018,P018,Zotero,Troubleshooting,Human,1483,you might,"ded in a backup. Zotero Storage provides reliable storage of uploaded files, so "," choose to exclude the storage folder from your backup, but if you'd like a local backup of attachme",0
+H018,P018,Zotero,Troubleshooting,Human,1552,if you'd like," files, so you might choose to exclude the storage folder from your backup, but "," a local backup of attachments as well, you would need to use “download files at sync time” on one c",0
+H018,P018,Zotero,Troubleshooting,Human,1609,would," from your backup, but if you'd like a local backup of attachments as well, you ", need to use “download files at sync time” on one computer and make a backup of the data directory f,0

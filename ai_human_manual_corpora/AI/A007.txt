@@ -1,0 +1,98 @@
+Configuring Blender Preferences
+Blender provides a range of preferences that allow you to customize its interface, navigation, rendering devices, and file management settings according to your workflow.
+
+To access these settings, select Edit > Preferences. The available preference categories are displayed on the left side of the Preferences window.
+Interface
+The Interface tab contains settings related to the appearance and usability of Blender.
+- Resolution Scale: Adjust the interface scale to improve readability, particularly when using a high-resolution display such as a 4K monitor.
+- Splash Screen: Enable or disable the splash screen displayed when Blender starts.
+- Tooltips: Manage the display of tooltips.
+- Language: Select the interface language. English is recommended because it helps users recognize the relationship between keyboard shortcuts and their associated functions.
+Viewport
+The Viewport tab allows you to configure viewport display and quality settings. The default settings are suitable for general use and can be retained unless specific adjustments are required.
+Lights
+The Lights tab provides settings for lighting in the 3D Viewport.
+- Studio Lights: Manage the lighting used to display objects in the viewport.
+- MatCaps: Manage image-based lighting setups used to visualize objects. Blender provides several MatCaps by default, and additional ones can be imported.
+- HDRIs: Manage environment lighting used to visualize the lighting and volume of objects. Additional HDRIs can be imported if required.
+Editing and Animation
+The Editing and Animation tabs contain settings related to editing and animation behavior. For general use, these settings can remain at their default values.
+Extensions and Add-ons
+Extensions provide additional functionality and customization options, including add-ons and themes.
+
+To download and install an extension directly from Blender:
+1. Open the Extensions tab in Preferences.
+2. Select Allow Online Access.
+3. Browse or search for the desired extension.
+4. Install the extension.
+Alternatively, you can browse available extensions on the Blender website.
+
+The Add-ons tab provides access to add-ons available in Blender. Additional add-ons can be obtained through Extensions.
+
+For example, the Screencast Keys add-on displays keyboard inputs on the screen, allowing users to visualize the shortcuts being used.
+Themes
+The Themes tab allows you to customize the appearance of Blender. The default themes include Blender Dark and Blender Light.
+
+Additional themes can be downloaded through Extensions. After installing a theme, you can use it or return to one of the default themes.
+Input
+The Input tab contains settings for input devices, including keyboards, mice, and graphics tablets.
+Emulate Numpad
+Blender uses the numeric keypad for many viewport shortcuts. If your keyboard does not have a numeric keypad, enable Emulate Numpad. This allows the number keys above the letter keys to function as numeric keypad keys.
+
+A keyboard with a dedicated numeric keypad is recommended for 3D work.
+Emulate 3 Button Mouse
+The middle mouse button is used to navigate around objects in the 3D Viewport.
+
+If your mouse does not have a middle button, enable Emulate 3 Button Mouse. You can then use Alt + left mouse button to perform the corresponding navigation actions.
+Graphics Tablet
+A graphics tablet can be used for tasks such as sculpting and texturing. These tasks can also be performed using a mouse.
+Navigation
+The Navigation tab controls viewport navigation behavior.
+
+Consider disabling Auto Perspective if automatic changes to the viewport perspective interfere with your workflow, particularly when working in non-perspective views.
+
+Other navigation settings can remain at their default values.
+Keymap
+The Keymap tab contains Blender's keyboard shortcut settings.
+
+You can modify the default shortcuts according to your preferences. Customizing shortcuts may be particularly useful if you have previous experience with other software and prefer a different shortcut configuration.
+System
+The System tab allows you to configure hardware-related settings, including the devices used for Cycles rendering.
+
+To configure rendering devices:
+1. Open the System tab.
+2. Locate Cycles Render Devices.
+3. Select the option corresponding to your graphics hardware. Options are available for NVIDIA, AMD, and Intel GPUs.
+4. Select the GPU you want to use for rendering.
+Using only the GPU is recommended as an initial configuration. You can also enable the CPU and compare rendering performance to determine whether using both devices improves rendering speed.
+Save & Load
+The Save & Load tab contains settings for file versioning and automatic saving.
+
+Blender can automatically save your work at regular intervals. An autosave interval of two minutes is suitable for general use.
+
+Save newly created projects to a folder before continuing your work. Leaving a project unsaved may make recovery more difficult if Blender encounters a problem.
+File Paths
+The File Paths tab allows you to configure locations for resources and output files, including fonts, textures, sounds, and rendered output.
+
+If you have an existing texture library on your computer, you can specify its folder in Preferences.
+External Applications
+Blender can be configured to work with external image and text editors.
+
+To configure and use an external image editor on Windows:
+1. Locate the image editor setting for external applications.
+2. Specify the executable file of your preferred image editor, such as Adobe Photoshop.
+3. Open or create an image in Blender.
+4. Select Edit Externally to open the image in the configured application.
+5. Modify and save the image in the external editor.
+6. Return to Blender and reload the image to apply the changes.
+An external text editor can also be configured for scripting tasks.
+Saving Preferences
+After completing the configuration, select Save Preferences to preserve your changes. Explicitly saving preferences is recommended to prevent configuration changes from being lost if Blender crashes.
+Configuring the Startup File
+Viewport shading settings and scene contents belong to the current file rather than Blender's application preferences. To use these settings whenever Blender starts, configure the startup file.
+1. Adjust the viewport shading settings as desired.
+2. Select a MatCap if required.
+3. Enable Cavity to improve the visibility of object edges and surface details.
+4. Arrange the scene and its objects according to your preferred starting configuration.
+5. Select File > Defaults > Save Startup File.
+Blender will subsequently open with the saved scene, viewport settings, and object configuration. The startup file may contain an empty scene or objects that you frequently use.

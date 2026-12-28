@@ -1,0 +1,39 @@
+Troubleshooting Git Not Found in VS Code
+If Visual Studio Code does not recognize Git commands, verify that Git is installed on your computer and that the required directories are included in the Windows PATH environment variable.
+1. Verify Git Installation
+If Git is not already installed on your computer:
+1. Search for "Git download" in your web browser.
+2. Open the official Git website.
+3. Download and install Git.
+2. Locate the Git Installation Directory
+1. Open File Explorer.
+2. Navigate to the C: drive.
+3. Open the Program Files folder.
+4. Open the Git folder.
+5. Open the cmd folder.
+6. Click the address bar at the top of File Explorer and copy the entire directory path.
+3. Configure the PATH Environment Variable
+1. Open the Windows Start menu.
+2. Search for "environment".
+3. Select Edit the system environment variables.
+4. Click Environment Variables at the bottom of the window.
+5. Select Path and click Edit.
+6. Click New and paste the directory path copied in the previous section.
+7. Click New again and paste the same directory path.
+8. Replace cmd at the end of the second path with bin.
+The two directory entries should be:
+C:\Program Files\Git\cmd
+C:\Program Files\Git\bin
+
+
+9. Click OK to confirm the changes.
+10. Click OK again.
+11. Restart your computer.
+4. Verify Git Availability in VS Code
+After restarting your computer:
+1. Open Visual Studio Code.
+2. Open the terminal window.
+3. Enter the following command:
+   git --version
+4. Press Enter.
+If the terminal displays the installed Git version, Git has been successfully configured and is recognized by Visual Studio Code.

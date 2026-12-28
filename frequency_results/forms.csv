@@ -1,0 +1,2075 @@
+﻿Form,Zipf,AI,Human,AI_docs,Human_docs,IDs
+able,5.43,0,3,0,2,H012 H013
+about,6.4,0,2,0,2,H002 H005
+above,5.2,1,2,1,2,A010 H004 H012
+abrupt,3.38,1,0,1,0,A015
+absolute,4.54,0,1,0,1,H004
+absolutely,4.98,0,2,0,1,H019
+accept,4.85,6,10,2,3,A003 A013 H002 H013 H016
+accepted,4.67,0,1,0,1,H013
+accepting,4.18,0,2,0,1,H013
+access,5.05,12,11,6,5,A004 A007 A011 A013 A019 A020 H003 H008 H010 H013 H016
+accessed,3.89,0,2,0,1,H006
+accessing,3.48,1,1,1,1,A017 H006
+accidental,3.82,1,0,1,0,A010
+accidentally,4.22,1,1,1,1,A010 H007
+accomplish,4.05,1,0,1,0,A013
+according,5.28,10,2,4,2,A006 A007 A010 A012 H009 H019
+account,5.21,4,6,2,2,A004 A019 H003 H016
+accurate,4.57,0,1,0,1,H011
+action,5.25,0,3,0,2,H012 H016
+actions,4.82,5,2,4,1,A007 A012 A013 A019 H016
+activate,3.76,5,0,2,0,A002 A015
+activated,4.01,0,1,0,1,H015
+activating,3.26,1,0,1,0,A002
+activation,3.83,1,0,1,0,A002
+active,4.93,1,2,1,2,A013 H011 H013
+actively,4.23,1,0,1,0,A017
+add,5.09,25,17,8,8,A004 A006 A007 A010 A011 A012 A015 A020 H004 H007 H009 H010 H013 H014 H016 H019
+added,5.16,3,1,2,1,A005 A010 H019
+adding,4.67,9,4,5,2,A006 A010 A011 A012 A015 H013 H016
+addition,5.01,0,1,0,1,H014
+additional,4.98,22,2,10,1,A003 A005 A006 A007 A011 A012 A013 A015 A018 A019 H019
+additions,3.8,1,0,1,0,A013
+address,4.91,2,0,2,0,A012 A016
+adds,4.38,3,4,2,2,A010 A011 H011 H016
+adjacent,4.12,1,1,1,1,A011 H011
+adjust,4.07,21,4,6,3,A006 A007 A010 A011 A012 A015 H011 H013 H020
+adjusted,4.11,3,0,1,0,A011
+adjusting,3.71,3,1,2,1,A011 A015 H012
+adjustments,3.82,1,0,1,0,A007
+adjusts,3.03,0,1,0,1,H011
+administrator,4.07,0,6,0,3,H001 H003 H016
+advantage,4.78,0,1,0,1,H011
+affect,4.59,0,2,0,2,H007 H016
+affected,4.64,2,0,1,0,A019
+affects,4.16,1,0,1,0,A019
+afterward,3.83,2,0,1,0,A012
+again,5.7,9,5,3,3,A016 A017 A020 H012 H013 H016
+agent,4.81,0,3,0,2,H013 H016
+agents,4.55,0,3,0,1,H013
+agree,4.97,0,2,0,2,H002 H016
+agreement,4.88,2,0,2,0,A002 A003
+ahead,5.01,0,1,0,1,H008
+algorithm,4.02,0,1,0,1,H011
+align,3.63,1,2,1,1,A012 H010
+aligned,3.8,1,1,1,1,A011 H011
+alignment,3.78,1,0,1,0,A011
+aligns,2.88,2,0,1,0,A012
+all,6.52,0,1,0,1,H018
+allow,5.01,4,1,2,1,A007 A020 H014
+allowance,3.85,0,1,0,1,H013
+allowed,5.03,1,1,1,1,A020 H016
+allowing,4.62,2,4,2,4,A007 A018 H008 H011 H012 H014
+allows,4.67,21,6,12,4,A004 A006 A007 A009 A010 A011 A012 A013 A014 A015 A017 A019 H007 H012 H015 H019
+alone,5.16,1,1,1,1,A012 H005
+alpha,4.25,3,0,1,0,A015
+already,5.55,5,6,4,3,A010 A013 A016 A019 H003 H013 H016
+also,6.19,19,23,9,13,A003 A004 A006 A007 A011 A012 A013 A015 A019 H001 H002 H003 H004 H006 H008 H010 H011 H012 H013 H014 H015 H019
+alt,3.81,0,1,0,1,H010
+alter,4.05,0,1,0,1,H012
+altering,3.59,0,1,0,1,H011
+alternative,4.71,3,2,2,1,A006 A013 H013
+alternatively,3.81,9,4,5,2,A006 A007 A011 A015 A019 H001 H013
+alternatives,4.04,0,1,0,1,H013
+always,5.76,0,8,0,5,H004 H009 H013 H015 H016
+amount,5.13,0,1,0,1,H016
+analogous,3.36,0,1,0,1,H011
+analyze,3.84,0,1,0,1,H013
+andsave,,0,1,0,1,H012
+andshape,,0,1,0,1,H012
+angle,4.38,1,1,1,1,A015 H015
+angular,3.51,1,0,1,0,A011
+animated,4.07,0,1,0,1,H020
+animation,4.18,3,0,1,0,A007
+annual,4.94,1,0,1,0,A002
+anticipate,3.73,1,0,1,0,A013
+anywhere,4.71,1,0,1,0,A015
+api,3.68,0,1,0,1,H013
+apis,3.1,0,2,0,1,H013
+app,4.86,2,1,1,1,A020 H007
+appear,4.85,6,8,5,6,A002 A011 A012 A014 A020 H003 H004 H011 H013 H015 H016
+appearance,4.69,4,0,3,0,A006 A007 A015
+appears,4.84,3,3,2,2,A010 A020 H013 H016
+application,4.86,13,3,8,2,A003 A004 A005 A006 A007 A010 A017 A020 H003 H016
+applications,4.64,6,3,2,1,A007 A017 H004
+applied,4.67,2,2,2,1,A013 A015 H015
+applies,4.23,1,4,1,3,A012 H010 H013 H016
+apply,4.81,7,2,5,2,A006 A007 A009 A012 A015 H015 H016
+applying,4.24,1,0,1,0,A015
+approaches,4.25,0,2,0,2,H001 H013
+appropriate,4.67,11,1,7,1,A002 A006 A008 A010 A013 A017 A020 H013
+appropriately,3.74,1,0,1,0,A012
+approximate,3.64,0,1,0,1,H011
+approximates,2.38,0,1,0,1,H011
+apps,4.35,1,0,1,0,A020
+apt,3.69,0,1,0,1,H004
+architecture,4.42,1,6,1,2,A005 H001 H005
+architectureimposes,,0,1,0,1,H012
+architectures,3.02,0,2,0,2,H001 H005
+archive,3.98,0,3,0,1,H005
+archives,4.1,0,1,0,1,H003
+are,6.74,1,7,1,5,A006 H001 H002 H006 H010 H017
+area,5.46,6,3,4,3,A010 A012 A013 A015 H007 H009 H020
+areas,5.15,3,1,2,1,A013 A020 H020
+arm,4.73,2,2,1,1,A012 H012
+arms,4.82,0,2,0,1,H015
+arrange,4.0,2,0,2,0,A007 A010
+arranged,4.31,2,0,1,0,A010
+arranging,3.55,1,0,1,0,A010
+array,4.1,0,2,0,1,H013
+arrow,4.13,0,7,0,2,H010 H013
+arrows,3.8,0,1,0,1,H011
+article,5.09,0,1,0,1,H016
+as,6.77,2,6,2,4,A017 A019 H001 H010 H013 H018
+asimple,,0,1,0,1,H012
+ask,5.34,0,2,0,2,H013 H017
+asking,4.96,0,1,0,1,H017
+aspect,4.41,4,0,2,0,A010 A015
+assets,4.56,0,1,0,1,H011
+assign,3.66,2,6,1,3,A012 H012 H013 H015
+assigning,3.28,1,0,1,0,A015
+assigninputs,,0,1,0,1,H012
+assigns,3.23,0,1,0,1,H011
+assist,4.42,1,0,1,0,A019
+assistance,4.59,3,0,1,0,A013
+assists,4.03,1,0,1,0,A013
+associate,4.39,0,1,0,1,H001
+associated,4.89,1,2,1,2,A007 H010 H017
+association,5.01,0,2,0,1,H001
+assume,4.57,0,1,0,1,H005
+asymmetric,3.14,0,1,0,1,H011
+attach,3.75,0,4,0,1,H019
+attached,4.52,2,2,1,1,A019 H019
+attachedvia,,0,1,0,1,H012
+attaching,3.26,1,4,1,1,A019 H019
+attachment,3.88,0,1,0,1,H018
+attachments,3.38,1,1,1,1,A019 H018
+attempt,4.85,2,1,1,1,A019 H017
+attempting,4.27,1,0,1,0,A020
+attempts,4.5,1,0,1,0,A019
+audacity,3.27,2,3,1,2,A006 H006 H017
+audible,3.45,1,1,1,1,A012 H006
+audio,4.47,49,11,5,3,A002 A006 A008 A010 A017 H008 H012 H017
+authenticate,2.72,0,1,0,1,H016
+authentication,3.35,0,6,0,1,H016
+author,4.95,0,1,0,1,H016
+auto,4.48,0,3,0,2,H007 H013
+automated,3.91,0,1,0,1,H018
+automatic,4.36,2,5,1,4,A007 H011 H013 H016 H018
+automatically,4.52,8,9,7,8,A001 A003 A005 A007 A011 A013 A019 H001 H004 H009 H011 H014 H016 H018 H019
+autosave,1.59,1,0,1,0,A007
+availability,4.13,0,1,0,1,H005
+available,5.28,27,17,12,8,A002 A003 A004 A005 A006 A007 A008 A009 A011 A013 A015 A017 H001 H003 H004 H005 H007 H008 H010 H013
+avoid,4.87,0,4,0,3,H013 H016 H019
+aware,4.78,0,2,0,1,H020
+away,5.62,1,1,1,1,A011 H011
+axis,4.02,1,0,1,0,A011
+back,6.04,1,6,1,4,A011 H007 H012 H017 H018
+background,4.77,1,4,1,3,A020 H009 H016 H020
+backing,4.23,3,2,1,1,A018 H018
+backs,4.1,0,1,0,1,H018
+backup,4.21,7,10,1,2,A018 H007 H018
+backups,3.12,0,2,0,1,H018
+bad,5.53,0,1,0,1,H019
+balanced,4.18,1,0,1,0,A012
+bank,5.16,0,1,0,1,H012
+bar,4.94,5,3,4,2,A005 A012 A013 A016 H013 H015
+base,5.05,1,0,1,0,A019
+based,5.51,5,6,3,4,A007 A013 A014 H004 H007 H011 H013
+basic,4.89,3,1,3,1,A010 A011 A015 H019
+basis,4.81,0,1,0,1,H018
+bass,4.28,1,0,1,0,A012
+batch,3.91,0,1,0,1,H009
+bay,4.73,0,1,0,1,H012
+beasked,,0,1,0,1,H002
+begin,4.84,7,1,6,1,A001 A002 A003 A005 A006 A008 H006
+beginning,5.0,2,2,2,2,A006 A012 H015 H016
+behave,4.0,0,1,0,1,H013
+behaves,3.25,1,1,1,1,A011 H007
+behavior,4.69,2,5,1,2,A007 H006 H013
+behaviors,3.89,0,1,0,1,H006
+belong,4.38,1,0,1,0,A007
+belonging,4.05,1,0,1,0,A019
+below,5.05,2,6,2,4,A005 A020 H002 H011 H016 H019
+berecalled,,0,1,0,1,H012
+best,5.84,0,1,0,1,H019
+better,5.76,0,1,0,1,H008
+bevel,2.61,5,0,1,0,A011
+bibliographic,2.69,0,2,0,1,H014
+bibliographies,2.6,0,2,0,1,H014
+bibliography,3.82,4,10,1,1,A014 H014
+bigger,4.74,0,1,0,1,H013
+bit,5.37,4,3,2,2,A005 A006 H002 H005
+black,5.46,0,1,0,1,H020
+blank,4.14,0,1,0,1,H008
+blend,3.95,0,2,0,1,H001
+blender,3.43,0,1,0,1,H001
+block,4.88,1,3,1,2,A013 H008 H013
+blocked,4.31,1,0,1,0,A020
+blocks,4.43,0,2,0,1,H016
+blog,4.73,0,1,0,1,H014
+blue,5.13,0,3,0,2,H011 H015
+book,5.43,1,0,1,0,A014
+border,4.7,4,0,1,0,A010
+bottom,4.84,5,2,5,1,A014 A015 A016 A017 A020 H010
+boundaries,4.25,1,0,1,0,A015
+bounding,2.73,0,3,0,1,H010
+box,5.04,0,6,0,3,H006 H010 H016
+brainstorming,2.92,1,0,1,0,A013
+branch,4.58,0,13,0,1,H016
+break,5.18,0,1,0,1,H018
+breaking,4.74,0,1,0,1,H004
+browse,3.59,3,1,2,1,A007 A010 H003
+browser,3.89,11,4,7,4,A001 A003 A004 A005 A012 A016 A017 H004 H013 H014 H019
+bug,4.2,11,18,1,1,A019 H019
+bugs,4.04,2,2,1,1,A019 H019
+build,5.04,2,4,1,2,A019 H005 H019
+builds,3.95,0,1,0,1,H003
+built,5.07,0,4,0,4,H004 H011 H012 H013
+bulb,3.66,1,0,1,0,A013
+bundled,3.32,0,2,0,2,H005 H011
+bus,4.83,0,1,0,1,H008
+businesses,4.66,1,0,1,0,A002
+button,4.56,16,12,7,7,A003 A006 A007 A010 A011 A012 A015 H002 H007 H008 H009 H012 H013 H015
+buttons,3.98,0,3,0,2,H010 H013
+bypass,3.76,0,2,0,1,H016
+cables,3.87,1,0,1,0,A006
+calculation,3.76,0,1,0,1,H013
+call,5.51,1,0,1,0,A013
+called,5.59,1,0,1,0,A006
+calls,4.91,0,1,0,1,H013
+camera,4.87,6,0,1,0,A010
+cancel,4.18,0,1,0,1,H011
+canuse,,0,1,0,1,H012
+canvas,3.96,2,2,1,1,A015 H015
+capabilities,4.11,0,1,0,1,H013
+capture,4.42,9,4,1,2,A010 H010 H014
+capturing,3.76,1,0,1,0,A010
+card,5.04,3,9,2,3,A006 A019 H008 H010 H012
+carefully,4.46,0,1,0,1,H002
+case,5.55,0,5,0,4,H002 H012 H013 H019
+cases,5.04,0,1,0,1,H013
+catching,4.2,0,1,0,1,H013
+categories,4.31,1,1,1,1,A007 H007
+category,4.57,0,2,0,1,H016
+cause,5.35,3,3,1,3,A019 H011 H016 H020
+caused,4.88,1,1,1,1,A020 H019
+causes,4.63,1,1,1,1,A019 H016
+caution,3.97,0,2,0,1,H016
+cavity,3.61,1,0,1,0,A007
+center,5.19,1,3,1,3,A015 H010 H011 H014
+central,5.12,2,0,1,0,A015
+centre,4.95,0,1,0,1,H012
+certain,5.16,0,2,0,2,H004 H013
+challenging,4.27,0,1,0,1,H013
+change,5.54,14,33,6,8,A009 A010 A011 A012 A015 A017 H006 H007 H009 H010 H013 H015 H016 H018
+changed,5.07,0,3,0,3,H006 H011 H020
+changes,5.12,16,16,6,6,A007 A011 A012 A013 A016 A017 H003 H007 H013 H016 H018 H020
+changing,4.76,7,9,4,6,A009 A011 A013 A015 H006 H009 H010 H012 H013 H016
+channel,4.85,3,4,1,2,A015 H012 H016
+channels,4.38,3,6,2,3,A006 A012 H006 H012 H017
+chapter,4.65,0,3,0,2,H007 H012
+characters,4.88,1,0,1,0,A019
+chat,4.57,10,6,1,1,A013 H013
+check,5.31,13,22,4,7,A006 A017 A019 A020 H001 H003 H004 H005 H013 H016 H017
+checking,4.43,2,0,1,0,A019
+checklist,3.45,0,1,0,1,H012
+checks,4.31,0,3,0,3,H005 H013 H016
+choice,5.08,0,5,0,4,H004 H009 H011 H013
+choose,4.91,5,15,4,11,A005 A010 A011 A015 H001 H002 H003 H005 H010 H012 H013 H014 H016 H018 H020
+chooseoptions,,0,1,0,1,H008
+choosing,4.26,0,2,0,2,H001 H005
+chords,3.5,1,0,1,0,A012
+circle,4.55,2,3,1,2,A015 H011 H015
+circular,3.96,5,4,2,1,A011 A015 H015
+citation,3.82,3,3,1,1,A014 H014
+citations,3.57,1,6,1,2,A018 H014 H018
+claps,2.89,1,0,1,0,A012
+clarify,3.85,1,0,1,0,A019
+class,5.36,0,4,0,1,H013
+clean,4.97,2,0,1,0,A020
+clear,5.25,2,4,1,2,A019 H013 H019
+clearly,4.92,0,2,0,1,H019
+clears,3.56,0,1,0,1,H007
+click,4.82,89,22,15,8,A001 A003 A004 A005 A006 A009 A010 A011 A012 A013 A014 A015 A016 A017 A018 H001 H002 H004 H009 H010 H012 H014 H015
+clicked,3.56,1,0,1,0,A011
+clicking,3.91,7,2,4,2,A003 A012 A014 A015 H001 H008
+client,4.54,1,0,1,0,A019
+clipboard,2.89,1,2,1,1,A019 H014
+clone,3.68,0,2,0,2,H003 H016
+close,5.36,6,4,6,3,A005 A006 A009 A011 A017 A018 H002 H005 H018
+closed,4.9,2,0,2,0,A011 A018
+cloud,4.46,1,0,1,0,A018
+cmd,2.78,2,0,1,0,A016
+code,5.08,11,31,2,3,A013 A015 H003 H013 H017
+coding,3.81,5,1,1,1,A013 H013
+collaborators,3.32,0,2,0,1,H016
+collapsed,3.92,0,2,0,1,H013
+collect,4.37,0,2,0,1,H016
+collection,4.96,1,0,1,0,A010
+color,4.91,23,9,3,3,A010 A015 A020 H011 H015 H020
+colors,4.46,9,12,1,2,A015 H015 H020
+column,4.33,0,1,0,1,H014
+combination,4.61,0,1,0,1,H008
+combine,4.13,0,2,0,1,H013
+combines,3.73,1,0,1,0,A010
+combining,3.9,1,1,1,1,A010 H020
+come,5.78,0,2,0,1,H011
+comfortable,4.66,0,1,0,1,H004
+comfortably,3.74,0,1,0,1,H015
+command,4.7,1,14,1,4,A016 H003 H009 H013 H016
+commands,3.96,1,6,1,3,A016 H009 H013 H016
+comment,4.88,1,2,1,1,A013 H013
+comments,4.87,0,6,0,1,H013
+commercial,4.92,3,0,1,0,A002
+commit,4.33,0,8,0,1,H016
+commits,3.49,0,8,0,1,H016
+committed,4.65,0,4,0,1,H016
+committing,3.88,0,2,0,1,H016
+common,5.2,0,2,0,2,H001 H016
+commonly,4.38,0,2,0,2,H006 H017
+communicates,3.13,1,0,1,0,A017
+community,5.34,0,1,0,1,H004
+compare,4.45,1,2,1,1,A007 H013
+comparison,4.51,0,1,0,1,H013
+compatibility,3.59,0,1,0,1,H005
+compatible,3.97,0,2,0,2,H001 H004
+compiler,3.37,1,0,1,0,A013
+complete,5.1,9,7,6,4,A001 A002 A003 A004 A005 A019 H005 H013 H016 H018
+completely,5.0,2,2,2,2,A015 A020 H007 H012
+completing,4.06,2,2,2,1,A007 A017 H013
+completion,4.22,0,2,0,1,H013
+completions,2.79,2,4,1,1,A013 H013
+complex,4.86,1,0,1,0,A019
+components,4.44,1,2,1,2,A010 H005 H011
+compositions,3.64,1,0,1,0,A020
+compressed,3.62,0,1,0,1,H005
+compression,3.82,0,1,0,1,H012
+computer,4.97,12,7,7,3,A005 A006 A007 A010 A012 A016 A018 H012 H018 H019
+computers,4.33,0,1,0,1,H006
+concept,4.77,0,1,0,1,H013
+concise,3.46,1,0,1,0,A019
+conditions,4.98,2,1,1,1,A019 H002
+confidential,3.9,1,0,1,0,A019
+config,2.93,0,2,0,1,H016
+configuration,3.97,10,9,5,6,A005 A006 A007 A010 A020 H001 H006 H007 H013 H016 H019
+configurations,3.45,2,0,1,0,A019
+configure,3.03,14,9,7,4,A002 A006 A007 A008 A010 A012 A016 H006 H013 H014 H016
+configured,3.22,7,2,5,2,A002 A007 A008 A011 A016 H007 H016
+configuring,2.62,6,0,5,0,A002 A006 A007 A008 A012
+confirm,4.4,2,3,2,2,A009 A016 H005 H016
+conflicts,4.1,0,2,0,2,H013 H016
+confused,4.47,0,1,0,1,H011
+connect,4.38,2,2,2,2,A011 A012 H011 H016
+connected,4.68,3,3,2,2,A006 A012 H012 H015
+connection,4.76,0,1,0,1,H013
+connections,4.32,0,1,0,1,H013
+connector,3.47,3,0,1,0,A004
+consider,4.99,1,0,1,0,A007
+consist,3.94,0,1,0,1,H011
+consistent,4.48,0,1,0,1,H013
+consistently,4.24,0,2,0,1,H019
+consists,4.39,1,0,1,0,A011
+console,4.08,0,2,0,2,H009 H013
+const,2.84,0,1,0,1,H013
+constrain,2.82,1,0,1,0,A015
+constraints,3.8,0,1,0,1,H013
+cont,3.27,0,1,0,1,H013
+contact,4.99,0,1,0,1,H003
+contain,4.5,4,4,3,2,A007 A010 A015 H011 H016
+contained,4.45,1,1,1,1,A012 H001
+containing,4.43,4,1,4,1,A013 A014 A018 A020 H016
+contains,4.68,5,1,2,1,A007 A019 H007
+content,5.0,6,0,2,0,A010 A019
+contents,4.18,1,1,1,1,A007 H004
+context,4.63,1,5,1,1,A011 H013
+continue,5.08,2,2,2,1,A002 A018 H013
+continuing,4.48,1,0,1,0,A007
+continuous,4.21,0,1,0,1,H011
+continuously,3.97,1,0,1,0,A015
+control,5.4,16,18,3,6,A011 A012 A017 H001 H006 H007 H008 H011 H016
+controlled,4.59,3,0,1,0,A020
+controller,4.13,6,0,1,0,A012
+controlling,4.17,0,1,0,1,H011
+controls,4.41,7,2,4,2,A006 A007 A011 A015 H013 H015
+controlsoftware,,0,1,0,1,H008
+conts,1.02,0,2,0,1,H013
+conventional,4.25,0,1,0,1,H005
+conversation,4.75,0,1,0,1,H013
+conversations,4.3,2,0,1,0,A013
+convert,4.11,0,1,0,1,H020
+converting,3.73,1,1,1,1,A011 H011
+converts,3.59,0,2,0,1,H011
+coordinate,3.82,0,1,0,1,H016
+copied,3.79,1,0,1,0,A016
+copies,4.43,0,1,0,1,H016
+copilot,2.47,3,0,1,0,A013
+copy,4.77,5,13,4,4,A014 A016 A018 A019 H013 H014 H016 H018
+copying,3.68,0,1,0,1,H014
+cords,3.35,1,0,1,0,A011
+core,4.73,0,1,0,1,H003
+corner,4.75,1,0,1,0,A017
+corners,4.06,0,1,0,1,H011
+correct,4.79,3,4,2,3,A012 A017 H002 H013 H016
+correcting,3.48,0,3,0,2,H013 H016
+correctly,4.21,2,0,2,0,A006 A020
+corresponding,4.13,7,0,5,0,A007 A010 A012 A015 A020
+corresponds,3.54,1,0,1,0,A002
+corrupted,3.49,3,0,1,0,A020
+count,4.83,1,0,1,0,A012
+cover,5.08,2,0,2,0,A008 A010
+covers,4.51,1,2,1,2,A015 H001 H003
+cpu,3.72,1,1,1,1,A007 H001
+crash,4.55,3,6,1,1,A019 H019
+crashes,3.87,1,3,1,1,A007 H019
+create,5.02,24,20,13,9,A001 A002 A004 A005 A007 A008 A010 A011 A012 A014 A015 A018 A019 H001 H005 H009 H010 H012 H013 H014 H015 H016
+created,5.05,5,3,5,3,A003 A007 A010 A015 A018 H001 H003 H010
+creates,4.28,6,1,1,1,A011 H015
+creating,4.69,17,4,8,3,A005 A010 A011 A012 A014 A015 A018 A019 H001 H014 H015
+creation,4.56,1,0,1,0,A003
+credential,2.75,0,5,0,1,H016
+credentials,3.74,0,7,0,1,H016
+credits,4.27,0,1,0,1,H013
+crop,4.15,0,2,0,1,H010
+cropped,3.37,0,1,0,1,H010
+cropping,3.05,0,1,0,1,H010
+cross,5.0,5,0,1,0,A011
+ctrl,3.22,0,3,0,2,H010 H012
+curly,3.6,1,0,1,0,A011
+current,5.27,2,8,2,4,A007 A017 H004 H007 H013 H016
+currently,5.08,1,0,1,0,A009
+currentversion,,0,1,0,1,H002
+cursor,3.09,0,5,0,1,H013
+curvature,3.22,0,1,0,1,H011
+curve,4.14,65,7,1,1,A011 H011
+curves,3.86,3,11,1,1,A011 H011
+custom,4.43,1,0,1,0,A012
+customization,3.25,1,0,1,0,A007
+customizations,2.24,0,1,0,1,H007
+customize,3.27,2,1,1,1,A007 H006
+customized,3.44,1,0,1,0,A011
+customizing,2.58,1,0,1,0,A007
+d,5.46,1,0,1,0,A015
+damaged,4.39,6,0,2,0,A018 A020
+dark,5.04,1,0,1,0,A006
+data,5.34,11,11,1,5,A018 H004 H011 H012 H013 H018
+database,4.31,0,1,0,1,H018
+date,5.22,1,0,1,0,A019
+dated,4.29,0,1,0,1,H005
+days,5.61,0,1,0,1,H002
+deb,3.23,0,1,0,1,H004
+debug,2.86,0,1,0,1,H016
+decibels,2.64,1,0,1,0,A006
+decide,4.78,0,1,0,1,H013
+decisions,4.72,1,0,1,0,A013
+declare,4.05,1,0,1,0,A013
+decrease,4.17,1,0,1,0,A015
+dedicated,4.58,3,0,2,0,A007 A013
+default,4.29,14,20,7,11,A005 A006 A007 A015 A017 A019 A020 H002 H004 H005 H006 H007 H009 H013 H015 H016 H019 H020
+defaults,3.17,0,1,0,1,H007
+define,4.31,2,1,1,1,A002 H011
+defined,4.56,0,1,0,1,H012
+defining,3.96,0,1,0,1,H011
+definition,4.58,0,1,0,1,H013
+deform,2.5,0,1,0,1,H011
+degree,4.94,1,0,1,0,A015
+delay,4.4,1,0,1,0,A006
+delete,4.22,1,1,1,1,A012 H004
+deleting,3.51,2,1,2,1,A012 A019 H016
+deletion,3.23,0,2,0,1,H016
+demonstrate,4.2,1,0,1,0,A012
+demonstrated,4.22,1,0,1,0,A014
+demonstrates,3.86,0,1,0,1,H012
+denied,4.43,1,3,1,1,A020 H016
+depend,4.2,0,1,0,1,H016
+dependencies,3.19,0,1,0,1,H013
+dependent,4.28,0,1,0,1,H013
+depending,4.56,1,1,1,1,A017 H012
+deployment,3.91,0,2,0,1,H005
+depth,4.55,2,0,1,0,A011
+derived,4.29,0,1,0,1,H011
+describe,4.56,4,1,4,1,A004 A013 A017 A019 H013
+described,5.0,1,2,1,2,A006 H011 H013
+describing,4.23,2,0,2,0,A013 A019
+description,4.73,2,2,2,1,A010 A019 H019
+descriptive,3.54,0,1,0,1,H013
+desired,4.16,20,4,6,2,A007 A010 A011 A012 A014 A015 H001 H009
+desktop,3.93,5,1,4,1,A001 A003 A004 A005 H009
+destructive,3.89,1,0,1,0,A002
+details,4.91,1,6,1,2,A007 H017 H019
+detect,4.05,0,1,0,1,H016
+detection,4.06,0,2,0,2,H009 H016
+detects,3.1,1,2,1,2,A001 H009 H016
+determine,4.63,7,0,5,0,A007 A011 A017 A019 A020
+determined,4.64,0,1,0,1,H011
+determines,3.77,4,0,2,0,A011 A015
+developer,4.2,3,0,1,0,A019
+developers,4.22,7,2,1,1,A019 H019
+development,5.31,0,2,0,2,H016 H019
+device,4.67,27,29,4,5,A006 A010 A012 A017 H003 H008 H012 H017 H018
+devices,4.59,11,5,5,4,A004 A006 A007 A012 A017 H005 H006 H010 H012
+diagnostics,3.21,0,1,0,1,H013
+dialog,3.46,1,9,1,2,A012 H006 H015
+diameter,4.08,0,1,0,1,H015
+diamond,4.42,0,2,0,1,H015
+diff,3.2,1,0,1,0,A013
+differ,4.03,0,1,0,1,H005
+difference,5.01,0,1,0,1,H012
+differences,4.52,0,3,0,3,H002 H011 H012
+different,5.59,9,14,8,8,A007 A009 A010 A012 A015 A017 A019 A020 H001 H006 H009 H010 H012 H013 H016 H020
+differs,3.66,0,1,0,1,H013
+difficult,5.07,1,2,1,1,A007 H019
+digital,4.83,1,0,1,0,A002
+dimensional,4.03,5,0,2,0,A011 A015
+dimensions,4.05,1,0,1,0,A015
+dimmed,2.75,0,2,0,1,H013
+direct,4.91,0,2,0,1,H008
+direction,4.93,4,4,1,2,A015 H011 H015
+directions,4.23,0,1,0,1,H019
+directly,4.9,5,5,4,4,A005 A007 A013 A019 H001 H003 H011 H014
+directories,3.19,1,0,1,0,A016
+directory,3.93,8,8,3,4,A016 A018 A020 H004 H007 H016 H018
+disable,3.52,4,13,4,3,A007 A011 A013 A017 H010 H011 H013
+disabled,4.29,2,2,1,1,A017 H007
+disabling,3.18,1,0,1,0,A007
+disappear,4.09,0,1,0,1,H004
+disconnected,3.52,0,1,0,1,H011
+discounted,3.58,1,0,1,0,A002
+discuss,4.66,1,0,1,0,A013
+discussed,4.45,0,3,0,2,H010 H019
+disk,4.01,0,1,0,1,H016
+dismiss,3.85,2,2,1,1,A013 H013
+display,4.63,17,1,8,1,A006 A007 A009 A010 A011 A012 A013 A019 H010
+displayed,4.18,9,5,7,2,A002 A007 A010 A011 A012 A015 A019 H011 H012
+displaying,3.68,1,0,1,0,A010
+displayon,,0,1,0,1,H012
+displays,4.07,8,0,6,0,A007 A010 A012 A013 A015 A016
+distance,4.85,0,1,0,1,H013
+distinguish,3.87,0,2,0,2,H005 H010
+distort,3.08,1,0,1,0,A015
+distractions,3.45,0,1,0,1,H013
+distribution,4.64,1,0,1,0,A015
+distros,2.05,0,2,0,1,H004
+do,6.35,0,5,0,3,H014 H017 H019
+document,4.5,4,1,1,1,A014 H014
+documents,4.64,1,4,1,3,A018 H005 H014 H018
+doing,5.6,0,2,0,2,H016 H019
+done,5.58,0,1,0,1,H001
+double,5.01,10,4,4,3,A001 A005 A012 A015 H001 H002 H015
+doubt,4.9,0,1,0,1,H002
+down,5.88,0,2,0,2,H010 H012
+download,4.68,17,9,8,5,A001 A002 A003 A004 A005 A007 A012 A016 H001 H002 H003 H004 H018
+downloaded,3.83,4,6,4,3,A001 A003 A004 A007 H001 H004 H005
+downloading,3.7,7,3,6,2,A001 A002 A003 A004 A005 A009 H001 H002
+drag,4.29,10,8,5,5,A010 A011 A012 A013 A015 H004 H009 H010 H014 H015
+dragging,3.82,4,0,2,0,A010 A015
+draw,4.81,3,1,2,1,A011 A015 H005
+drawing,4.58,2,1,1,1,A011 H005
+drawn,4.53,1,0,1,0,A011
+drive,5.13,4,2,3,2,A001 A016 A018 H016 H018
+driver,4.75,1,0,1,0,A017
+drivers,4.56,1,4,1,2,A012 H008 H017
+drop,4.99,6,2,3,2,A009 A010 A015 H010 H012
+drum,4.11,2,0,1,0,A012
+drums,3.93,1,0,1,0,A012
+due,5.35,1,0,1,0,A020
+duplicate,3.59,2,0,1,0,A012
+duplicated,3.08,2,0,1,0,A012
+duration,4.14,0,1,0,1,H016
+e,5.28,1,0,1,0,A011
+earlier,4.98,0,1,0,1,H016
+easiest,3.92,0,2,0,2,H009 H014
+easily,4.91,0,3,0,3,H010 H015 H019
+easy,5.29,0,3,0,2,H007 H019
+edges,4.09,5,1,3,1,A007 A011 A015 H010
+edit,4.3,6,21,2,3,A011 A012 H005 H013 H015
+edited,4.31,2,0,1,0,A011
+editedusing,,0,1,0,1,H012
+editing,4.27,8,1,5,1,A002 A005 A007 A012 A015 H005
+editor,4.62,14,15,5,6,A005 A007 A011 A012 A013 H003 H005 H007 H012 H013 H016
+editors,4.04,1,0,1,0,A007
+edits,3.44,0,2,0,1,H013
+educational,4.6,1,0,1,0,A002
+effect,5.02,3,2,2,2,A009 A015 H010 H011
+effective,4.89,0,1,0,1,H016
+effects,4.89,1,0,1,0,A015
+efficiently,3.79,1,0,1,0,A019
+eighth,4.2,2,0,1,0,A012
+eightmicrophones,,0,1,0,1,H008
+eject,2.99,0,1,0,1,H004
+element,4.46,2,0,1,0,A010
+elements,4.7,1,1,1,1,A019 H002
+eligible,4.29,0,1,0,1,H016
+else,5.38,0,1,0,1,H013
+elsewhere,4.46,0,1,0,1,H013
+email,4.68,1,3,1,2,A012 H014 H016
+embed,2.94,0,1,0,1,H014
+empty,4.59,1,3,1,3,A007 H005 H011 H013
+en,4.5,0,2,0,1,H009
+enable,4.3,17,17,6,5,A002 A006 A007 A011 A012 A017 H002 H006 H008 H010 H013
+enabled,4.11,3,2,3,2,A006 A011 A013 H013 H017
+enables,3.94,1,0,1,0,A008
+enabling,3.92,1,1,1,1,A013 H011
+encounter,4.26,3,0,3,0,A006 A013 A020
+encounters,4.0,1,0,1,0,A007
+end,5.68,5,3,4,1,A011 A012 A015 A016 H015
+endings,3.54,1,0,1,0,A012
+endpoint,2.93,2,0,2,0,A011 A015
+endpoints,2.74,4,0,2,0,A011 A015
+ends,4.75,3,0,3,0,A011 A012 A020
+enlarge,3.2,1,1,1,1,A015 H010
+enough,5.54,0,2,0,2,H013 H016
+ensure,4.7,6,4,5,3,A002 A006 A008 A011 A019 H008 H012 H019
+ensuring,4.0,0,1,0,1,H011
+enter,4.81,16,3,6,2,A010 A011 A012 A013 A016 A019 H009 H019
+entered,4.72,0,1,0,1,H007
+entire,5.09,3,4,3,3,A013 A014 A016 H005 H010 H018
+entirely,4.72,0,1,0,1,H015
+entries,4.09,1,3,1,2,A016 H014 H016
+entry,4.67,0,2,0,2,H001 H013
+environment,4.87,4,6,2,2,A007 A016 H009 H016
+equipment,4.88,0,1,0,1,H012
+error,4.55,6,19,4,3,A013 A017 A019 A020 H016 H017 H019
+errors,4.25,3,4,2,2,A013 A020 H016 H019
+escape,4.64,0,2,0,1,H013
+especially,5.21,0,1,0,1,H002
+essentially,4.42,0,1,0,1,H012
+evaluation,4.21,2,0,1,0,A002
+even,5.99,1,2,1,2,A018 H012 H016
+event,5.18,0,2,0,2,H007 H009
+ever,5.66,0,1,0,1,H010
+everywhere,4.66,0,1,0,1,H013
+exact,4.51,0,6,0,4,H011 H013 H018 H019
+example,5.27,7,19,6,10,A007 A009 A011 A012 A013 A019 H002 H006 H007 H008 H009 H010 H011 H012 H013 H017
+exclude,3.78,0,1,0,1,H018
+excluded,3.89,0,1,0,1,H007
+exclusive,4.56,4,1,1,1,A017 H008
+exe,2.86,0,1,0,1,H005
+executable,2.8,1,7,1,2,A007 H001 H016
+executed,4.27,0,2,0,2,H009 H016
+exist,4.73,0,1,0,1,H018
+existing,4.75,16,12,9,8,A006 A007 A010 A011 A012 A013 A015 A018 A019 H001 H003 H004 H005 H012 H013 H016 H018
+exists,4.48,1,1,1,1,A019 H011
+exit,4.35,0,1,0,1,H007
+expand,4.35,1,1,1,1,A011 H016
+expanded,4.28,0,1,0,1,H013
+expect,5.01,0,1,0,1,H013
+expected,4.96,0,1,0,1,H013
+expecting,4.42,0,1,0,1,H013
+experience,5.27,2,0,2,0,A006 A007
+experimental,4.28,1,0,1,0,A019
+explain,4.89,1,1,1,1,A013 H013
+explains,4.42,0,1,0,1,H007
+explanation,4.44,1,0,1,0,A013
+explicitly,3.96,1,1,1,1,A007 H013
+explore,4.31,1,3,1,3,A013 H003 H006 H013
+export,4.24,10,7,1,4,A020 H005 H012 H014 H018
+exported,3.56,2,0,1,0,A020
+exporting,3.43,6,10,2,2,A014 A020 H018 H020
+expose,3.98,0,1,0,1,H016
+expressed,4.52,1,0,1,0,A006
+expression,4.55,0,1,0,1,H013
+expressions,3.92,0,1,0,1,H016
+extend,4.34,1,1,1,1,A011 H011
+extended,4.64,1,0,1,0,A017
+extending,4.04,1,0,1,0,A011
+extends,3.99,1,0,1,0,A011
+extension,4.46,10,3,4,2,A007 A011 A013 A020 H009 H013
+extensions,3.82,7,0,3,0,A004 A007 A020
+external,4.52,6,1,2,1,A007 A018 H018
+extra,4.98,0,1,0,1,H011
+extract,4.02,0,3,0,3,H001 H004 H005
+extracted,3.68,0,2,0,2,H001 H004
+extrude,1.98,3,0,1,0,A011
+extruded,2.64,1,0,1,0,A011
+eye,5.02,0,1,0,1,H010
+eyedropper,1.79,2,0,1,0,A011
+f,5.08,0,1,0,1,H007
+faces,4.59,2,0,1,0,A011
+faceted,2.94,1,0,1,0,A011
+factory,4.55,0,3,0,3,H006 H007 H019
+fade,3.86,1,0,1,0,A015
+fading,3.61,0,1,0,1,H015
+failed,4.82,0,2,0,1,H016
+failing,4.3,0,2,0,2,H013 H016
+fails,4.26,0,3,0,2,H009 H016
+failure,4.72,0,1,0,1,H017
+false,4.63,0,1,0,1,H013
+fast,5.13,0,1,0,1,H016
+favor,4.58,1,0,1,0,A015
+feature,4.82,4,1,2,1,A006 A019 H016
+features,4.94,0,4,0,2,H003 H013
+fed,4.51,0,1,0,1,H012
+feel,5.67,0,2,0,1,H019
+fetch,3.65,0,4,0,1,H016
+fetches,2.48,0,3,0,1,H016
+fetching,2.96,0,1,0,1,H016
+few,5.6,2,2,2,2,A002 A005 H001 H004
+field,5.24,3,5,3,2,A001 A010 A020 H007 H014
+fields,4.6,1,1,1,1,A019 H019
+file,4.75,35,45,9,12,A001 A004 A005 A007 A010 A013 A018 A019 A020 H001 H002 H004 H005 H007 H009 H012 H013 H014 H016 H018 H019
+filename,2.66,0,1,0,1,H002
+files,4.46,10,16,6,7,A004 A007 A013 A018 A019 A020 H001 H003 H004 H012 H013 H016 H018
+filesystem,2.59,0,1,0,1,H016
+fill,4.64,2,3,1,2,A015 H015 H019
+fills,3.71,1,1,1,1,A019 H020
+filter,4.28,1,1,1,1,A012 H007
+filtering,3.56,0,1,0,1,H007
+filters,3.88,0,4,0,2,H010 H016
+finalize,2.89,0,1,0,1,H014
+find,5.76,1,2,1,2,A017 H001 H016
+finish,4.91,2,2,2,1,A003 A005 H016
+finished,4.94,0,1,0,1,H012
+firewire,2.25,0,1,0,1,H008
+first,6.11,9,14,5,9,A002 A005 A008 A012 A014 H005 H006 H008 H009 H012 H013 H015 H016 H019
+fit,4.95,0,2,0,2,H010 H013
+fix,4.75,1,8,1,5,A013 H006 H016 H017 H019 H020
+fixed,4.7,1,0,1,0,A019
+fixes,3.59,1,1,1,1,A013 H013
+fixing,4.09,0,3,0,1,H013
+flat,4.72,2,0,1,0,A011
+flatten,2.98,1,0,1,0,A020
+flattens,2.36,1,0,1,0,A020
+flexible,4.13,0,1,0,1,H011
+float,3.94,1,0,1,0,A006
+flower,4.42,1,0,1,0,A011
+focus,5.0,0,1,0,1,H016
+focused,4.65,0,2,0,1,H013
+focuses,4.08,0,1,0,1,H007
+folder,3.74,20,22,7,8,A001 A003 A005 A007 A016 A018 A020 H001 H002 H003 H004 H005 H013 H016 H018
+folders,3.22,4,2,2,1,A018 A020 H016
+follow,5.14,6,12,4,6,A002 A005 A019 A020 H002 H003 H005 H013 H016 H019
+following,5.46,12,8,9,6,A001 A004 A011 A012 A013 A016 A017 A018 A019 H004 H007 H009 H010 H013 H014
+font,3.8,1,1,1,1,A010 H013
+fonts,3.24,1,0,1,0,A007
+force,5.23,0,3,0,1,H016
+fork,4.03,0,1,0,1,H016
+form,5.31,2,1,1,1,A019 H011
+format,4.47,3,5,2,2,A006 A020 H014 H020
+formats,3.76,4,4,1,3,A020 H005 H014 H020
+formatted,3.01,0,1,0,1,H014
+forms,4.73,0,1,0,1,H017
+forward,5.12,0,1,0,1,H016
+found,5.68,1,5,1,3,A016 H006 H012 H016
+fr,4.09,0,1,0,1,H009
+frame,4.58,0,2,0,1,H020
+free,5.63,4,2,3,2,A005 A011 A012 H005 H013
+frequently,4.56,1,1,1,1,A007 H018
+front,5.28,1,0,1,0,A010
+full,5.54,5,3,4,2,A010 A011 A017 A019 H016 H018
+fully,4.89,0,2,0,2,H001 H019
+function,4.78,3,8,3,1,A007 A013 A020 H013
+functionality,3.7,2,3,2,3,A007 A013 H004 H007 H018
+functions,4.5,1,1,1,1,A007 H013
+fundamental,4.33,0,1,0,1,H011
+fur,4.03,0,2,0,1,H011
+further,5.31,1,1,1,1,A012 H010
+g,5.0,1,0,1,0,A011
+game,5.72,2,2,1,1,A010 H010
+gameplay,3.98,4,0,1,0,A010
+games,5.44,1,1,1,1,A010 H010
+gear,4.46,0,1,0,1,H016
+general,5.47,3,0,1,0,A007
+generally,4.95,0,1,0,1,H011
+generallypreferred,,0,1,0,1,H008
+generate,4.22,4,1,2,1,A012 A013 H013
+generated,4.34,0,1,0,1,H011
+generates,3.67,1,1,1,1,A013 H011
+generating,3.99,1,1,1,1,A014 H013
+generic,4.11,0,1,0,1,H017
+geometry,3.88,5,1,1,1,A011 H011
+get,6.28,1,4,1,3,A011 H003 H008 H013
+getting,5.57,0,1,0,1,H013
+ghost,4.42,2,5,1,1,A013 H013
+gif,3.9,0,6,0,2,H013 H020
+gimp,2.8,0,3,0,1,H009
+git,3.36,0,10,0,1,H016
+give,5.71,2,4,2,3,A011 A017 H008 H013 H019
+given,5.41,0,2,0,2,H013 H018
+giveyou,,0,1,0,1,H008
+giving,5.15,1,0,1,0,A011
+global,4.95,0,2,0,2,H010 H016
+go,6.03,5,5,5,5,A001 A002 A004 A019 A020 H002 H003 H004 H009 H014
+goes,5.22,0,1,0,1,H012
+goesto,,0,1,0,1,H012
+good,6.12,0,2,0,2,H011 H018
+gradient,3.48,56,19,1,1,A015 H015
+gradients,2.93,6,4,1,1,A015 H015
+gradual,3.67,2,0,1,0,A015
+grant,4.67,0,1,0,1,H016
+graphic,4.23,4,0,1,0,A015
+graphics,4.19,9,2,4,2,A005 A007 A019 A020 H005 H008
+great,5.88,0,1,0,1,H018
+green,5.13,0,3,0,2,H010 H011
+grid,4.18,4,1,1,1,A012 H004
+gross,4.45,1,0,1,0,A002
+group,5.57,6,0,1,0,A010
+grouped,3.52,0,1,0,1,H007
+growth,5.03,1,0,1,0,A011
+guidance,4.33,0,2,0,2,H016 H019
+guide,4.75,0,4,0,3,H003 H013 H019
+gutter,3.38,0,4,0,1,H013
+hair,5.08,1,1,1,1,A011 H011
+handle,4.79,12,7,3,2,A011 A015 A020 H011 H015
+handles,3.85,14,18,2,2,A011 A015 H011 H015
+hands,5.16,0,1,0,1,H003
+happen,5.19,0,1,0,1,H016
+happened,5.2,0,1,0,1,H013
+happens,4.96,0,1,0,1,H018
+hard,5.53,1,2,1,2,A018 H018 H019
+hardware,4.3,2,0,1,0,A007
+hardwareaudio,,0,1,0,1,H012
+has,6.37,1,8,1,3,A017 H008 H015 H016
+have,6.71,4,21,1,10,A007 H001 H005 H009 H010 H011 H012 H013 H015 H016 H020
+having,5.59,0,2,0,2,H004 H013
+hdris,,2,0,1,0,A007
+header,3.88,0,1,0,1,H016
+headers,3.12,0,1,0,1,H007
+headphones,3.88,3,0,3,0,A006 A010 A017
+hear,5.23,3,2,2,2,A006 A012 H006 H012
+height,4.53,1,0,1,0,A011
+help,5.75,3,12,2,4,A019 A020 H004 H005 H013 H019
+helper,3.41,0,4,0,1,H016
+helps,4.74,2,1,2,1,A007 A019 H013
+here,5.97,1,4,1,4,A006 H008 H010 H017 H019
+hide,4.54,1,3,1,2,A012 H010 H016
+hides,3.69,0,1,0,1,H016
+high,5.75,1,1,1,1,A007 H011
+higher,5.18,2,1,2,1,A010 A011 H008
+highlight,4.21,0,1,0,1,H014
+highlighted,3.89,0,2,0,2,H007 H011
+highlighting,3.67,0,1,0,1,H013
+hints,3.85,0,1,0,1,H013
+history,5.39,2,4,1,1,A013 H016
+hold,5.19,9,4,4,2,A010 A011 A014 A015 H010 H014
+holding,4.89,1,0,1,0,A015
+hooks,3.65,0,1,0,1,H016
+horizontal,3.9,1,0,1,0,A015
+host,4.77,3,2,2,2,A006 A017 H006 H016
+hosted,4.25,0,1,0,1,H016
+hosting,4.16,0,1,0,1,H016
+hosts,4.23,2,0,1,0,A017
+hover,3.26,0,1,0,1,H013
+however,5.58,1,5,1,4,A012 H006 H012 H015 H020
+hsl,2.11,3,0,1,0,A015
+html,3.65,0,1,0,1,H014
+https,4.42,0,1,0,1,H016
+icon,4.16,13,7,4,4,A004 A013 A014 A017 H004 H010 H015 H016
+icons,3.74,1,1,1,1,A020 H004
+idea,5.36,0,1,0,1,H018
+identifies,3.75,1,0,1,0,A019
+identify,4.56,5,1,2,1,A019 A020 H019
+identity,4.65,0,3,0,1,H016
+ignore,4.48,0,8,0,1,H016
+ignored,4.27,0,2,0,1,H016
+illustration,3.92,0,1,0,1,H011
+image,4.94,29,11,5,3,A007 A010 A015 A019 A020 H006 H010 H020
+images,4.75,4,5,2,1,A010 A020 H020
+immediately,4.98,1,2,1,2,A009 H006 H015
+implement,4.2,0,1,0,1,H013
+implementation,4.31,1,1,1,1,A013 H013
+import,4.1,0,1,0,1,H012
+important,5.44,0,5,0,5,H001 H010 H012 H013 H018
+imported,3.95,2,0,1,0,A007
+importing,3.43,0,2,0,2,H013 H018
+imports,3.88,0,3,0,1,H013
+improve,4.79,2,0,1,0,A007
+improves,3.75,1,0,1,0,A007
+in,7.27,8,1,2,1,A012 A018 H003
+inaccuracies,3.01,1,0,1,0,A012
+inactivity,3.05,1,0,1,0,A017
+inadvertent,2.79,0,1,0,1,H018
+include,5.21,11,2,7,2,A002 A007 A008 A011 A014 A018 A019 H013 H014
+included,5.03,1,2,1,2,A016 H012 H018
+includes,4.96,1,8,1,6,A012 H002 H004 H005 H007 H013 H016
+includesits,,0,1,0,1,H008
+including,5.52,7,3,3,3,A007 A013 A018 H012 H018 H019
+inclusion,4.02,0,1,0,1,H016
+incoming,3.93,2,2,1,1,A012 H016
+incompatible,3.48,2,0,2,0,A017 A020
+incorrect,3.94,0,1,0,1,H016
+incorrectly,3.57,1,0,1,0,A012
+increase,5.08,4,0,2,0,A011 A015
+increment,2.96,0,1,0,1,H013
+incremental,3.38,0,1,0,1,H018
+increments,3.12,1,0,1,0,A015
+independent,4.93,1,0,1,0,A011
+independently,4.06,3,1,2,1,A011 A015 H011
+index,4.57,1,3,1,1,A015 H016
+indicate,4.35,1,1,1,1,A019 H013
+indicated,4.34,0,2,0,2,H012 H013
+indicates,4.24,1,3,1,2,A013 H013 H016
+indicating,4.09,1,1,1,1,A002 H011
+individual,5.0,7,0,6,0,A002 A010 A011 A012 A014 A015
+individually,3.9,1,0,1,0,A010
+influences,4.05,0,1,0,1,H011
+info,4.6,0,2,0,1,H016
+information,5.43,6,15,1,8,A019 H001 H002 H011 H012 H013 H014 H016 H019
+initial,4.72,3,0,3,0,A005 A007 A013
+initializing,2.07,0,2,0,1,H016
+initiate,3.74,0,3,0,1,H019
+inkscape,1.9,2,1,1,1,A005 H005
+inline,3.18,2,25,1,1,A013 H013
+input,4.35,14,5,5,3,A006 A007 A010 A012 A017 H006 H012 H013
+inputs,3.63,14,6,4,4,A002 A007 A008 A012 H008 H012 H013 H017
+ins,3.92,2,1,2,1,A002 A012 H012
+inspect,3.63,1,1,1,1,A012 H016
+install,4.14,12,14,7,4,A004 A005 A007 A011 A012 A013 A016 H001 H002 H003 H004
+installation,4.16,15,15,5,6,A001 A002 A003 A004 A005 H001 H002 H003 H004 H005 H016
+installed,4.4,5,7,3,4,A001 A004 A016 H001 H003 H013 H019
+installer,2.94,9,6,4,3,A001 A002 A003 A005 H001 H003 H005
+installing,3.71,13,7,8,4,A001 A002 A003 A004 A005 A007 A009 A012 H001 H002 H003 H004
+installs,2.95,0,1,0,1,H002
+instance,4.59,0,2,0,1,H009
+instances,4.06,0,1,0,1,H009
+instead,5.24,4,7,4,4,A010 A011 A012 A020 H013 H014 H016 H018
+instruct,3.31,0,1,0,1,H013
+instructions,4.37,4,5,4,4,A002 A004 A005 A019 H002 H004 H005 H012
+instrument,4.26,11,1,1,1,A012 H012
+instruments,4.32,4,0,2,0,A002 A012
+integrating,3.52,0,1,0,1,H016
+integration,4.22,0,1,0,1,H014
+intend,4.09,3,1,3,1,A008 A012 A017 H013
+intended,4.7,1,4,1,2,A020 H013 H016
+intent,4.28,0,3,0,1,H013
+intentionally,3.82,0,1,0,1,H016
+interact,4.05,4,0,1,0,A013
+interactive,4.06,1,1,1,1,A013 H005
+interface,4.12,23,2,6,2,A002 A006 A007 A008 A009 A013 H009 H013
+interfere,3.88,2,0,2,0,A007 A020
+interfering,3.53,1,0,1,0,A017
+internal,4.66,1,0,1,0,A020
+internalsound,,0,1,0,1,H008
+interpolation,2.85,0,1,0,1,H011
+interval,3.77,1,0,1,0,A007
+intervals,3.69,1,0,1,0,A007
+introduced,4.72,1,0,1,0,A015
+inverted,3.42,0,1,0,1,H013
+investigate,4.31,1,0,1,0,A019
+involves,4.34,1,0,1,0,A019
+is,7.07,0,5,0,3,H001 H013 H017
+iscreated,,0,1,0,1,H012
+isolate,3.6,1,0,1,0,A019
+issue,5.23,21,5,2,1,A017 A019 H019
+issues,5.19,1,0,1,0,A006
+item,4.57,5,5,2,3,A012 A014 H001 H010 H012
+items,4.78,4,5,2,4,A004 A014 H007 H008 H012 H014
+itscontrol,,0,1,0,1,H008
+jpeg,3.04,2,3,1,1,A020 H020
+just,6.43,0,5,0,4,H006 H014 H015 H018
+k,4.91,1,0,1,0,A007
+keep,5.66,0,9,0,4,H002 H005 H013 H016
+keeping,4.84,0,1,0,1,H016
+keeps,4.67,1,1,1,1,A004 H018
+key,5.12,1,3,1,3,A002 H010 H012 H016
+keybindings,1.1,0,1,0,1,H013
+keyboard,4.11,9,6,4,2,A007 A011 A012 A013 H012 H013
+keyboards,3.38,1,0,1,0,A007
+keymap,1.04,0,1,0,1,H007
+keypad,2.84,3,0,1,0,A007
+keys,4.39,5,1,2,1,A007 A012 H012
+keywords,3.42,1,0,1,0,A019
+kick,4.72,1,0,1,0,A012
+kinds,4.51,0,1,0,1,H013
+kit,4.42,1,0,1,0,A012
+know,6.1,0,4,0,3,H003 H004 H008
+known,5.39,1,0,1,0,A019
+labeled,3.91,1,0,1,0,A014
+lang,3.85,0,2,0,1,H009
+language,5.1,12,16,4,2,A006 A007 A009 A013 H009 H013
+languages,4.42,0,5,0,2,H009 H013
+large,5.39,0,2,0,2,H007 H015
+larger,4.82,0,5,0,2,H010 H013
+last,5.86,5,2,3,1,A002 A008 A018 H008
+latency,3.31,4,0,3,0,A002 A006 A008
+later,5.49,0,4,0,3,H010 H012 H016
+latest,4.92,3,1,2,1,A019 A020 H013
+launch,4.69,8,0,5,0,A001 A002 A003 A004 A005
+launched,4.63,0,1,0,1,H001
+launcher,3.37,0,4,0,1,H004
+launches,3.89,1,0,1,0,A003
+launching,3.99,3,0,3,0,A001 A003 A005
+layer,4.4,2,0,1,0,A010
+layered,3.45,2,0,2,0,A010 A020
+layers,4.17,6,1,4,1,A010 A012 A019 A020 H005
+layout,4.08,0,2,0,2,H007 H010
+leads,4.65,0,1,0,1,H013
+learn,5.17,0,1,0,1,H013
+leave,5.34,3,3,3,3,A005 A006 A010 H008 H012 H013
+leaving,4.98,1,1,1,1,A007 H013
+left,5.62,4,2,3,2,A007 A011 A015 H007 H012
+length,4.77,6,2,2,2,A011 A012 H011 H015
+less,5.49,1,2,1,2,A002 H011 H020
+let,5.6,0,3,0,3,H001 H004 H006
+lets,4.51,0,2,0,2,H003 H013
+letter,4.95,1,0,1,0,A007
+letters,4.66,0,1,0,1,H013
+level,5.41,1,4,1,1,A006 H016
+levels,4.97,4,0,2,0,A006 A012
+libraries,4.14,0,3,0,2,H013 H018
+library,4.86,3,3,2,2,A007 A014 H013 H018
+license,4.52,7,2,2,1,A002 A003 H002
+licenses,3.83,1,0,1,0,A002
+light,5.33,2,0,2,0,A006 A013
+lighting,4.29,5,0,1,0,A007
+lights,4.64,2,0,1,0,A007
+lightweight,3.78,0,2,0,2,H004 H011
+like,6.41,2,2,1,2,A011 H012 H018
+limit,4.7,0,1,0,1,H012
+limitation,3.71,0,2,0,1,H020
+limitations,4.05,0,2,0,1,H020
+line,5.49,0,12,0,5,H003 H009 H011 H013 H015
+linear,4.12,7,2,2,1,A002 A015 H015
+lines,4.95,0,4,0,3,H008 H011 H013
+link,4.99,2,0,1,0,A005
+links,4.72,1,1,1,1,A018 H018
+list,5.28,5,13,3,7,A010 A014 A020 H004 H007 H009 H010 H013 H014 H016
+listany,,0,1,0,1,H012
+listed,4.69,2,2,1,1,A006 H010
+listen,5.06,1,0,1,0,A006
+listening,4.66,1,0,1,0,A012
+lists,4.38,0,1,0,1,H016
+live,5.54,1,0,1,0,A010
+loading,4.1,0,2,0,2,H007 H019
+local,5.43,0,10,0,3,H013 H016 H018
+locally,4.11,0,1,0,1,H018
+locate,3.94,11,4,10,4,A004 A005 A007 A009 A010 A011 A012 A013 A017 A020 H007 H016 H018 H019
+located,4.86,1,1,1,1,A006 H013
+location,4.86,7,6,5,3,A003 A005 A012 A013 A018 H004 H016 H018
+locations,4.46,1,1,1,1,A007 H007
+lock,4.51,3,0,1,0,A010
+locking,3.76,1,0,1,0,A010
+locks,3.94,0,1,0,1,H013
+log,4.37,1,9,1,2,A014 H016 H019
+logging,3.76,0,3,0,2,H013 H016
+logic,4.36,0,2,0,1,H013
+logos,3.53,2,0,2,0,A011 A020
+logs,3.81,0,3,0,1,H016
+long,5.81,1,2,1,1,A002 H019
+longer,5.16,0,2,0,1,H016
+longtime,3.73,0,1,0,1,H004
+look,5.81,1,1,1,1,A013 H015
+looks,5.36,0,1,0,1,H013
+looping,3.01,2,0,2,0,A010 A012
+lose,5.08,0,1,0,1,H007
+losing,4.85,0,1,0,1,H004
+lost,5.39,2,0,2,0,A007 A018
+low,5.33,2,0,2,0,A002 A008
+lower,5.11,2,0,2,0,A010 A011
+ls,3.71,0,1,0,1,H016
+machine,4.9,0,3,0,2,H013 H016
+made,5.92,0,4,0,4,H006 H007 H011 H012
+main,5.24,1,2,1,1,A005 H006
+maintainer,2.38,0,1,0,1,H016
+maintaining,4.25,2,0,1,0,A010
+maintains,3.96,0,1,0,1,H004
+maintenance,4.55,0,1,0,1,H005
+make,6.08,7,13,6,8,A007 A010 A011 A013 A018 A020 H001 H007 H010 H012 H013 H016 H018 H019
+makes,5.46,0,4,0,3,H007 H011 H016
+making,5.54,0,2,0,2,H007 H013
+manage,4.54,4,2,1,2,A007 H013 H016
+managed,4.76,0,3,0,3,H003 H005 H007
+management,5.13,1,0,1,0,A007
+manual,4.32,0,2,0,2,H016 H019
+manually,3.7,3,9,3,5,A005 A012 A020 H001 H004 H007 H019 H020
+many,5.91,1,5,1,3,A007 H006 H010 H019
+mapped,3.5,0,1,0,1,H012
+mapping,3.88,1,0,1,0,A011
+mark,5.05,0,1,0,1,H016
+marking,3.95,0,1,0,1,H016
+markup,3.09,0,1,0,1,H014
+match,5.13,0,2,0,1,H013
+matches,4.59,1,1,1,1,A017 H016
+matching,4.1,0,3,0,2,H007 H016
+material,4.95,5,1,1,1,A019 H008
+materials,4.78,1,0,1,0,A019
+mathematically,3.18,0,1,0,1,H011
+maximize,3.63,1,0,1,0,A003
+maximum,4.6,0,1,0,1,H020
+means,5.44,0,6,0,3,H010 H016 H017
+meat,4.63,0,1,0,1,H010
+media,5.3,1,2,1,2,A010 H010 H012
+meet,5.27,2,0,1,0,A013
+melody,3.81,1,0,1,0,A012
+member,5.18,0,1,0,1,H004
+mentions,4.09,0,3,0,2,H016 H017
+menu,4.26,19,19,11,7,A001 A002 A008 A009 A010 A011 A012 A013 A015 A016 A020 H001 H003 H004 H007 H012 H013 H019
+menus,3.44,0,1,0,1,H006
+merge,3.75,1,1,1,1,A020 H016
+mesh,3.75,4,3,1,1,A011 H011
+meshes,2.69,0,2,0,1,H011
+message,5.0,3,6,2,2,A002 A017 H016 H017
+messages,4.54,0,2,0,1,H017
+metadata,3.36,0,1,0,1,H014
+meter,4.09,1,0,1,0,A012
+metered,2.63,0,2,0,1,H013
+method,4.8,1,1,1,1,A018 H018
+methods,4.68,1,2,1,1,A001 H013
+metronome,2.62,2,0,1,0,A012
+mice,4.09,1,0,1,0,A007
+microphone,3.72,11,0,3,0,A006 A010 A017
+microphones,3.15,1,0,1,0,A017
+middle,5.18,2,1,1,1,A007 H015
+midi,3.38,14,12,2,1,A002 A012 H012
+milliseconds,2.88,0,1,0,1,H013
+minimum,4.69,0,1,0,1,H001
+minutes,5.31,1,1,1,1,A007 H013
+mirroring,3.01,1,0,1,0,A015
+missing,5.05,4,5,1,2,A020 H013 H016
+mistake,4.67,0,2,0,1,H013
+mistakes,4.45,0,4,0,1,H013
+mixedback,,0,1,0,1,H008
+mixer,3.5,1,0,1,0,A012
+mixing,4.11,2,0,2,0,A002 A012
+mode,4.63,5,2,4,2,A010 A012 A015 A017 H008 H009
+model,5.13,0,3,0,1,H013
+models,4.74,0,5,0,1,H013
+modern,5.07,0,1,0,1,H018
+modifications,3.82,2,2,1,1,A013 H007
+modified,4.24,1,1,1,1,A015 H018
+modifier,2.89,0,1,0,1,H011
+modifiers,2.81,2,0,1,0,A019
+modify,3.79,9,3,6,2,A007 A010 A011 A012 A013 A015 H013 H015
+modifying,3.39,2,0,2,0,A011 A013
+module,3.89,0,1,0,1,H013
+modules,3.7,1,0,1,0,A020
+moments,4.62,1,0,1,0,A005
+monitor,4.37,1,0,1,0,A007
+monitoring,4.34,1,1,1,1,A006 H006
+monthly,4.5,0,1,0,1,H013
+more,6.36,6,24,4,12,A007 A011 A015 A017 H001 H002 H006 H011 H012 H013 H014 H015 H016 H017 H019 H020
+most,6.0,0,9,0,6,H001 H006 H016 H017 H018 H020
+mounted,4.26,0,1,0,1,H016
+mouse,4.31,5,5,2,2,A007 A011 H012 H015
+move,5.35,4,6,3,3,A010 A011 A018 H004 H011 H015
+moved,5.01,4,2,2,1,A010 A011 H011
+movement,4.97,2,0,2,0,A010 A011
+moving,5.02,3,0,3,0,A010 A011 A015
+msi,2.93,0,1,0,1,H005
+much,6.0,1,0,1,0,A019
+multiple,4.92,8,7,4,5,A004 A010 A012 A015 H001 H008 H009 H011 H012
+multitrack,1.94,1,0,1,0,A002
+music,5.52,5,1,3,1,A002 A006 A008 H012
+musical,4.51,1,0,1,0,A012
+name,5.61,9,13,4,6,A010 A012 A018 A020 H007 H009 H010 H012 H013 H016
+named,4.95,2,1,1,1,A018 H013
+names,4.91,0,2,0,2,H013 H016
+naming,3.88,0,1,0,1,H013
+nature,4.98,0,1,0,1,H012
+navigate,3.68,14,3,11,1,A002 A003 A005 A006 A007 A008 A009 A012 A016 A018 A019 H013
+navigation,4.03,5,0,2,0,A005 A007
+necessary,4.91,5,0,3,0,A006 A017 A019
+need,5.97,4,20,3,14,A011 A012 A020 H001 H002 H003 H004 H006 H008 H010 H011 H012 H013 H015 H018 H019 H020
+needed,5.18,4,4,3,2,A006 A010 A012 H016 H018
+needs,5.37,0,2,0,2,H008 H013
+negated,2.75,0,1,0,1,H016
+network,5.02,0,1,0,1,H013
+never,5.91,0,2,0,1,H013
+new,6.25,15,20,9,9,A001 A005 A009 A010 A011 A012 A015 A018 A019 H003 H004 H008 H011 H012 H013 H015 H016 H019
+newer,3.94,1,0,1,0,A019
+newest,4.04,0,1,0,1,H019
+newly,4.42,4,0,4,0,A007 A010 A015 A018
+next,5.7,2,17,2,4,A004 A012 H010 H011 H013 H016
+no,6.35,0,2,0,1,H016
+non,5.29,4,1,2,1,A002 A007 H016
+none,4.93,1,1,1,1,A015 H010
+normal,5.01,0,1,0,1,H002
+normally,4.57,0,2,0,2,H005 H011
+normals,2.58,0,1,0,1,H011
+note,5.04,11,15,2,10,A009 A012 H001 H002 H004 H007 H010 H011 H012 H013 H018 H019
+notes,4.84,22,1,1,1,A012 H014
+noticeable,3.75,0,1,0,1,H020
+notification,3.92,0,2,0,1,H016
+now,6.18,4,4,4,3,A001 A005 A008 A010 H001 H002 H015
+number,5.62,2,7,2,5,A007 A011 H002 H006 H012 H019 H020
+numbers,4.98,0,1,0,1,H013
+numeric,3.01,3,1,1,1,A007 H017
+nurbs,1.58,1,0,1,0,A011
+object,4.56,23,14,4,2,A007 A011 A015 A019 H011 H015
+objects,4.51,13,2,3,1,A007 A011 A019 H011
+obscure,3.85,1,0,1,0,A019
+observations,4.02,2,0,1,0,A019
+obtain,4.4,1,0,1,0,A013
+obtained,4.49,1,0,1,0,A007
+occasionally,4.39,0,1,0,1,H006
+occupied,4.32,1,0,1,0,A015
+occur,4.47,3,1,3,1,A017 A019 A020 H016
+occurs,4.34,7,3,1,2,A019 H017 H019
+off,5.93,0,1,0,1,H016
+offer,5.05,0,2,0,2,H013 H018
+offered,4.86,0,1,0,1,H002
+offering,4.6,0,1,0,1,H011
+offers,4.74,1,3,1,2,A002 H005 H013
+official,5.14,4,2,4,1,A001 A003 A016 A020 H004
+offs,3.74,1,0,1,0,A012
+offset,3.99,5,0,2,0,A011 A015
+ofother,,0,1,0,1,H008
+ofparameters,,0,1,0,1,H012
+often,5.41,0,2,0,2,H009 H016
+ok,5.14,6,0,5,0,A006 A009 A010 A012 A016
+old,5.75,0,1,0,1,H015
+older,4.92,0,1,0,1,H004
+omit,3.07,1,0,1,0,A019
+once,5.53,6,2,4,2,A001 A002 A003 A004 H013 H016
+one,6.47,1,0,1,0,A019
+ones,5.07,1,0,1,0,A007
+online,5.19,1,0,1,0,A018
+only,6.12,5,19,3,8,A007 A010 A019 H003 H004 H007 H010 H013 H016 H018 H019
+ons,3.56,6,2,2,2,A007 A011 H007 H019
+opaque,3.37,0,1,0,1,H015
+open,5.48,65,27,19,7,A001 A002 A003 A004 A005 A007 A008 A009 A010 A011 A012 A013 A014 A015 A016 A017 A018 A019 A020 H003 H005 H012 H013 H014 H016 H019
+opened,4.85,0,2,0,1,H016
+openedfrom,,0,1,0,1,H008
+opening,4.94,2,6,2,2,A017 A019 H013 H017
+opens,4.43,2,0,2,0,A001 A018
+operating,4.75,6,7,4,4,A001 A002 A005 A019 H016 H017 H018 H019
+operation,4.92,0,5,0,2,H007 H016
+operations,4.87,1,3,1,1,A012 H016
+opting,3.29,0,1,0,1,H013
+option,4.8,8,3,8,2,A006 A007 A011 A012 A013 A014 A017 A020 H008 H013
+optional,3.91,1,1,1,1,A006 H003
+options,4.71,11,6,9,6,A003 A005 A006 A007 A008 A009 A011 A012 A013 H003 H007 H008 H010 H012 H013
+order,5.49,3,2,1,1,A010 H010
+organization,4.92,0,3,0,2,H003 H013
+organize,3.98,1,0,1,0,A010
+original,5.16,7,1,4,1,A011 A012 A015 A019 H011
+ormidi,,0,1,0,1,H012
+other,6.16,9,14,6,11,A006 A007 A011 A013 A017 A020 H002 H003 H004 H006 H008 H010 H012 H013 H014 H016 H018
+others,5.42,1,4,1,3,A017 H008 H016 H019
+otherwise,4.88,2,3,2,3,A010 A019 H008 H013 H017
+outer,4.25,1,0,1,0,A015
+outgoing,3.59,0,1,0,1,H016
+outline,3.92,2,0,1,0,A010
+output,4.43,6,15,4,6,A006 A007 A010 A017 H008 H010 H012 H013 H014 H016
+outputs,3.39,10,2,2,1,A002 A008 H008
+outward,3.52,0,1,0,1,H011
+overdub,1.58,1,1,1,1,A012 H017
+overlaid,2.78,0,1,0,1,H008
+overlays,2.69,1,0,1,0,A020
+override,3.42,0,1,0,1,H016
+overview,4.11,0,1,0,1,H005
+overwrite,2.43,0,2,0,2,H001 H016
+overwriting,2.11,0,1,0,1,H016
+own,5.74,1,8,1,7,A006 H005 H006 H007 H008 H011 H013 H016
+owned,4.76,0,1,0,1,H016
+ownership,4.4,0,1,0,1,H016
+p,5.13,1,1,1,1,A011 H006
+package,4.46,0,6,0,1,H005
+packages,4.01,0,4,0,2,H004 H005
+page,5.12,1,7,1,7,A002 H001 H002 H003 H004 H006 H011 H019
+pair,4.72,0,1,0,1,H008
+palette,3.74,2,1,1,1,A015 H015
+panel,4.55,19,6,4,3,A010 A011 A013 A015 H001 H007 H016
+panels,4.06,0,1,0,1,H007
+paper,5.07,0,1,0,1,H014
+parameter,3.57,0,2,0,2,H009 H013
+parameters,4.0,2,2,2,1,A011 A012 H012
+parent,4.57,1,5,1,2,A018 H011 H016
+part,5.78,5,5,2,4,A012 A013 H007 H010 H013 H016
+particular,5.0,3,1,2,1,A015 A019 H004
+particularly,4.96,4,0,2,0,A006 A007
+parties,4.89,0,1,0,1,H004
+parts,5.07,2,0,1,0,A012
+party,5.49,1,2,1,2,A012 H004 H013
+pass,5.05,2,0,1,0,A012
+passes,4.45,1,1,1,1,A012 H011
+paste,3.91,5,2,4,2,A014 A016 A018 A019 H013 H014
+pasting,2.8,0,2,0,2,H013 H014
+patch,4.2,0,2,0,1,H012
+path,4.71,12,6,4,4,A005 A011 A015 A016 H003 H004 H005 H016
+paths,4.02,2,3,1,2,A020 H004 H016
+pattern,4.56,0,6,0,2,H013 H016
+patterns,4.41,0,3,0,2,H013 H016
+pause,4.0,0,1,0,1,H013
+pc,4.53,0,2,0,2,H002 H012
+pcto,,0,1,0,1,H002
+perfect,5.2,0,1,0,1,H011
+perfectly,4.61,1,1,1,1,A015 H001
+perform,4.66,5,1,5,1,A007 A011 A012 A017 A020 H007
+performance,5.16,1,2,1,2,A007 H008 H011
+performed,4.68,1,0,1,0,A007
+perhaps,5.09,0,1,0,1,H012
+periods,4.33,1,0,1,0,A017
+permission,4.5,2,3,1,1,A020 H016
+permissions,3.11,0,4,0,3,H003 H005 H016
+persists,3.31,4,0,2,0,A006 A017
+perspective,4.56,2,0,1,0,A007
+physical,4.94,1,0,1,0,A012
+picture,5.13,0,1,0,1,H013
+pictures,4.92,0,2,0,1,H019
+pin,4.28,1,0,1,0,A004
+pink,4.52,0,1,0,1,H011
+pipes,3.95,1,0,1,0,A011
+place,5.71,3,1,1,1,A010 H006
+placed,4.85,0,1,0,1,H004
+plain,4.43,0,1,0,1,H014
+plan,5.29,0,1,0,1,H016
+plane,4.72,1,0,1,0,A011
+play,5.61,3,4,2,3,A006 A012 H010 H012 H017
+playback,3.33,7,6,5,2,A002 A006 A010 A012 A017 H006 H017
+played,5.23,0,2,0,1,H012
+playing,5.37,0,3,0,2,H006 H012
+plays,4.84,1,1,1,1,A010 H012
+plucked,3.18,1,0,1,0,A012
+plug,4.14,8,0,2,0,A002 A012
+plugin,3.28,3,0,1,0,A020
+plugins,3.08,3,0,1,0,A020
+png,3.36,0,1,0,1,H020
+point,5.54,11,6,1,3,A011 H011 H013 H016
+points,5.23,13,10,1,1,A011 H011
+policies,4.71,0,1,0,1,H003
+policy,5.17,0,2,0,2,H013 H016
+poly,3.64,0,2,0,1,H011
+populate,2.87,0,1,0,1,H019
+port,4.73,0,1,0,1,H012
+portable,3.97,0,1,0,1,H001
+portal,4.0,3,0,1,0,A019
+portions,3.98,1,0,1,0,A011
+ports,4.07,0,3,0,1,H012
+position,5.21,9,5,3,3,A010 A011 A015 H010 H013 H015
+positioned,3.79,2,0,2,0,A011 A012
+positions,4.63,3,0,2,0,A012 A015
+possible,5.36,3,3,2,3,A013 A019 H001 H012 H013
+possibly,4.77,0,2,0,2,H017 H018
+post,5.43,0,1,0,1,H014
+potential,5.01,0,1,0,1,H018
+potentially,4.39,2,1,2,1,A017 A019 H016
+preceding,3.74,2,0,2,0,A017 A020
+precise,4.13,0,2,0,1,H011
+predefined,2.65,1,0,1,0,A011
+prefer,4.57,1,1,1,1,A007 H009
+preferably,3.71,0,1,0,1,H018
+preference,4.11,1,0,1,0,A007
+preferences,3.88,14,15,6,4,A002 A006 A007 A008 A009 A020 H006 H007 H009 H014
+preferred,4.35,5,1,4,1,A006 A007 A009 A014 H011
+prepare,4.55,1,0,1,0,A018
+prepopulated,,0,1,0,1,H019
+prerequisites,2.96,0,2,0,2,H013 H016
+present,5.18,1,0,1,0,A013
+preserve,4.19,2,1,2,1,A007 A020 H005
+preserves,3.36,2,0,2,0,A012 A018
+preserving,3.73,2,0,1,0,A015
+preset,2.94,3,1,1,1,A012 H012
+presets,2.65,0,1,0,1,H012
+press,5.16,12,6,4,3,A011 A013 A015 A018 H012 H013 H014
+pressing,4.08,2,0,1,0,A012
+prevent,4.79,4,0,3,0,A007 A010 A020
+preventing,4.12,1,0,1,0,A017
+preventpreviously,,0,1,0,1,H008
+prevents,3.89,2,0,2,0,A010 A011
+preview,3.96,0,3,0,1,H010
+previous,5.0,3,2,3,2,A007 A013 A016 H011 H013
+previously,4.83,3,2,2,2,A012 A019 H001 H007
+principle,4.34,0,1,0,1,H012
+printer,3.93,0,1,0,1,H014
+priority,4.41,1,1,1,1,A017 H008
+problem,5.4,9,7,6,3,A006 A007 A013 A017 A019 A020 H016 H017 H019
+problems,5.19,3,2,2,2,A006 A013 H016 H020
+procedure,4.44,5,3,4,2,A006 A012 A015 A020 H012 H016
+procedures,4.36,4,0,2,0,A017 A020
+proceed,4.18,4,0,3,0,A001 A003 A004
+proceeding,3.66,2,0,2,0,A002 A018
+process,5.26,2,5,2,2,A003 A011 H002 H019
+processed,3.96,0,1,0,1,H008
+processing,4.46,2,0,2,0,A002 A008
+processor,3.87,0,3,0,3,H005 H014 H018
+produce,4.78,1,2,1,2,A012 H012 H018
+produces,4.19,4,0,2,0,A011 A015
+producing,4.45,1,0,1,0,A008
+production,5.14,2,1,2,1,A002 A008 H013
+profile,4.82,4,0,1,0,A011
+profiles,3.89,1,0,1,0,A011
+profit,4.7,1,0,1,0,A002
+program,5.27,1,8,1,3,A002 H002 H004 H009
+programming,4.37,1,0,1,0,A013
+progress,4.78,0,1,0,1,H013
+project,5.22,4,8,4,4,A005 A007 A008 A013 H003 H012 H013 H017
+projects,4.81,2,3,2,2,A007 A020 H003 H013
+prompt,3.86,2,4,2,1,A002 A004 H016
+prompted,3.88,0,3,0,3,H002 H003 H012
+prompts,3.34,0,3,0,2,H003 H016
+proper,4.72,0,2,0,2,H018 H019
+properly,4.64,0,1,0,1,H017
+properties,4.65,1,3,1,2,A020 H007 H013
+proportion,4.11,1,0,1,0,A015
+proposed,4.71,4,2,1,1,A013 H013
+protected,4.51,1,2,1,1,A020 H016
+protection,4.85,0,2,0,1,H016
+protects,3.75,0,1,0,1,H016
+provide,5.15,4,7,2,4,A007 A019 H004 H007 H013 H019
+provided,5.02,3,0,3,0,A005 A013 A019
+provider,4.1,0,1,0,1,H013
+providers,4.13,0,2,0,2,H003 H013
+provides,4.8,10,3,5,3,A007 A010 A011 A013 A015 H003 H013 H018
+providing,4.72,2,1,2,1,A013 A019 H013
+publickey,,0,1,0,1,H016
+publish,4.1,0,1,0,1,H016
+pull,4.82,0,6,0,1,H016
+pulling,4.35,0,1,0,1,H016
+purchase,4.71,0,2,0,1,H002
+purchasing,4.06,2,0,1,0,A002
+purple,4.32,1,0,1,0,A015
+purpose,4.88,0,1,0,1,H013
+push,4.82,0,12,0,1,H016
+pushing,4.44,0,2,0,1,H016
+puzzle,3.96,1,0,1,0,A004
+quality,5.11,1,0,1,0,A007
+quantization,2.54,10,0,1,0,A012
+quantize,1.56,2,0,1,0,A012
+quantized,2.27,1,0,1,0,A012
+quarantined,2.95,1,0,1,0,A020
+quarter,4.72,2,0,1,0,A012
+questions,5.15,2,1,1,1,A019 H013
+quick,4.98,1,0,1,0,A013
+quicker,3.92,0,1,0,1,H006
+quickly,5.0,0,1,0,1,H014
+r,5.35,1,2,1,1,A011 H012
+radial,3.45,7,5,1,1,A015 H015
+radius,3.86,1,0,1,0,A011
+range,5.12,5,0,4,0,A002 A007 A008 A014
+ranges,4.05,4,0,2,0,A002 A008
+rate,5.14,1,2,1,2,A006 H008 H017
+rather,5.32,3,3,2,3,A007 A011 H013 H016 H018
+ratio,4.37,4,0,2,0,A010 A015
+re,5.23,0,6,0,4,H004 H008 H010 H018
+reach,4.94,0,1,0,1,H015
+reaches,4.16,1,0,1,0,A011
+read,5.54,1,6,1,3,A003 H002 H005 H016
+readability,2.75,1,0,1,0,A007
+ready,5.28,1,1,1,1,A005 H016
+real,5.6,0,1,0,1,H019
+really,5.97,0,1,0,1,H018
+reaper,3.3,16,6,3,3,A002 A008 A012 H002 H008 H012
+rebase,1.81,0,1,0,1,H016
+receive,4.85,1,0,1,0,A002
+recent,5.04,1,4,1,3,A019 H013 H016 H018
+recently,5.02,1,0,1,0,A020
+recognize,4.52,3,0,3,0,A006 A007 A016
+recognized,4.52,1,0,1,0,A016
+recommend,4.61,0,4,0,2,H004 H018
+recommended,4.5,8,2,3,2,A006 A007 A018 H016 H019
+recommends,3.77,0,1,0,1,H013
+record,5.21,8,3,1,2,A012 H012 H017
+recorded,4.66,7,1,2,1,A006 A012 H012
+recordedmaterial,,0,1,0,1,H008
+recordedwith,,0,1,0,1,H008
+recording,4.51,29,19,6,4,A002 A006 A008 A010 A012 A017 H006 H008 H012 H017
+recordings,3.9,3,0,2,0,A006 A012
+records,4.9,0,1,0,1,H016
+recovery,4.58,1,1,1,1,A007 H016
+recreate,3.52,0,1,0,1,H004
+rectangle,3.24,3,0,1,0,A015
+recursion,2.65,0,1,0,1,H013
+red,5.32,1,3,1,2,A010 H010 H011
+reduce,4.73,2,2,2,2,A006 A015 H013 H016
+reduces,3.98,0,1,0,1,H020
+reducing,4.36,1,0,1,0,A012
+refer,4.45,0,1,0,1,H011
+reference,4.74,0,1,0,1,H016
+references,4.42,2,2,1,1,A014 H014
+reflected,4.12,1,0,1,0,A015
+register,4.59,1,2,1,2,A004 H001 H019
+registered,4.52,0,1,0,1,H001
+regular,4.95,1,3,1,2,A007 H016 H018
+regularly,4.52,0,1,0,1,H018
+reinstallation,1.6,2,0,1,0,A020
+rejected,4.37,0,1,0,1,H016
+rejection,3.9,0,2,0,1,H016
+rejects,3.67,0,2,0,1,H016
+related,5.1,5,4,3,1,A007 A010 A019 H013
+relationship,5.15,1,0,1,0,A007
+relative,4.48,1,1,1,1,A015 H013
+release,5.09,2,4,2,2,A011 A012 H005 H019
+released,5.05,0,2,0,1,H001
+relevant,4.61,2,5,1,1,A019 H013
+reliable,4.29,0,1,0,1,H018
+reliably,3.4,1,0,1,0,A017
+reload,3.26,1,0,1,0,A007
+relying,3.81,0,2,0,1,H013
+remain,4.83,2,1,1,1,A007 H011
+remains,4.8,1,2,1,1,A010 H016
+remote,4.41,0,19,0,1,H016
+removal,4.35,0,1,0,1,H005
+remove,4.71,6,5,3,3,A011 A015 A019 H001 H004 H016
+removes,3.72,1,0,1,0,A002
+removing,4.26,1,1,1,1,A011 H016
+render,3.78,1,0,1,0,A011
+rendered,3.88,1,0,1,0,A007
+rendering,3.79,6,0,1,0,A007
+reopen,3.42,1,1,1,1,A012 H005
+repeat,4.49,5,2,5,1,A006 A011 A012 A013 A015 H013
+repeated,4.28,2,1,1,1,A015 H016
+repeatedly,4.21,0,2,0,1,H016
+repeats,3.55,2,0,1,0,A015
+repetitions,2.78,1,0,1,0,A015
+replace,4.58,1,1,1,1,A016 H015
+replaced,4.55,0,1,0,1,H017
+replaces,3.63,1,1,1,1,A020 H004
+replacing,4.15,0,1,0,1,H009
+report,5.32,12,12,1,1,A019 H019
+reported,5.0,3,0,1,0,A019
+reporting,4.54,3,7,1,1,A019 H019
+reports,4.9,4,5,1,1,A019 H016
+reposition,2.71,1,0,1,0,A015
+repositioned,2.44,2,0,1,0,A010
+repositories,2.84,0,3,0,1,H016
+repository,3.43,0,32,0,2,H003 H016
+represent,4.58,0,3,0,2,H011 H013
+representation,4.34,0,1,0,1,H011
+representative,4.57,0,1,0,1,H013
+representing,4.36,1,1,1,1,A015 H011
+represents,4.48,0,1,0,1,H015
+reproduce,3.63,6,5,1,2,A019 H016 H019
+reproduced,3.46,1,0,1,0,A019
+reproducible,2.7,1,2,1,1,A019 H019
+reproducing,3.04,1,0,1,0,A019
+reproduction,3.79,3,0,1,0,A019
+request,4.76,0,5,0,4,H008 H013 H016 H017
+requests,4.28,0,2,0,1,H013
+require,4.78,1,5,1,4,A020 H003 H004 H006 H016
+required,5.02,13,4,8,2,A002 A006 A007 A008 A012 A016 A019 A020 H016 H019
+requirement,4.26,0,1,0,1,H005
+requirements,4.64,4,4,3,4,A006 A012 A013 H001 H003 H004 H005
+requires,4.67,0,1,0,1,H001
+reset,3.83,2,4,1,3,A020 H006 H010 H018
+resets,2.65,0,1,0,1,H007
+resetting,2.81,1,1,1,1,A020 H007
+resize,2.48,4,0,2,0,A010 A015
+resized,2.21,2,0,1,0,A010
+resizing,2.2,1,0,1,0,A015
+resolution,4.59,4,0,2,0,A007 A011
+resolve,4.17,6,3,3,1,A017 A019 A020 H016
+resources,4.91,1,0,1,0,A007
+respond,4.53,2,1,1,1,A019 H017
+rest,5.23,0,1,0,1,H013
+restart,3.68,4,2,3,1,A006 A009 A016 H016
+restarting,2.92,1,0,1,0,A016
+restore,4.18,2,3,2,2,A018 A020 H016 H018
+restored,4.12,2,1,2,1,A018 A020 H018
+restores,3.05,1,0,1,0,A020
+restoring,3.72,3,0,1,0,A018
+restrict,3.8,0,1,0,1,H003
+restrictionby,,0,1,0,1,H012
+restrictions,4.31,1,0,1,0,A020
+restricts,3.12,1,0,1,0,A011
+result,5.18,0,4,0,3,H013 H015 H016
+resulting,4.48,2,0,2,0,A011 A015
+results,5.23,2,2,1,2,A019 H013 H016
+resume,4.12,0,1,0,1,H013
+retain,4.16,1,0,1,0,A012
+retained,4.07,1,0,1,0,A007
+retrying,1.63,0,1,0,1,H016
+return,5.19,3,1,2,1,A006 A007 H013
+reveal,4.43,1,0,1,0,A015
+revenue,4.64,1,0,1,0,A002
+reverb,2.92,1,0,1,0,A012
+reverse,4.37,4,0,1,0,A015
+reverted,3.14,0,1,0,1,H007
+review,5.12,4,9,3,2,A003 A013 A019 H013 H016
+rewrote,2.75,0,1,0,1,H016
+rhythmic,3.39,1,0,1,0,A012
+ribbon,3.81,1,0,1,0,A011
+rich,4.91,0,1,0,1,H014
+right,5.96,7,2,5,2,A001 A006 A011 A015 A017 H010 H014
+rights,5.19,0,2,0,1,H001
+risk,5.05,0,1,0,1,H007
+ropes,3.66,1,0,1,0,A011
+rotate,3.58,1,0,1,0,A011
+rotated,3.33,1,0,1,0,A011
+round,5.14,0,1,0,1,H012
+rounded,3.98,1,0,1,0,A011
+row,4.6,0,1,0,1,H015
+rtf,2.4,0,1,0,1,H014
+rule,4.94,0,5,0,1,H016
+rules,5.06,0,3,0,1,H016
+run,5.49,2,24,2,10,A002 A012 H001 H002 H003 H004 H005 H007 H009 H013 H016 H019
+running,5.23,2,5,1,3,A010 H004 H007 H016
+runs,4.84,0,1,0,1,H003
+runtime,3.08,0,1,0,1,H013
+safe,5.07,0,2,0,1,H016
+same,5.8,8,5,6,4,A012 A015 A016 A018 A019 A020 H005 H011 H012 H016
+sample,4.53,6,3,2,3,A006 A015 H008 H013 H017
+samplerate,,0,1,0,1,H008
+sandboxed,1.45,0,1,0,1,H004
+save,5.14,4,9,3,6,A004 A007 A019 H005 H007 H009 H012 H013 H014
+saved,4.67,2,2,2,1,A007 A013 H007
+saving,4.59,3,1,2,1,A007 A020 H007
+scale,4.83,1,1,1,1,A007 H012
+scene,4.97,23,2,3,1,A007 A010 A019 H010
+scenes,4.58,2,1,2,1,A010 A019 H010
+screen,4.85,8,6,6,4,A002 A005 A007 A010 A015 A017 H002 H008 H010 H019
+screens,4.03,0,1,0,1,H006
+screenshots,3.53,1,0,1,0,A019
+script,4.36,0,1,0,1,H004
+scripting,3.07,1,0,1,0,A007
+scroll,3.86,2,0,1,0,A014
+sculpting,2.88,2,0,2,0,A007 A011
+search,4.96,11,9,8,2,A001 A003 A007 A011 A012 A016 A019 A020 H007 H016
+searching,4.36,0,2,0,2,H001 H007
+second,5.63,5,0,2,0,A011 A016
+secondary,4.53,2,0,1,0,A013
+seconds,4.86,1,1,1,1,A002 H004
+section,5.0,9,11,6,9,A002 A008 A009 A011 A012 A016 H001 H002 H006 H007 H009 H010 H011 H016 H019
+sectional,3.44,3,0,1,0,A011
+sections,4.36,0,8,0,3,H006 H007 H019
+see,6.1,0,25,0,12,H001 H002 H003 H004 H005 H007 H010 H011 H012 H013 H016 H017
+segment,4.26,0,1,0,1,H011
+segments,3.98,2,0,1,0,A011
+select,4.45,116,27,18,8,A001 A002 A003 A005 A006 A007 A008 A009 A010 A011 A012 A013 A014 A015 A017 A018 A019 A020 H002 H004 H009 H012 H013 H014 H015 H016
+selectdevice,,0,1,0,1,H008
+selected,4.68,16,10,10,5,A002 A008 A010 A011 A012 A014 A015 A017 A018 A020 H008 H010 H011 H015 H016
+selecting,3.81,2,0,2,0,A008 A012
+selection,4.62,7,1,5,1,A002 A008 A009 A011 A012 H012
+self,5.25,0,1,0,1,H001
+send,5.11,0,1,0,1,H014
+sensitive,4.46,0,1,0,1,H016
+sentences,4.13,0,2,0,1,H019
+separate,4.83,2,2,2,2,A011 A018 H005 H015
+separated,4.3,1,0,1,0,A011
+separating,3.69,1,0,1,0,A011
+sequence,4.35,1,0,1,0,A019
+sequential,3.29,0,2,0,1,H012
+sequentially,2.87,0,1,0,1,H012
+series,5.35,0,1,0,1,H012
+server,4.46,0,1,0,1,H018
+servers,4.05,0,1,0,1,H018
+service,5.49,0,1,0,1,H016
+session,4.72,0,2,0,2,H007 H013
+sessions,4.48,0,1,0,1,H013
+set,5.59,12,24,6,12,A006 A008 A011 A012 A015 A019 H001 H004 H006 H008 H009 H010 H011 H012 H013 H014 H016 H020
+sets,4.69,0,1,0,1,H009
+setting,4.77,10,8,6,5,A006 A007 A010 A011 A015 A017 H006 H008 H009 H013 H016
+settings,4.23,40,27,7,10,A006 A007 A009 A010 A011 A012 A020 H001 H002 H006 H007 H009 H011 H013 H014 H017 H019
+setup,4.09,4,8,2,4,A002 A005 H003 H004 H005 H011
+setups,2.92,2,0,2,0,A007 A019
+several,5.39,2,3,2,3,A007 A010 H010 H011 H013
+shade,4.16,1,0,1,0,A015
+shading,3.3,3,0,2,0,A007 A011
+shape,4.72,11,4,2,2,A011 A015 H005 H011
+shaped,4.38,1,2,1,1,A004 H015
+shapes,3.99,3,3,1,1,A011 H011
+shaping,3.72,1,0,1,0,A011
+share,5.2,0,6,0,3,H004 H010 H016
+shared,4.68,0,1,0,1,H016
+sharing,4.66,0,1,0,1,H016
+sharp,4.48,0,1,0,1,H011
+shift,4.57,4,2,4,2,A010 A011 A014 A015 H013 H014
+shifts,4.01,1,0,1,0,A011
+shipped,4.03,0,1,0,1,H006
+short,5.33,1,3,1,2,A006 H013 H019
+shortcut,3.35,6,4,4,3,A001 A003 A005 A007 H006 H009 H012
+shortcuts,3.16,7,1,3,1,A007 A011 A013 H013
+show,5.68,0,13,0,4,H010 H013 H015 H019
+showing,4.88,0,6,0,3,H006 H013 H016
+shown,4.9,0,4,0,3,H007 H012 H013
+shows,5.23,0,5,0,4,H006 H010 H013 H016
+side,5.5,3,10,3,3,A007 A011 A013 H001 H005 H013
+sidebar,3.07,3,1,1,1,A013 H009
+sign,5.08,2,2,2,2,A013 A019 H003 H016
+signals,4.28,1,0,1,0,A012
+signing,4.4,0,1,0,1,H016
+similar,5.21,0,3,0,3,H011 H019 H020
+similarly,4.3,1,1,1,1,A010 H013
+simple,5.08,0,1,0,1,H013
+simpler,3.83,1,0,1,0,A019
+simplest,3.65,0,1,0,1,H011
+simplified,3.69,3,0,1,0,A019
+simplify,3.46,1,0,1,0,A019
+simplifying,3.05,1,0,1,0,A019
+simply,5.08,0,1,0,1,H014
+simulate,3.44,1,0,1,0,A015
+simultaneously,4.17,0,1,0,1,H008
+single,5.41,1,2,1,2,A010 H008 H018
+singleton,3.15,0,1,0,1,H013
+site,5.22,0,1,0,1,H014
+sites,4.74,0,1,0,1,H019
+situations,4.47,0,1,0,1,H010
+size,5.13,4,4,4,2,A010 A011 A015 A019 H008 H010
+sky,4.72,2,0,1,0,A015
+slider,3.21,1,0,1,0,A015
+sliders,2.99,1,0,1,0,A015
+slideshow,2.94,1,0,1,0,A010
+slot,4.09,1,0,1,0,A019
+slots,3.83,2,0,1,0,A019
+small,5.51,0,3,0,2,H005 H013
+smaller,4.8,0,1,0,1,H010
+smooth,4.4,3,3,1,1,A011 H011
+smoother,3.35,2,0,2,0,A011 A015
+smoothest,2.65,0,1,0,1,H011
+smoothness,2.85,3,0,1,0,A011
+snapping,3.47,1,1,1,1,A012 H010
+snare,3.25,1,0,1,0,A012
+snooze,2.98,0,1,0,1,H013
+so,6.52,1,11,1,6,A019 H001 H004 H006 H013 H016 H019
+soft,4.68,0,1,0,1,H012
+soften,3.36,1,0,1,0,A015
+software,4.77,7,5,5,4,A002 A003 A007 A008 A020 H004 H005 H008 H012
+solid,4.73,2,0,2,0,A010 A020
+solutions,4.5,1,0,1,0,A013
+solving,3.99,2,0,1,0,A013
+sometimes,5.28,0,2,0,1,H013
+sound,5.15,6,19,3,3,A006 A012 A017 H008 H012 H017
+sounds,4.97,2,2,2,1,A007 A012 H012
+source,5.15,30,15,3,2,A005 A006 A010 H010 H016
+sources,4.84,18,8,1,2,A010 H003 H010
+space,5.23,1,1,1,1,A011 H013
+spans,3.48,0,1,0,1,H015
+sparkle,3.38,1,0,1,0,A013
+speaker,4.49,1,0,1,0,A017
+speakers,4.24,3,0,3,0,A006 A010 A017
+specific,5.03,7,10,4,7,A007 A010 A013 A019 H005 H007 H010 H011 H013 H014 H019
+specifically,4.65,0,1,0,1,H018
+specify,3.78,7,5,5,3,A002 A007 A008 A019 A020 H008 H013 H019
+specifying,3.17,0,1,0,1,H019
+speed,5.0,2,0,2,0,A007 A010
+spherical,3.39,1,0,1,0,A015
+spiral,3.85,1,0,1,0,A011
+spirals,2.91,1,0,1,0,A011
+splash,3.85,1,0,1,0,A007
+spline,2.46,0,4,0,1,H011
+splines,2.21,0,9,0,1,H011
+split,4.65,0,1,0,1,H006
+spring,4.92,1,0,1,0,A011
+square,4.84,0,5,0,1,H015
+squiggles,2.08,0,1,0,1,H013
+stable,4.48,0,2,0,1,H003
+staged,3.83,0,3,0,1,H016
+stages,4.43,0,1,0,1,H016
+staging,3.65,0,1,0,1,H016
+standard,5.03,0,2,0,1,H016
+start,5.56,6,15,5,11,A001 A005 A006 A011 A012 H001 H003 H004 H005 H008 H009 H013 H014 H015 H016 H017
+starting,5.07,1,4,1,3,A007 H003 H013 H019
+startrecording,,0,1,0,1,H012
+starts,4.83,2,2,1,1,A007 H009
+startup,3.83,4,1,3,1,A002 A007 A019 H007
+stash,3.54,0,1,0,1,H016
+state,5.78,1,3,1,2,A018 H006 H007
+statement,4.97,0,1,0,1,H013
+status,4.87,1,0,1,0,A013
+stays,4.26,0,1,0,1,H012
+step,5.13,0,1,0,1,H019
+steps,4.73,4,10,1,3,A019 H013 H016 H019
+stereo,3.77,1,0,1,0,A006
+still,5.92,3,4,2,3,A012 A019 H004 H013 H016
+stop,5.52,9,6,2,3,A006 A015 H012 H015 H016
+stops,4.4,5,2,1,2,A015 H015 H016
+storage,4.57,4,4,1,1,A018 H018
+store,5.02,1,3,1,3,A018 H011 H016 H018
+stored,4.18,0,5,0,2,H007 H016
+straight,5.04,3,4,2,3,A011 A015 H011 H014 H015
+stream,4.62,1,2,1,2,A010 H010 H017
+strengths,3.83,0,1,0,1,H013
+stretch,4.35,0,1,0,1,H010
+stripe,3.51,1,0,1,0,A015
+stroke,4.27,1,1,1,1,A015 H015
+strongly,4.47,0,1,0,1,H018
+stub,3.08,0,1,0,1,H013
+student,5.02,0,1,0,1,H013
+studio,4.66,1,0,1,0,A019
+style,5.11,3,3,1,2,A014 H013 H014
+subdivide,2.27,2,0,1,0,A011
+subdividing,1.99,2,0,1,0,A011
+subfolders,1.6,0,2,0,2,H005 H018
+submit,4.28,2,0,1,0,A019
+submitting,3.56,2,0,1,0,A019
+subscription,4.06,0,2,0,2,H005 H013
+subsequent,4.39,2,1,2,1,A012 A013 H013
+subsequently,4.23,1,0,1,0,A007
+substitute,4.17,0,1,0,1,H018
+subtab,,1,0,1,0,A018
+succeed,4.29,0,1,0,1,H016
+succeeded,4.14,0,1,0,1,H016
+succeeds,3.47,0,1,0,1,H016
+successful,4.94,1,1,1,1,A019 H016
+successfully,4.45,2,0,2,0,A016 A017
+successive,3.85,0,1,0,1,H009
+such,5.84,27,9,10,6,A006 A007 A010 A011 A012 A014 A017 A018 A019 A020 H004 H012 H014 H016 H018 H020
+suggest,4.75,2,6,1,2,A013 H013 H017
+suggested,4.68,0,4,0,2,H013 H016
+suggesting,4.25,0,1,0,1,H013
+suggestion,4.23,5,16,1,1,A013 H013
+suggestions,4.24,5,53,1,1,A013 H013
+suggests,4.49,0,5,0,1,H013
+suitable,4.38,3,0,2,0,A007 A020
+sum,4.34,0,1,0,1,H013
+support,5.53,2,7,2,3,A011 A020 H004 H011 H020
+supported,4.68,0,1,0,1,H013
+supporting,4.71,1,0,1,0,A019
+supports,4.42,2,5,2,5,A002 A020 H001 H014 H016 H017 H020
+sure,5.67,4,9,3,7,A010 A018 A020 H001 H002 H004 H012 H016 H018 H019
+surface,4.83,3,2,2,1,A007 A011 H011
+surrounding,4.49,0,1,0,1,H013
+swapped,3.37,0,1,0,1,H013
+switch,4.6,0,1,0,1,H007
+switched,4.14,0,1,0,1,H012
+switching,4.06,0,1,0,1,H005
+symbol,4.31,0,1,0,1,H013
+symbolized,2.85,0,1,0,1,H015
+symbolizes,3.04,0,1,0,1,H015
+symlink,1.45,0,1,0,1,H004
+symptom,3.64,0,1,0,1,H016
+sync,3.86,1,4,1,2,A018 H016 H018
+synchronization,3.11,0,1,0,1,H016
+synchronize,2.71,1,0,1,0,A004
+syncing,2.9,0,2,0,1,H018
+syntax,3.53,0,2,0,2,H013 H016
+synth,3.35,0,1,0,1,H012
+synthesizer,2.81,0,2,0,1,H012
+synths,2.96,0,1,0,1,H012
+system,5.56,15,17,9,11,A001 A002 A005 A007 A008 A016 A017 A019 A020 H003 H004 H005 H006 H008 H009 H014 H016 H017 H018 H019
+systems,5.07,1,1,1,1,A005 H018
+t,5.43,1,0,1,0,A011
+tab,3.96,19,2,5,2,A007 A011 A015 A017 A018 H001 H014
+table,5.05,0,1,0,1,H016
+tablet,4.05,1,0,1,0,A007
+tablets,3.91,1,0,1,0,A007
+tabs,3.61,2,0,2,0,A007 A017
+take,5.92,4,1,3,1,A005 A009 A017 H006
+taken,5.33,0,1,0,1,H019
+takes,5.18,0,1,0,1,H018
+taper,3.3,3,0,1,0,A011
+tarball,1.34,0,4,0,1,H004
+tarballs,1.12,0,1,0,1,H004
+task,4.65,0,1,0,1,H013
+tasks,4.23,3,1,1,1,A007 H013
+team,5.67,0,3,0,2,H016 H019
+techniques,4.51,0,1,0,1,H010
+template,3.71,0,2,0,1,H019
+templates,3.3,0,1,0,1,H007
+temporarily,4.06,0,1,0,1,H013
+temporary,4.48,0,3,0,1,H013
+terminal,4.31,3,5,2,2,A013 A016 H004 H016
+ternary,2.52,0,2,0,1,H013
+test,5.19,7,0,2,0,A017 A019
+testing,4.67,3,1,2,1,A006 A019 H007
+tests,4.67,0,2,0,1,H013
+text,5.01,11,15,3,5,A007 A010 A013 H007 H010 H013 H014 H019
+texture,3.93,1,0,1,0,A007
+textures,3.48,1,0,1,0,A007
+texturing,2.21,1,0,1,0,A007
+theactual,,0,1,0,1,H012
+thechannel,,0,1,0,1,H012
+thecommand,,0,1,0,1,H012
+thedirect,,0,1,0,1,H008
+thefollowing,1.29,0,1,0,1,H008
+themaster,,0,2,0,1,H012
+theme,4.62,2,0,2,0,A006 A007
+themes,4.19,6,0,2,0,A006 A007
+then,6.07,7,28,6,11,A003 A005 A007 A013 A017 A018 H001 H002 H003 H004 H008 H009 H012 H013 H014 H015 H016
+thenchoose,,0,1,0,1,H012
+thenthese,,0,1,0,1,H008
+theportable,,0,1,0,1,H002
+thepreset,,0,1,0,1,H012
+thesection,,0,1,0,1,H012
+thicker,3.6,1,0,1,0,A011
+thickness,3.75,5,0,1,0,A011
+thinner,3.56,1,0,1,0,A011
+third,5.32,1,3,1,2,A012 H004 H013
+thiskeyboard,,0,1,0,1,H012
+threadpriorityassigning,,0,1,0,1,H008
+threads,3.85,0,2,0,1,H008
+ticked,3.06,0,1,0,1,H008
+tiff,3.03,0,1,0,1,H020
+tilt,3.66,0,1,0,1,H011
+time,6.29,6,8,5,6,A002 A005 A012 A015 A018 H006 H010 H012 H013 H018 H019
+timeline,4.15,1,0,1,0,A012
+timer,3.68,0,1,0,1,H005
+times,5.56,0,2,0,2,H009 H018
+timestamps,2.22,0,1,0,1,H016
+timing,4.29,2,0,1,0,A012
+title,5.1,3,3,1,2,A019 H013 H019
+toaccept,,0,1,0,1,H002
+toalter,,0,1,0,1,H012
+tobe,2.57,0,1,0,1,H008
+together,5.46,4,1,2,1,A010 A012 H020
+toggle,3.09,1,1,1,1,A011 H012
+too,5.95,0,1,0,1,H015
+tool,4.56,11,8,2,1,A011 A015 H015
+toolbar,2.73,5,2,5,1,A004 A011 A012 A015 A017 H013
+toolbars,2.13,0,1,0,1,H006
+tools,4.59,0,1,0,1,H005
+tooltips,1.76,2,0,1,0,A007
+top,5.57,4,5,4,4,A002 A006 A013 A016 H007 H009 H010 H015
+tostart,,0,1,0,1,H002
+toyou,1.28,0,1,0,1,H002
+trace,4.19,0,5,0,1,H016
+track,5.02,18,9,2,2,A008 A012 H012 H019
+tracked,3.95,0,3,0,1,H016
+tracking,4.25,0,8,0,1,H016
+tracks,4.45,10,5,4,3,A002 A006 A008 A012 H006 H008 H012
+trained,4.58,0,1,0,1,H013
+transform,4.04,0,1,0,1,H015
+transformed,4.08,0,1,0,1,H011
+transition,4.46,8,0,1,0,A015
+transitions,3.59,2,0,1,0,A015
+translators,3.26,0,1,0,1,H009
+transparency,3.9,3,2,2,1,A015 A020 H020
+transparent,4.01,8,3,2,2,A015 A020 H015 H020
+treats,4.06,0,1,0,1,H013
+trial,4.87,0,1,0,1,H005
+tricks,4.15,0,1,0,1,H013
+tried,5.16,0,1,0,1,H016
+trigger,4.25,4,1,3,1,A012 A013 A019 H016
+triggered,3.99,0,1,0,1,H016
+trouble,4.79,0,1,0,1,H004
+troubleshoot,2.55,0,1,0,1,H016
+troubleshooting,2.96,3,5,3,5,A006 A016 A020 H003 H004 H012 H013 H019
+true,5.4,0,1,0,1,H013
+trust,5.13,0,1,0,1,H003
+try,5.5,4,6,2,4,A017 A020 H003 H010 H017 H019
+tubes,3.94,1,0,1,0,A011
+tune,4.27,0,1,0,1,H012
+turn,5.32,0,2,0,2,H012 H016
+turned,5.09,0,2,0,2,H008 H020
+turns,4.76,1,0,1,0,A011
+tutorial,3.8,1,0,1,0,A014
+tutorials,3.46,0,1,0,1,H007
+tweak,3.27,0,1,0,1,H010
+type,5.27,9,11,5,4,A001 A010 A011 A013 A019 H005 H009 H011 H013
+types,4.85,9,4,4,3,A002 A010 A011 A015 H006 H011 H013
+typing,3.84,0,1,0,1,H013
+typo,3.3,0,1,0,1,H013
+typography,3.01,0,1,0,1,H005
+typos,3.01,0,1,0,1,H013
+u,5.11,1,0,1,0,A011
+unable,4.61,1,0,1,0,A020
+unavailable,3.63,0,1,0,1,H016
+unchanged,3.74,2,0,2,0,A005 A006
+uncheck,2.24,1,1,1,1,A017 H013
+underlying,4.17,1,0,1,0,A015
+understand,5.37,0,5,0,2,H006 H019
+undo,3.57,0,1,0,1,H007
+unexpected,4.23,0,1,0,1,H006
+unfamiliar,3.62,0,2,0,2,H003 H013
+unfinished,3.72,0,1,0,1,H016
+uniform,4.33,0,1,0,1,H011
+uninstall,2.95,1,1,1,1,A020 H001
+units,4.77,0,1,0,1,H006
+unlikely,4.31,0,1,0,1,H009
+unlocked,3.76,1,0,1,0,A010
+unnecessary,4.18,2,0,1,0,A019
+unsafe,3.67,0,1,0,1,H016
+unsaved,2.22,1,1,1,1,A007 H007
+unspecified,3.3,0,1,0,1,H013
+unstage,,0,1,0,1,H016
+unsuccessful,3.73,1,0,1,0,A019
+unsure,3.75,0,1,0,1,H008
+untracked,1.7,0,2,0,1,H016
+untrusted,2.08,0,1,0,1,H016
+unwanted,3.78,0,1,0,1,H006
+unwrapping,2.27,1,0,1,0,A011
+up,6.39,0,2,0,2,H010 H012
+upcoming,4.34,0,1,0,1,H003
+update,4.69,0,11,0,4,H001 H003 H004 H016
+updated,4.55,0,2,0,2,H001 H019
+updates,4.31,1,5,1,2,A017 H004 H013
+updating,3.69,0,8,0,2,H001 H013
+upgrade,4.24,0,2,0,2,H004 H005
+upload,3.99,0,1,0,1,H019
+uploaded,3.92,0,1,0,1,H018
+uploading,3.43,1,0,1,0,A019
+upstream,3.56,0,2,0,1,H016
+upward,3.71,1,0,1,0,A015
+url,3.86,2,0,1,0,A010
+urls,2.78,0,2,0,1,H016
+usability,3.01,1,0,1,0,A007
+usage,4.23,0,1,0,1,H003
+usb,3.98,2,1,2,1,A012 A018 H008
+use,5.81,37,53,11,13,A002 A005 A006 A007 A008 A011 A012 A013 A014 A015 A017 H001 H003 H005 H006 H008 H009 H010 H011 H012 H013 H014 H016 H018
+used,5.8,13,17,5,9,A002 A007 A010 A011 A015 H004 H006 H007 H008 H009 H010 H011 H012 H013
+useful,4.72,4,6,4,6,A007 A010 A011 A019 H005 H009 H010 H013 H015 H016
+user,4.69,1,4,1,3,A019 H003 H013 H016
+users,4.8,2,3,1,2,A007 H006 H014
+uses,4.88,4,9,4,6,A007 A011 A012 A020 H004 H005 H008 H009 H013 H016
+using,5.47,29,22,14,12,A001 A002 A003 A005 A007 A008 A010 A011 A012 A013 A014 A015 A017 A019 H004 H006 H008 H009 H010 H012 H013 H014 H015 H016 H018 H019
+usingyour,,0,1,0,1,H012
+usual,4.62,0,1,0,1,H011
+usually,5.15,0,3,0,2,H008 H016
+usuallypreferred,,0,1,0,1,H008
+utility,4.27,0,1,0,1,H018
+uv,3.63,1,0,1,0,A011
+valid,4.38,1,1,1,1,A020 H016
+validate,3.4,0,1,0,1,H009
+valuable,4.51,0,1,0,1,H007
+value,5.15,4,2,3,2,A011 A012 A013 H009 H013
+values,4.67,5,2,4,1,A006 A007 A011 A015 H016
+variable,4.12,3,3,2,2,A013 A016 H009 H013
+variables,3.97,1,1,1,1,A016 H009
+variant,3.78,0,1,0,1,H001
+various,5.12,0,2,0,1,H004
+vary,4.25,1,3,1,2,A011 H008 H013
+vector,3.99,3,1,1,1,A005 H005
+vegetation,3.77,0,1,0,1,H011
+velocities,2.91,1,0,1,0,A012
+verify,3.88,8,1,5,1,A013 A016 A017 A018 A019 H013
+version,5.07,13,16,7,7,A002 A004 A009 A014 A016 A019 A020 H001 H002 H004 H005 H013 H016 H018
+versioning,2.12,1,0,1,0,A007
+versions,4.35,0,2,0,1,H001
+vertical,4.15,1,0,1,0,A015
+vertically,3.46,1,0,1,0,A015
+vertices,2.96,2,1,1,1,A011 H011
+very,6.0,0,2,0,2,H009 H010
+video,5.43,3,0,1,0,A010
+videos,4.79,0,2,0,1,H019
+view,5.19,3,5,2,2,A012 A013 H013 H016
+viewing,4.08,0,2,0,1,H014
+viewport,2.14,7,1,1,1,A007 H013
+views,4.83,1,0,1,0,A007
+vignette,2.65,1,0,1,0,A015
+vim,2.69,0,1,0,1,H013
+vines,3.57,1,0,1,0,A011
+violation,4.15,0,1,0,1,H016
+virtual,4.32,7,2,2,1,A002 A012 H012
+visibility,3.78,1,0,1,0,A007
+visible,4.39,8,2,5,2,A004 A010 A011 A015 A020 H012 H016
+visit,5.04,1,1,1,1,A019 H002
+visualize,3.27,3,0,1,0,A007
+voice,5.07,2,1,1,1,A006 H012
+volume,4.76,2,0,2,0,A007 A012
+wait,5.35,4,3,3,3,A002 A003 A005 H002 H004 H013
+waiting,5.06,0,1,0,1,H016
+want,6.04,17,18,10,8,A002 A006 A007 A008 A010 A011 A012 A013 A014 A017 H008 H009 H010 H013 H014 H015 H016 H018
+warning,4.59,1,2,1,2,A020 H016 H018
+watch,5.34,0,1,0,1,H009
+way,6.01,1,7,1,7,A020 H006 H009 H013 H014 H015 H018 H019
+ways,5.06,0,4,0,4,H001 H006 H014 H016
+web,4.74,9,2,7,2,A001 A003 A004 A005 A012 A014 A016 H014 H019
+webcam,3.49,11,1,1,1,A010 H010
+webcams,2.78,0,1,0,1,H010
+website,5.09,12,2,8,1,A001 A002 A003 A007 A010 A016 A019 A020 H001
+weight,5.02,0,2,0,1,H011
+welcome,4.99,1,1,1,1,A005 H016
+well,6.03,1,5,1,4,A017 H001 H010 H013 H018
+wheel,4.5,1,0,1,0,A015
+whennew,,0,1,0,1,H008
+white,5.51,5,2,1,1,A015 H020
+whole,5.46,0,1,0,1,H013
+window,4.8,12,19,8,4,A001 A003 A007 A010 A016 A017 A018 A020 H007 H010 H013 H016
+wires,3.85,1,0,1,0,A011
+wish,5.18,1,7,1,4,A005 H002 H007 H008 H012
+wishto,,0,1,0,1,H008
+withwindows,,0,1,0,1,H002
+wizard,3.93,3,0,2,0,A003 A005
+word,5.26,0,3,0,3,H013 H014 H018
+words,5.25,0,1,0,1,H013
+work,5.96,6,10,3,5,A007 A017 A020 H006 H012 H013 H016 H019
+worked,5.16,1,0,1,0,A019
+workflow,3.16,2,2,1,2,A007 H005 H016
+working,5.45,4,8,4,3,A007 A008 A010 A018 H004 H013 H016
+works,5.29,1,1,1,1,A008 H016
+workspace,2.85,0,1,0,1,H016
+workstation,3.04,1,0,1,0,A002
+wrapper,3.16,0,1,0,1,H004
+write,5.03,0,6,0,2,H014 H016
+writing,5.07,1,2,1,1,A013 H013
+wrong,5.39,0,1,0,1,H016
+x,5.2,2,1,2,1,A011 A015 H013
+yellow,4.69,0,2,0,1,H011
+yet,5.54,0,2,0,2,H001 H010
+yournamed,,0,1,0,1,H012
+yourreaper,,0,1,0,1,H002
+z,4.47,1,1,1,1,A011 H013
+zip,3.87,0,2,0,1,H001
+zotero,1.4,0,4,0,2,H004 H018
+zxcvbvcxz,,0,1,0,1,H012

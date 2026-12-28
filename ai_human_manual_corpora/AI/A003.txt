@@ -1,0 +1,16 @@
+Installing Visual Studio Code on Windows
+Downloading Visual Studio Code
+1. Open your web browser.
+2. Search for Visual Studio Code download and navigate to the official Visual Studio Code website.
+3. Click the download button for Windows. Visual Studio Code is also available for Linux and macOS.
+4. Wait for the installer to finish downloading.
+Installing Visual Studio Code
+1. Open the downloaded installer to launch the installation wizard.
+2. Read and accept the license agreement, then click Next.
+3. Review the installation location and click Next.
+4. Proceed with the creation of the Visual Studio Code folder by clicking Next.
+5. Select all the additional installation options and click Next.
+6. Click Install to begin the installation.
+7. Once the installation is complete, click Finish.
+Launching Visual Studio Code
+A desktop shortcut is created during the installation process. Visual Studio Code launches automatically after you click Finish. You can maximize the application window and begin using the software.

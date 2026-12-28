@@ -1,0 +1,21 @@
+﻿Pair_ID,Concept,Pattern
+P001,Blender installer / 安裝程式,installer|setup program
+P002,REAPER license / 授權,licen[sc]es?|permits?
+P003,VS Code / 編輯器名稱,visual studio code|vs code|vscode
+P004,Zotero Connector / 瀏覽器連接器,(?:zotero )?connector|browser extension
+P005,Inkscape installer / 安裝程式,installer|setup program
+P006,Audacity Preferences / 偏好設定介面,preferences(?: dialog)?
+P007,Blender Preferences / 偏好設定介面,preferences(?: window| editor)?
+P008,REAPER audio system / 音訊系統,audio system|audio backend
+P009,GIMP interface language / 介面語言,(?:interface )?languages?|locale
+P010,OBS Sources area / 來源區,sources (?:panel|list|box|dock)
+P011,Curve control point / 曲線控制點,(?:(?:curve|control) )?points?
+P012,Virtual MIDI keyboard / 虛擬鍵盤,virtual (?:midi ?)?keyboard
+P013,VS Code / 編輯器名稱,visual studio code|vs code|vscode
+P014,Bibliography / 書目,bibliograph(?:y|ies)|reference lists?|works cited
+P015,Gradient stop / 漸層色標,(?:(?:gradient|color) )?stops?
+P016,VS Code / 編輯器名稱,visual studio code|vs code|vscode
+P017,Audio device / 音訊裝置,(?:audio|sound) devices?
+P018,Zotero data directory / 資料目錄,folders?|director(?:y|ies)
+P019,Reported defect / 回報的缺陷,(?:bug|issue|problem|error|defect)s?
+P020,JPEG format / 影像格式,jpeg|jpg

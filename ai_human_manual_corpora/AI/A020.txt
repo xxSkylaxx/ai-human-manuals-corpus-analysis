@@ -1,0 +1,73 @@
+# **Troubleshooting Image Export Errors**
+
+Image export errors in GIMP may occur due to missing file extensions, incompatible file formats, Windows permission restrictions, damaged plugins, or corrupted application settings. Follow the procedures below to identify and resolve the problem.
+
+## **Check the File Extension**
+
+GIMP may require you to specify the file extension manually when exporting an image.
+
+1. Select **Export As**.
+2. Check the file name in the file name field.
+3. Make sure the file name ends with the appropriate extension:
+   - `.png` for PNG images.
+   - `.jpg` or `.jpeg` for JPEG images.
+4. Try exporting the image again.
+
+Without a valid file extension, GIMP may be unable to determine the intended file format.
+
+## **Select a Compatible File Format**
+
+Ensure that the selected file format supports the properties of your image.
+
+JPEG does not support transparency. When an image containing transparent areas is exported as a JPEG, GIMP flattens the image and replaces the transparent areas with a solid background color.
+
+If you need to preserve transparency, select PNG instead. PNG is suitable for transparent logos, overlays, icons, and other graphics.
+
+## **Resolve Windows Permission Issues**
+
+Windows Defender may prevent GIMP from saving files to protected folders, such as Documents, Pictures, or Desktop. If you encounter a permission denied error, check the controlled folder access settings.
+
+1. Search for **Controlled folder access** in Windows.
+2. Open the settings.
+3. Select **Allow an app through Controlled folder access**.
+4. Select **Add an allowed app**.
+5. Check the list of recently blocked apps.
+6. If GIMP appears in the list, allow it.
+7. Try exporting the image again.
+
+## **Check Export Plugins**
+
+GIMP uses internal plugins to export images in different file formats. A missing or damaged plugin may prevent an image from being exported.
+
+1. Open the **Help** menu.
+2. Select **Procedure Browser**.
+3. Search for the PNG export procedure.
+
+If the procedure does not appear, the corresponding plugin may be missing, damaged, or quarantined by antivirus software. The plugin must be restored for the export function to work correctly.
+
+## **Reset Preferences**
+
+Corrupted application settings or directory paths may interfere with image export.
+
+1. Go to **Edit > Preferences**.
+2. Locate the reset option at the bottom of the Preferences window.
+3. Reset the preferences.
+
+Resetting preferences restores the default system directory paths and may resolve export errors caused by damaged settings.
+
+## **Flatten or Merge Layers**
+
+Some file formats, such as PDF and GIF, may not handle layered compositions in the same way as GIMP projects.
+
+If an export warning appears when exporting to one of these formats, you may need to flatten the image or merge the visible layers before attempting to export again.
+
+## **Reinstall GIMP**
+
+If the preceding procedures do not resolve the export error, perform a clean reinstallation of GIMP.
+
+1. Uninstall GIMP completely.
+2. Download the latest version from the official GIMP website.
+3. Install GIMP again.
+4. Try exporting the image.
+
+A clean reinstallation can restore missing modules, damaged plugins, and corrupted configuration files required for image export.

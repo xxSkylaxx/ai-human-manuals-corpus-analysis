@@ -1,0 +1,129 @@
+# **Creating Gradients**
+
+A gradient is a transition between two or more colors. Inkscape provides two basic types of gradients:
+
+- **Linear gradient:** Colors transition along a straight path.
+- **Radial gradient:** Colors transition along a circular path.
+
+Both types of gradients can be applied and modified using the Fill and Stroke panel and the Gradient tool.
+
+## **Creating a Linear Gradient**
+
+1. Select the Rectangle tool.
+2. Click and drag on the canvas to draw a rectangle.
+3. Double-click the color stripe at the bottom of the screen to open the Fill and Stroke panel.
+4. Under the **Fill** tab, select **Linear gradient**.
+5. Select the Gradient tool from the toolbar or press **G**.
+
+By default, the linear gradient transitions from the original fill color on the left to transparency on the right.
+
+### **Changing Gradient Colors**
+
+Click a gradient handle to select its corresponding color stop. The Fill and Stroke panel displays the color code, HSL values, and available gradient stops.
+
+To change the transparent end of the gradient to another color:
+
+1. Select the handle at the transparent end of the gradient.
+2. Select **HSL** from the color mode drop-down menu if the alpha channel is not displayed.
+3. Set the alpha channel to 100 and press **Enter**.
+4. Select a different color from the color palette.
+
+Alternatively, use the color wheel or HSL sliders to modify the selected color.
+
+You can also sample a color from an existing graphic. Select a gradient stop, press **D** to activate the Dropper tool, and sample the desired color.
+
+### **Adjusting Gradient Direction**
+
+Click and drag the gradient handles to change the position and direction of the gradient. Hold **Ctrl** while dragging to constrain the angle to 15-degree increments. This allows you to create perfectly horizontal or vertical gradients.
+
+To reverse the direction of the gradient, click the reverse gradient button in the gradient controls.
+
+### **Setting Gradient Repetition**
+
+The **Repeat** setting determines how the gradient is repeated beyond its endpoints.
+
+| Option    | Description                                                                                |
+| --------- | ------------------------------------------------------------------------------------------ |
+| None      | The gradient is not repeated. This is the default setting.                                 |
+| Direct    | The gradient repeats continuously, with an abrupt transition between repetitions.          |
+| Reflected | The gradient repeats by mirroring its direction each time, creating a smoother transition. |
+
+### **Adding and Removing Gradient Stops**
+
+A gradient can contain additional color stops to create transitions between multiple colors.
+
+To add a gradient stop:
+
+1. Activate the Gradient tool.
+2. Double-click anywhere along the gradient path.
+3. Select the newly created stop.
+4. Choose a color for the stop.
+
+Repeat this procedure to add more colors to the gradient.
+
+To remove a gradient stop, select it and press **Delete**.
+
+Gradient stops can also be selected by clicking their corresponding colors in the Stops index in the Fill and Stroke panel.
+
+### **Adjusting the Gradient Offset**
+
+The gradient offset determines the relative distribution of colors within a gradient.
+
+Drag individual stops along the gradient path to adjust their positions. Alternatively, use the offset slider in the Fill and Stroke panel to increase or decrease the area occupied by a particular color.
+
+## **Creating a Radial Gradient**
+
+1. Select the Circles and Ellipses tool.
+2. Hold **Ctrl** while clicking and dragging on the canvas to create a circle.
+3. Open the Fill and Stroke panel.
+4. Under the **Fill** tab, select **Radial gradient**.
+5. Activate the Gradient tool.
+
+Radial gradients use the same color stops and editing controls as linear gradients, but the colors transition along a circular path.
+
+### **Resizing a Radial Gradient**
+
+Drag the gradient handles to change the dimensions of the gradient. Moving the handles independently can distort its circular shape.
+
+To resize the gradient while preserving its aspect ratio, hold **Ctrl + Shift** before clicking and dragging a gradient handle.
+
+Additional colors can be introduced by double-clicking along the gradient path and assigning a color to the new stop.
+
+## **Applying Gradient Effects**
+
+### **Creating a Sunset Effect**
+
+A linear gradient can be used to create a gradual color transition across a sky.
+
+1. Select the object representing the sky.
+2. Apply a linear gradient using the Fill and Stroke panel.
+3. Activate the Gradient tool and select the transparent endpoint.
+4. Use the Dropper tool to sample a purple shade from the graphic.
+5. Reposition the gradient handles vertically while holding **Ctrl**.
+
+### **Creating a Three-Dimensional Sphere Effect**
+
+A radial gradient can be used to simulate the appearance of a three-dimensional spherical object.
+
+1. Apply a radial gradient to a circle.
+2. Reverse the direction of the gradient.
+3. Select the central gradient stop and set its alpha channel to 100.
+4. Change the central color to white.
+5. Reposition the gradient upward and to the right.
+6. Adjust the gradient offset to increase the proportion of white.
+7. Hold **Ctrl + Shift** and drag a gradient handle to enlarge the gradient while preserving its aspect ratio.
+
+### **Creating a Vignette Effect**
+
+A radial gradient can also be used to soften and fade the edges of a graphic.
+
+1. Select the Rectangle tool.
+2. Draw a rectangle that completely covers the graphic.
+3. Hold **Shift** and click the **X** in the color palette to remove the stroke.
+4. Set the rectangle's fill color to white.
+5. Apply a radial gradient.
+6. Reverse the gradient so that the center is transparent and the outer area is white.
+7. Reduce the size of the gradient until its endpoints are within the boundaries of the image.
+8. Adjust the gradient offset in favor of the transparent area to reveal more of the underlying image.
+
+The resulting vignette produces a gradual transition from the visible image to white along its edges.

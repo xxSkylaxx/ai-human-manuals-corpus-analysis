@@ -1,0 +1,187 @@
+﻿View,Scope,Metric,Pairs,AI,Human,Delta,AI_higher,Tied,Human_higher,Low,High,Sign_p
+Content_no_PROPN,All,MeanZipf,20,4.60585418,4.73684696,-0.13099279,5,0,15,-0.19231437,-0.07110187,0.04138947
+Content_no_PROPN,All,Below4,20,0.20389186,0.18396669,0.01992516,13,0,7,-0.00578923,0.04828058,0.26317596
+Content_no_PROPN,All,Below3,20,0.02510992,0.03111331,-0.0060034,9,0,11,-0.01626207,0.00362848,0.82380295
+Content_no_PROPN,All,AtLeast5,20,0.30219244,0.40051526,-0.09832282,0,0,20,-0.13028312,-0.06897561,1.91e-06
+Content_no_PROPN,All,Letters,20,6.62381645,6.34594188,0.27787457,15,0,5,0.08271832,0.47524071,0.04138947
+Content_no_PROPN,All,Long7,20,0.46402371,0.42800116,0.03602255,15,0,5,-0.00229095,0.07282317,0.04138947
+Content_no_PROPN,All,Coverage,20,0.99942618,0.98442826,0.01499792,5,13,2,-7.245e-05,0.03338038,0.453125
+Content_no_PROPN,Installation,MeanZipf,5,4.5971269,4.71446979,-0.11734289,2,0,3,,,
+Content_no_PROPN,Installation,Below4,5,0.22654844,0.17720441,0.04934403,4,0,1,,,
+Content_no_PROPN,Installation,Below3,5,0.02996862,0.04097427,-0.01100565,2,0,3,,,
+Content_no_PROPN,Installation,AtLeast5,5,0.28572619,0.40022873,-0.11450254,0,0,5,,,
+Content_no_PROPN,Installation,Letters,5,6.77818098,6.59735773,0.18082325,3,0,2,,,
+Content_no_PROPN,Installation,Long7,5,0.49499183,0.49427316,0.00071867,3,0,2,,,
+Content_no_PROPN,Installation,Coverage,5,1.0,0.9853211,0.0146789,1,4,0,,,
+Content_no_PROPN,Configuration and Setting,MeanZipf,5,4.62452871,4.84334247,-0.21881376,0,0,5,,,
+Content_no_PROPN,Configuration and Setting,Below4,5,0.18959655,0.16865017,0.02094638,3,0,2,,,
+Content_no_PROPN,Configuration and Setting,Below3,5,0.01747588,0.02180187,-0.00432599,3,0,2,,,
+Content_no_PROPN,Configuration and Setting,AtLeast5,5,0.33093217,0.4724804,-0.14154823,0,0,5,,,
+Content_no_PROPN,Configuration and Setting,Letters,5,6.70484585,6.18364113,0.52120471,4,0,1,,,
+Content_no_PROPN,Configuration and Setting,Long7,5,0.48158596,0.40319589,0.07839007,5,0,0,,,
+Content_no_PROPN,Configuration and Setting,Coverage,5,0.99925512,0.97333333,0.02592179,1,3,1,,,
+Content_no_PROPN,Feature Operation,MeanZipf,5,4.54915186,4.63719505,-0.08804319,2,0,3,,,
+Content_no_PROPN,Feature Operation,Below4,5,0.20587329,0.21999886,-0.01412557,2,0,3,,,
+Content_no_PROPN,Feature Operation,Below3,5,0.03298206,0.04280231,-0.00982025,2,0,3,,,
+Content_no_PROPN,Feature Operation,AtLeast5,5,0.27723157,0.35865661,-0.08142503,0,0,5,,,
+Content_no_PROPN,Feature Operation,Letters,5,6.47485553,6.3273293,0.14752623,4,0,1,,,
+Content_no_PROPN,Feature Operation,Long7,5,0.43293246,0.39501805,0.03791441,4,0,1,,,
+Content_no_PROPN,Feature Operation,Coverage,5,1.0,0.98019169,0.01980831,1,4,0,,,
+Content_no_PROPN,Troubleshooting,MeanZipf,5,4.65260923,4.75238054,-0.09977132,1,0,4,,,
+Content_no_PROPN,Troubleshooting,Below4,5,0.19354914,0.17001333,0.0235358,4,0,1,,,
+Content_no_PROPN,Troubleshooting,Below3,5,0.02001311,0.0188748,0.00113831,2,0,3,,,
+Content_no_PROPN,Troubleshooting,AtLeast5,5,0.31487982,0.37069528,-0.05581546,0,0,5,,,
+Content_no_PROPN,Troubleshooting,Letters,5,6.53738344,6.27543935,0.26194409,4,0,1,,,
+Content_no_PROPN,Troubleshooting,Long7,5,0.44658461,0.41951753,0.02706707,3,0,2,,,
+Content_no_PROPN,Troubleshooting,Coverage,5,0.99844961,0.99886693,-0.00041732,2,2,1,,,
+All_words,All,MeanZipf,20,5.41695638,5.56696935,-0.15001297,4,0,16,-0.2212455,-0.07332571,0.01181793
+All_words,All,Below4,20,0.15949023,0.13506754,0.02442269,16,0,4,0.00639251,0.04221426,0.01181793
+All_words,All,Below3,20,0.03411395,0.03407207,4.188e-05,11,0,9,-0.00929715,0.00834783,0.82380295
+All_words,All,AtLeast5,20,0.5305972,0.61791939,-0.08732219,1,0,19,-0.10975793,-0.06495324,4.005e-05
+All_words,All,Letters,20,5.20367338,4.91384372,0.28982966,16,0,4,0.1576827,0.42359083,0.01181793
+All_words,All,Long7,20,0.29100891,0.25891388,0.03209503,15,0,5,0.01038337,0.05468431,0.04138947
+All_words,All,Coverage,20,0.99919073,0.98801631,0.01117442,6,10,4,-0.00043346,0.02500502,0.75390625
+All_words,Installation,MeanZipf,5,5.41352023,5.50238593,-0.0888657,2,0,3,,,
+All_words,Installation,Below4,5,0.17380413,0.13392236,0.03988177,5,0,0,,,
+All_words,Installation,Below3,5,0.04029417,0.04259911,-0.00230494,1,0,4,,,
+All_words,Installation,AtLeast5,5,0.52571823,0.59618202,-0.07046378,1,0,4,,,
+All_words,Installation,Letters,5,5.28142666,5.12713463,0.15429203,4,0,1,,,
+All_words,Installation,Long7,5,0.30447393,0.31425075,-0.00977683,2,0,3,,,
+All_words,Installation,Coverage,5,1.0,0.98659794,0.01340206,1,4,0,,,
+All_words,Configuration and Setting,MeanZipf,5,5.45730578,5.65353955,-0.19623377,0,0,5,,,
+All_words,Configuration and Setting,Below4,5,0.14186116,0.12413733,0.01772383,3,0,2,,,
+All_words,Configuration and Setting,Below3,5,0.02776827,0.02291463,0.00485364,3,0,2,,,
+All_words,Configuration and Setting,AtLeast5,5,0.55592207,0.65954209,-0.10362002,0,0,5,,,
+All_words,Configuration and Setting,Letters,5,5.26492998,4.88075748,0.3841725,4,0,1,,,
+All_words,Configuration and Setting,Long7,5,0.30334925,0.24917406,0.05417519,5,0,0,,,
+All_words,Configuration and Setting,Coverage,5,0.99854242,0.98006431,0.01847811,1,2,2,,,
+All_words,Feature Operation,MeanZipf,5,5.4011869,5.48783162,-0.08664472,2,0,3,,,
+All_words,Feature Operation,Below4,5,0.16299613,0.16285431,0.00014182,3,0,2,,,
+All_words,Feature Operation,Below3,5,0.03744561,0.04839315,-0.01094754,3,0,2,,,
+All_words,Feature Operation,AtLeast5,5,0.51229098,0.59067436,-0.07838338,0,0,5,,,
+All_words,Feature Operation,Letters,5,5.09967553,4.880675,0.21900053,4,0,1,,,
+All_words,Feature Operation,Long7,5,0.27211041,0.23381025,0.03830016,4,0,1,,,
+All_words,Feature Operation,Coverage,5,1.0,0.98634004,0.01365996,2,3,0,,,
+All_words,Troubleshooting,MeanZipf,5,5.39581262,5.62412031,-0.22830769,0,0,5,,,
+All_words,Troubleshooting,Below4,5,0.1592995,0.11935615,0.03994335,5,0,0,,,
+All_words,Troubleshooting,Below3,5,0.03094774,0.02238137,0.00856637,4,0,1,,,
+All_words,Troubleshooting,AtLeast5,5,0.52845752,0.62527909,-0.09682156,0,0,5,,,
+All_words,Troubleshooting,Letters,5,5.16866136,4.76680779,0.40185358,4,0,1,,,
+All_words,Troubleshooting,Long7,5,0.28410206,0.23842044,0.04568162,4,0,1,,,
+All_words,Troubleshooting,Coverage,5,0.99822051,0.99906295,-0.00084245,2,1,2,,,
+Content_with_PROPN,All,MeanZipf,20,4.47820182,4.60619832,-0.1279965,5,0,15,-0.19060105,-0.06229103,0.04138947
+Content_with_PROPN,All,Below4,20,0.24870088,0.2268587,0.02184218,12,0,8,-0.00642481,0.05124433,0.50344467
+Content_with_PROPN,All,Below3,20,0.0535459,0.05607134,-0.00252544,10,0,10,-0.01669505,0.00982807,1
+Content_with_PROPN,All,AtLeast5,20,0.27243817,0.35872488,-0.08628671,1,0,19,-0.11340602,-0.06099179,4.005e-05
+Content_with_PROPN,All,Letters,20,6.50228895,6.29429039,0.20799856,14,0,6,0.04245763,0.37728008,0.1153183
+Content_with_PROPN,All,Long7,20,0.44403975,0.42465082,0.01938893,12,0,8,-0.01326283,0.05223452,0.50344467
+Content_with_PROPN,All,Coverage,20,0.99875302,0.98163991,0.01711311,6,10,4,-0.00060058,0.03847756,0.75390625
+Content_with_PROPN,Installation,MeanZipf,5,4.45056972,4.56340845,-0.11283873,2,0,3,,,
+Content_with_PROPN,Installation,Below4,5,0.27059624,0.22072865,0.04986758,4,0,1,,,
+Content_with_PROPN,Installation,Below3,5,0.0642643,0.0708415,-0.0065772,1,0,4,,,
+Content_with_PROPN,Installation,AtLeast5,5,0.27056351,0.34964553,-0.07908201,1,0,4,,,
+Content_with_PROPN,Installation,Letters,5,6.59932645,6.51632825,0.08299819,3,0,2,,,
+Content_with_PROPN,Installation,Long7,5,0.46706325,0.50123189,-0.03416864,1,0,4,,,
+Content_with_PROPN,Installation,Coverage,5,1.0,0.98151261,0.01848739,1,4,0,,,
+Content_with_PROPN,Configuration and Setting,MeanZipf,5,4.53019414,4.72083923,-0.19064509,0,0,5,,,
+Content_with_PROPN,Configuration and Setting,Below4,5,0.22451425,0.21181203,0.01270222,2,0,3,,,
+Content_with_PROPN,Configuration and Setting,Below3,5,0.04390293,0.03853335,0.00536958,3,0,2,,,
+Content_with_PROPN,Configuration and Setting,AtLeast5,5,0.29954811,0.41941945,-0.11987134,0,0,5,,,
+Content_with_PROPN,Configuration and Setting,Letters,5,6.61811385,6.2376549,0.38045895,4,0,1,,,
+Content_with_PROPN,Configuration and Setting,Long7,5,0.46768959,0.40972803,0.05796156,4,0,1,,,
+Content_with_PROPN,Configuration and Setting,Coverage,5,0.99778094,0.96963351,0.02814743,1,2,2,,,
+Content_with_PROPN,Feature Operation,MeanZipf,5,4.4264243,4.4821085,-0.0556842,2,0,3,,,
+Content_with_PROPN,Feature Operation,Below4,5,0.2548687,0.26909917,-0.01423047,3,0,2,,,
+Content_with_PROPN,Feature Operation,Below3,5,0.05786161,0.07663289,-0.01877128,3,0,2,,,
+Content_with_PROPN,Feature Operation,AtLeast5,5,0.24268968,0.31547811,-0.07278844,0,0,5,,,
+Content_with_PROPN,Feature Operation,Letters,5,6.39547764,6.22961787,0.16585977,4,0,1,,,
+Content_with_PROPN,Feature Operation,Long7,5,0.41722842,0.37901535,0.03821307,4,0,1,,,
+Content_with_PROPN,Feature Operation,Coverage,5,1.0,0.97703678,0.02296322,2,3,0,,,
+Content_with_PROPN,Troubleshooting,MeanZipf,5,4.50561911,4.65843709,-0.15281798,1,0,4,,,
+Content_with_PROPN,Troubleshooting,Below4,5,0.24482434,0.20579495,0.0390294,3,0,2,,,
+Content_with_PROPN,Troubleshooting,Below3,5,0.04815475,0.03827762,0.00987713,3,0,2,,,
+Content_with_PROPN,Troubleshooting,AtLeast5,5,0.2769514,0.35035644,-0.07340504,0,0,5,,,
+Content_with_PROPN,Troubleshooting,Letters,5,6.39623787,6.19356056,0.20267731,3,0,2,,,
+Content_with_PROPN,Troubleshooting,Long7,5,0.42417772,0.40862799,0.01554973,3,0,2,,,
+Content_with_PROPN,Troubleshooting,Coverage,5,0.99723114,0.99837674,-0.0011456,2,1,2,,,
+Distinct_content_forms,All,MeanZipf,20,4.61803849,4.75049257,-0.13245409,5,0,15,-0.20182403,-0.06185259,0.04138947
+Distinct_content_forms,All,Below4,20,0.22070199,0.18011099,0.040591,14,0,6,0.01697251,0.06470316,0.1153183
+Distinct_content_forms,All,Below3,20,0.02974736,0.0346967,-0.00494935,8,0,12,-0.01646423,0.00644541,0.50344467
+Distinct_content_forms,All,AtLeast5,20,0.32601802,0.40871774,-0.08269972,2,0,18,-0.11436524,-0.05030103,0.00040245
+Distinct_content_forms,All,Letters,20,6.77084696,6.43014938,0.34069758,14,0,6,0.11887351,0.55520266,0.1153183
+Distinct_content_forms,All,Long7,20,0.51424096,0.45224038,0.06200058,14,0,6,0.02456826,0.09917055,0.1153183
+Distinct_content_forms,All,Coverage,20,0.9991498,0.9768747,0.02227509,5,13,2,0.0001623,0.04952893,0.453125
+Distinct_content_forms,Installation,MeanZipf,5,4.63855514,4.74215411,-0.10359897,1,0,4,,,
+Distinct_content_forms,Installation,Below4,5,0.23888321,0.17942999,0.05945322,4,0,1,,,
+Distinct_content_forms,Installation,Below3,5,0.02670315,0.04219721,-0.01549406,0,0,5,,,
+Distinct_content_forms,Installation,AtLeast5,5,0.33310044,0.40441656,-0.07131612,1,0,4,,,
+Distinct_content_forms,Installation,Letters,5,6.83423634,6.59711105,0.2371253,3,0,2,,,
+Distinct_content_forms,Installation,Long7,5,0.51899861,0.48666023,0.03233839,3,0,2,,,
+Distinct_content_forms,Installation,Coverage,5,1.0,0.97922078,0.02077922,1,4,0,,,
+Distinct_content_forms,Configuration and Setting,MeanZipf,5,4.65748802,4.80788838,-0.15040037,0,0,5,,,
+Distinct_content_forms,Configuration and Setting,Below4,5,0.19939749,0.17469205,0.02470544,3,0,2,,,
+Distinct_content_forms,Configuration and Setting,Below3,5,0.02333417,0.02498167,-0.0016475,3,0,2,,,
+Distinct_content_forms,Configuration and Setting,AtLeast5,5,0.36414727,0.44691184,-0.08276457,0,0,5,,,
+Distinct_content_forms,Configuration and Setting,Letters,5,6.84731761,6.29288333,0.55443428,4,0,1,,,
+Distinct_content_forms,Configuration and Setting,Long7,5,0.52625229,0.4286381,0.09761419,5,0,0,,,
+Distinct_content_forms,Configuration and Setting,Coverage,5,0.99923077,0.96071429,0.03851648,1,3,1,,,
+Distinct_content_forms,Feature Operation,MeanZipf,5,4.53289094,4.68570813,-0.15281719,2,0,3,,,
+Distinct_content_forms,Feature Operation,Below4,5,0.23250852,0.19456564,0.03794288,3,0,2,,,
+Distinct_content_forms,Feature Operation,Below3,5,0.04075545,0.04531268,-0.00455722,3,0,2,,,
+Distinct_content_forms,Feature Operation,AtLeast5,5,0.28142445,0.37872119,-0.09729674,0,0,5,,,
+Distinct_content_forms,Feature Operation,Letters,5,6.62071527,6.44938311,0.17133215,3,0,2,,,
+Distinct_content_forms,Feature Operation,Long7,5,0.48327479,0.42771238,0.0555624,3,0,2,,,
+Distinct_content_forms,Feature Operation,Coverage,5,1.0,0.97,0.03,1,4,0,,,
+Distinct_content_forms,Troubleshooting,MeanZipf,5,4.64321985,4.76621967,-0.12299982,2,0,3,,,
+Distinct_content_forms,Troubleshooting,Below4,5,0.21201875,0.1717563,0.04026245,4,0,1,,,
+Distinct_content_forms,Troubleshooting,Below3,5,0.02819665,0.02629526,0.00190139,2,0,3,,,
+Distinct_content_forms,Troubleshooting,AtLeast5,5,0.32539994,0.40482138,-0.07942143,1,0,4,,,
+Distinct_content_forms,Troubleshooting,Letters,5,6.78111862,6.38122003,0.39989859,4,0,1,,,
+Distinct_content_forms,Troubleshooting,Long7,5,0.52843815,0.46595082,0.06248733,3,0,2,,,
+Distinct_content_forms,Troubleshooting,Coverage,5,0.99736842,0.99756375,-0.00019533,2,2,1,,,
+Content_no_caps_or_single,All,MeanZipf,20,4.61400275,4.74598481,-0.13198206,4,0,16,-0.19059802,-0.07488185,0.01181793
+Content_no_caps_or_single,All,Below4,20,0.19842484,0.17861537,0.01980947,12,0,8,-0.00479457,0.04630958,0.50344467
+Content_no_caps_or_single,All,Below3,20,0.02500638,0.03067734,-0.00567096,9,0,11,-0.01607529,0.00398827,0.82380295
+Content_no_caps_or_single,All,AtLeast5,20,0.30248974,0.40294944,-0.1004597,0,0,20,-0.13197603,-0.07178554,1.91e-06
+Content_no_caps_or_single,All,Letters,20,6.65254485,6.36582185,0.286723,15,0,5,0.08953295,0.48646159,0.04138947
+Content_no_caps_or_single,All,Long7,20,0.4691594,0.43109363,0.03806577,15,0,5,-0.0009533,0.07541102,0.04138947
+Content_no_caps_or_single,All,Coverage,20,0.99942246,0.98393977,0.01548269,5,13,2,-7.581e-05,0.03434825,0.453125
+Content_no_caps_or_single,Installation,MeanZipf,5,4.61192544,4.73078983,-0.11886439,2,0,3,,,
+Content_no_caps_or_single,Installation,Below4,5,0.21746176,0.16869812,0.04876364,4,0,1,,,
+Content_no_caps_or_single,Installation,Below3,5,0.0301606,0.03860253,-0.00844193,2,0,3,,,
+Content_no_caps_or_single,Installation,AtLeast5,5,0.28930967,0.40552043,-0.11621075,0,0,5,,,
+Content_no_caps_or_single,Installation,Letters,5,6.78968185,6.62309756,0.16658429,3,0,2,,,
+Content_no_caps_or_single,Installation,Long7,5,0.50087897,0.49985773,0.00102124,3,0,2,,,
+Content_no_caps_or_single,Installation,Coverage,5,1.0,0.9847619,0.0152381,1,4,0,,,
+Content_no_caps_or_single,Configuration and Setting,MeanZipf,5,4.63159739,4.84879983,-0.21720243,0,0,5,,,
+Content_no_caps_or_single,Configuration and Setting,Below4,5,0.1844757,0.16478629,0.01968941,2,0,3,,,
+Content_no_caps_or_single,Configuration and Setting,Below3,5,0.01762058,0.02202985,-0.00440927,3,0,2,,,
+Content_no_caps_or_single,Configuration and Setting,AtLeast5,5,0.33071037,0.47272644,-0.14201606,0,0,5,,,
+Content_no_caps_or_single,Configuration and Setting,Letters,5,6.73956896,6.20531193,0.53425703,4,0,1,,,
+Content_no_caps_or_single,Configuration and Setting,Long7,5,0.48783622,0.4054404,0.08239582,5,0,0,,,
+Content_no_caps_or_single,Configuration and Setting,Coverage,5,0.99925234,0.97300613,0.0262462,1,3,1,,,
+Content_no_caps_or_single,Feature Operation,MeanZipf,5,4.55868686,4.6519327,-0.09324584,2,0,3,,,
+Content_no_caps_or_single,Feature Operation,Below4,5,0.19961327,0.21091328,-0.01130001,2,0,3,,,
+Content_no_caps_or_single,Feature Operation,Below3,5,0.03200623,0.04319262,-0.01118639,2,0,3,,,
+Content_no_caps_or_single,Feature Operation,AtLeast5,5,0.27709692,0.36278771,-0.08569079,0,0,5,,,
+Content_no_caps_or_single,Feature Operation,Letters,5,6.51554906,6.35911806,0.156431,4,0,1,,,
+Content_no_caps_or_single,Feature Operation,Long7,5,0.43801319,0.39946623,0.03854696,4,0,1,,,
+Content_no_caps_or_single,Feature Operation,Coverage,5,1.0,0.97912458,0.02087542,1,4,0,,,
+Content_no_caps_or_single,Troubleshooting,MeanZipf,5,4.65380132,4.7524169,-0.09861558,0,0,5,,,
+Content_no_caps_or_single,Troubleshooting,Below4,5,0.19214863,0.17006379,0.02208483,4,0,1,,,
+Content_no_caps_or_single,Troubleshooting,Below3,5,0.02023811,0.01888437,0.00135375,2,0,3,,,
+Content_no_caps_or_single,Troubleshooting,AtLeast5,5,0.31284199,0.3707632,-0.05792121,0,0,5,,,
+Content_no_caps_or_single,Troubleshooting,Letters,5,6.56537952,6.27575984,0.28961969,4,0,1,,,
+Content_no_caps_or_single,Troubleshooting,Long7,5,0.44990921,0.41961016,0.03029905,3,0,2,,,
+Content_no_caps_or_single,Troubleshooting,Coverage,5,0.9984375,0.99886645,-0.00042895,2,2,1,,,
+Coverage_at_least_95,All,MeanZipf,17,4.61877882,4.71594281,-0.09716398,5,0,12,-0.15583934,-0.04204974,0.14346313
+Coverage_at_least_95,All,Below4,17,0.1979117,0.1938654,0.00404629,10,0,7,-0.01828054,0.02759364,0.62905884
+Coverage_at_least_95,All,Below3,17,0.02496283,0.03175109,-0.00678826,8,0,9,-0.01829919,0.00375532,1
+Coverage_at_least_95,All,AtLeast5,17,0.30159184,0.39023537,-0.08864353,0,0,17,-0.12414324,-0.05726627,1.526e-05
+Coverage_at_least_95,All,Letters,17,6.64454442,6.34775251,0.29679191,13,0,4,0.06902953,0.51976607,0.04904175
+Coverage_at_least_95,All,Long7,17,0.47057334,0.43451827,0.03605507,12,0,5,-0.00983848,0.07882628,0.14346313
+Coverage_at_least_95,All,Coverage,17,0.99932492,0.99966674,-0.00034182,2,13,2,-0.00156924,0.00061488,1
+NOUN,All,MeanZipf,20,4.46223365,4.48483724,-0.02260359,10,0,10,-0.08949019,0.03727695,1
+VERB,All,MeanZipf,20,4.61391618,4.89087453,-0.27695835,0,0,20,-0.35459056,-0.20085913,1.91e-06
+ADJ,All,MeanZipf,20,4.93748525,4.9426093,-0.00512405,11,0,9,-0.17193464,0.16330644,0.82380295
+ADV,All,MeanZipf,19,5.29875934,5.44621853,-0.14745919,8,0,11,-0.36458538,0.06549113,0.6476059

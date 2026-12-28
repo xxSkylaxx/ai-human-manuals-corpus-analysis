@@ -1,0 +1,74 @@
+Scenes and Sources
+Scenes and sources are the basic components used to organize content in OBS Studio. A scene is a collection of sources displayed in a recording or live stream. A source is an individual element within a scene, such as a webcam, display, audio device, or game. Each scene can contain multiple sources that can be arranged, resized, and layered.
+Creating a Scene
+1. Open OBS Studio.
+2. Locate the Scenes panel.
+3. Click the + button.
+4. Enter a name for the scene.
+A newly created scene does not display any content until sources are added.
+Adding Sources to a Scene
+To add a source, select a scene and click the + button in the Sources panel. Select the appropriate source type according to the content you want to capture or display.
+Adding a Display Capture
+1. Click the + button in the Sources panel.
+2. Select Display Capture.
+3. Select the display you want to capture from the drop-down menu.
+Adding a Video Capture Device
+1. Click the + button in the Sources panel.
+2. Select Video Capture Device.
+3. Enter a name for the new source and click OK.
+4. Select your camera or webcam from the device drop-down menu.
+5. Configure the settings for your device.
+6. Click OK.
+If the camera has already been added to OBS Studio, select Add Existing and choose the corresponding source instead of creating a new one.
+Source Types
+OBS Studio provides several source types for capturing and displaying different types of content.
+Source type	Description and configuration
+Application Audio Capture	Captures audio from a specific running application. Open the application and select its window.
+Audio Input Capture	Captures audio from an input device, such as a microphone. Select the appropriate device from the drop-down menu.
+Audio Output Capture	Captures audio from an output device, such as speakers or headphones.
+Browser	Displays website content. Enter the website URL in the URL field and adjust the settings as needed.
+Color Source	Adds an area of solid color to the scene.
+Display Capture	Captures a computer display. Select the display you want to capture.
+Game Capture	Captures gameplay. Select Capture any fullscreen application to capture games running in full-screen mode.
+Image	Displays an image. Browse for and select the desired image file.
+Image Slide Show	Displays a slideshow of images.
+Media Source	Plays a video file. Select the file and adjust settings such as looping and playback speed as needed.
+Scene	Adds an existing scene as a source within another scene.
+Text (GDI+)	Displays text. Enter the desired text and configure its font.
+Video Capture Device	Captures video from a camera or webcam.
+Window Capture	Captures a specific open window. Open the application and select its window.
+Group	Combines multiple sources so that they can be moved together.
+
+Positioning and Resizing Sources
+Sources can be repositioned and resized within a scene.
+1. Select the source you want to modify. A red outline appears around the selected source.
+2. Make sure the source is unlocked.
+3. Click and drag the source to change its position.
+4. Click and drag the outline to resize the source while maintaining its aspect ratio. To resize the source without maintaining its aspect ratio, hold Shift while dragging.
+5. Lock the source once it is in the desired position.
+Locking a source prevents it from being moved accidentally.
+Arranging Source Layers
+Sources are arranged in layers according to their order in the Sources panel. Sources higher in the list are displayed in front of sources lower in the list.
+
+To change the layer order, drag a source above or below another source in the Sources panel.
+
+When combining gameplay with a webcam, place the Game Capture source below the Video Capture Device source. Otherwise, the gameplay may cover the webcam. Similarly, when using a camera border, place the border above the camera source so that the border remains visible.
+Grouping Sources
+Grouping allows multiple sources to be moved together as a single element. This is useful when working with related sources, such as a camera and its border.
+1. Click the + button in the Sources panel.
+2. Select Group.
+3. Enter a name for the group.
+4. Drag the desired sources into the group.
+5. Arrange the sources within the group in the appropriate layer order.
+6. Move the group to the desired position.
+7. Lock the group to prevent accidental movement.
+The sources within the group can now be repositioned together without moving each source individually.
+Setting Up a Gameplay Scene with a Webcam
+To create a scene that displays both gameplay and a webcam:
+1. Create a new scene.
+2. Add a Video Capture Device source and select your webcam.
+3. Add a Game Capture source.
+4. Place the webcam source above the game capture source in the Sources panel.
+5. Resize and position the webcam as desired.
+6. Lock the sources.
+For a scene that displays only your webcam, add a Video Capture Device source, select your webcam, and leave it at full-screen size.

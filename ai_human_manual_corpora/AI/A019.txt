@@ -1,0 +1,78 @@
+# **Reporting a Bug**
+
+Before reporting a bug in Blender, verify that the issue still exists in the latest version, check whether it has already been reported, and identify the conditions under which it occurs. Providing a clear and reproducible bug report helps developers investigate and resolve the issue efficiently.
+
+## **Checking the Blender Version**
+
+1. Go to the Blender website and navigate to **Download > Experimental**. Alternatively, visit `blender.org/experimental`.
+2. Download the latest experimental build.
+3. Check the build date displayed in Blender to ensure that you are using a recent version.
+4. Attempt to reproduce the issue.
+
+The bug may have already been fixed in a newer version of Blender.
+
+## **Checking for Existing Bug Reports**
+
+Before submitting a new report, check whether another user has reported the same issue.
+
+1. Open the Blender developer portal.
+2. Select **Browse Bugs**.
+3. Select **Edit Query**.
+4. Enter keywords describing the issue or the affected feature, such as *crash* or *Grease Pencil*.
+5. Review the search results to identify potentially related reports.
+
+## **Simplifying and Reproducing the Issue**
+
+If the issue occurs in a complex scene, simplify the Blender file to identify the specific conditions that cause the problem.
+
+- Test whether the issue occurs with a simpler object or scene.
+- Remove unnecessary objects, characters, materials, layers, actions, scenes, and node setups.
+- If the issue involves modifiers, remove unnecessary modifiers to isolate the cause.
+- Test different configurations to determine which specific elements trigger the issue.
+
+For example, if deleting a material causes Blender to crash, test whether the crash occurs with different objects and material slots. Determine whether the issue affects all material slots or only a particular one.
+
+Save the simplified scene as a `.blend` file and verify that the issue can still be reproduced.
+
+If the original file contains confidential material belonging to a studio or client, remove or obscure that content before uploading the file.
+
+## **Creating a Bug Report**
+
+A developer portal account is required to submit a bug report. The account also allows you to follow the report and respond to questions from developers.
+
+1. In Blender, select **Help > Report a Bug**.
+2. Sign in to your developer portal account.
+3. Follow the instructions to access the bug report form.
+
+Opening the report form from Blender automatically fills in information about your Blender version, operating system, and graphics card.
+
+Complete the following fields:
+
+- **Title:** Enter a concise title that identifies the issue and the affected feature.
+- **System Information:** Review the automatically provided system information.
+- **Broken Version:** Specify the Blender version in which the issue occurs.
+- **Worked Version:** Provide the version in which the feature previously worked, if known. Otherwise, omit this information.
+- **Short Description of Error:** Describe the issue and any relevant observations.
+- **Exact Steps to Reproduce the Error:** Provide a clear sequence of actions that allows developers to reproduce the issue.
+
+Base the reproduction steps on the default startup scene or an attached Blender file that has been simplified as much as possible.
+
+## **Attaching Supporting Materials**
+
+Attach the simplified `.blend` file to the report so that developers can reproduce the issue directly.
+
+You can also include screenshots to clarify the reproduction steps. Copy an image to the clipboard and paste it into the report. If necessary, set the image display size to **Full**.
+
+Include any additional observations that may help developers identify the cause of the issue, such as whether the problem occurs only with a particular object type or material slot.
+
+## **Submitting the Bug Report**
+
+Review the title, description, reproduction steps, and attachments. Select **Create New Task** to submit the bug report.
+
+Follow the report and respond to any questions from developers.
+
+## **Testing Existing Bug Reports**
+
+Users can also assist developers by testing files attached to existing bug reports. Attempt to reproduce the reported issue and indicate whether it occurs on your system.
+
+Include relevant information about your operating system and graphics card when reporting your test results. Some bugs occur only under specific system configurations, so both successful and unsuccessful attempts to reproduce an issue can provide useful information.

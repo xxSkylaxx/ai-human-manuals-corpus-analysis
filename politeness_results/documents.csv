@@ -1,0 +1,41 @@
+﻿ID,Pair_ID,Software,Task,Author,Words,Markers,Per1000,Units,MarkedUnits,DistinctMarkedTexts,Stacked,Adjacent
+A001,P001,Blender,Installation,AI,144,0,0.0,15,0,0,0,0
+A002,P002,Reaper,Installation,AI,324,0,0.0,22,0,0,0,0
+A003,P003,VS Code,Installation,AI,149,0,0.0,15,0,0,0,0
+A004,P004,Zotero,Installation,AI,202,0,0.0,15,0,0,0,0
+A005,P005,Inkscape,Installation,AI,234,0,0.0,23,0,0,0,0
+A006,P006,Audacity,Configuration and Setting,AI,439,0,0.0,43,0,0,0,0
+A007,P007,Blender,Configuration and Setting,AI,1003,0,0.0,82,0,0,0,0
+A008,P008,Reaper,Configuration and Setting,AI,185,0,0.0,14,0,0,0,0
+A009,P009,GIMP,Configuration and Setting,AI,105,0,0.0,10,0,0,0,0
+A010,P010,OBS Studio,Configuration and Setting,AI,809,0,0.0,63,0,0,0,0
+A011,P011,Blender,Feature Operation,AI,1141,0,0.0,85,0,0,0,0
+A012,P012,Reaper,Feature Operation,AI,898,0,0.0,82,0,0,0,0
+A013,P013,VS Code,Feature Operation,AI,511,0,0.0,37,0,0,0,0
+A014,P014,Zotero,Feature Operation,AI,159,0,0.0,12,0,0,0,0
+A015,P015,Inkscape,Feature Operation,AI,885,0,0.0,73,0,0,0,0
+A016,P016,VS Code,Troubleshooting,AI,237,0,0.0,25,0,0,0,0
+A017,P017,Audacity,Troubleshooting,AI,372,0,0.0,29,0,0,0,0
+A018,P018,Zotero,Troubleshooting,AI,284,0,0.0,24,0,0,0,0
+A019,P019,Blender,Troubleshooting,AI,658,0,0.0,49,0,0,0,0
+A020,P020,GIMP,Troubleshooting,AI,474,0,0.0,41,0,0,0,0
+H001,P001,Blender,Installation,Human,397,0,0.0,23,0,0,0,0
+H002,P002,Reaper,Installation,Human,207,0,0.0,16,0,0,0,0
+H003,P003,VS Code,Installation,Human,243,0,0.0,22,0,0,0,0
+H004,P004,Zotero,Installation,Human,454,0,0.0,22,0,0,0,0
+H005,P005,Inkscape,Installation,Human,266,0,0.0,18,0,0,0,0
+H006,P006,Audacity,Configuration and Setting,Human,314,0,0.0,13,0,0,0,0
+H007,P007,Blender,Configuration and Setting,Human,345,0,0.0,21,0,0,0,0
+H008,P008,Reaper,Configuration and Setting,Human,317,0,0.0,14,0,0,0,0
+H009,P009,GIMP,Configuration and Setting,Human,268,0,0.0,17,0,0,0,0
+H010,P010,OBS Studio,Configuration and Setting,Human,516,0,0.0,21,0,0,0,0
+H011,P011,Blender,Feature Operation,Human,566,0,0.0,32,0,0,0,0
+H012,P012,Reaper,Feature Operation,Human,704,0,0.0,46,0,0,0,0
+H013,P013,VS Code,Feature Operation,Human,1840,1,0.5434782608695652,97,1,1,0,0
+H014,P014,Zotero,Feature Operation,Human,356,0,0.0,17,0,0,0,0
+H015,P015,Inkscape,Feature Operation,Human,405,0,0.0,23,0,0,0,0
+H016,P016,VS Code,Troubleshooting,Human,1762,0,0.0,113,0,0,0,0
+H017,P017,Audacity,Troubleshooting,Human,238,1,4.201680672268908,9,1,1,0,0
+H018,P018,Zotero,Troubleshooting,Human,344,0,0.0,10,0,0,0,0
+H019,P019,Blender,Troubleshooting,Human,572,2,3.4965034965034967,32,2,1,0,0
+H020,P020,GIMP,Troubleshooting,Human,209,0,0.0,10,0,0,0,0

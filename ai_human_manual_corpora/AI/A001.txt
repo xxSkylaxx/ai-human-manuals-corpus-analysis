@@ -1,0 +1,17 @@
+Installing Blender on Windows 11
+Downloading Blender
+1. Open your web browser.
+2. Go to Google, search for Blender, and open the official website (blender.org).
+3. Click Download on the website.
+4. The website automatically detects your Windows operating system. Click Download Blender to download the installer.
+5. Once the download is complete, right-click the downloaded installer file and select Open.
+Installing Blender
+1. In the Blender Setup window, click Next.
+2. Blender will be installed in the Program Files folder on the C: drive. Click Next to proceed.
+3. Click Install to begin the installation.
+4. Once the installation is complete, click Finish.
+Launching Blender
+You can launch Blender using either of the following methods:
+- Double-click the Blender shortcut on your desktop.
+- Open the Start menu, type Blender in the search field, and click Open.
+When Blender opens, click Continue. You can now create a new file and start using Blender.

@@ -1,0 +1,18 @@
+Download Inkscape for Windows
+Download Inkscape to draw, edit and export vector graphics on Windows. The editor includes shape and path tools, typography, layers and SVG editing. It is free software, with no trial timer or subscription.
+
+Choose the architecture before the package
+Open Settings → System → About and read System type. An x64 processor normally uses the x64 build. Windows on Arm devices use the ARM64 build when available. “64-bit Windows” alone does not distinguish the two architectures.
+
+Package	Use it for	Check first
+MSI installer	A conventional Windows installation or managed deployment	Architecture, installation permissions and existing package type
+EXE installer	An interactive setup workflow where that release offers an EXE	Do not assume every architecture offers the same formats
+Compressed 7z archive	A separate folder or side-by-side version	Extract the entire archive; preserve its bundled subfolders
+Install and open the editor
+Save open documents and close Inkscape.
+Check the downloaded file's package type and architecture. If an existing installation uses another package type, follow the package's removal and upgrade instructions before switching.
+Run the installer, or extract the complete archive into an empty folder. Keep the default components unless you have a specific deployment requirement.
+Start Inkscape and open Help → About Inkscape to confirm the version.
+Create a small drawing, save it as SVG, reopen it and export a PNG. These are useful checks for your own installation.
+Version and compatibility
+Inkscape 1.4.4 is a maintenance release dated May 6, 2026 and includes Windows on Arm packages. Package availability can differ by architecture. See the release overview and Windows requirements before choosing a build.

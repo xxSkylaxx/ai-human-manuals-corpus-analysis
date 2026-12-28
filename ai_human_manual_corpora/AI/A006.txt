@@ -1,0 +1,46 @@
+Setting Up Audacity
+Before recording audio in Audacity, configure the audio devices, recording settings, and application preferences according to your requirements.
+Configuring Audio Settings
+1. Click Audio Setup and select Audio Settings.
+2. Select MME as the audio host. Windows WASAPI is an alternative, but MME is recommended for the configuration described here, particularly when stereo recording is required.
+3. Select the playback device through which you want to hear the audio, such as speakers, headphones, or a sound card.
+4. Select your microphone or another audio input source as the recording device.
+5. Select the appropriate recording channels:
+   - Mono: Recommended for recording voice through a microphone.
+   - Stereo: Recommended for recording music.
+6. Set the sample rate to 48,000 Hz. If you encounter problems, you may reduce it to 44,100 Hz.
+7. Set the default sample format to 32-bit float. Alternatively, select 24-bit or 16-bit if necessary.
+8. Adjust the latency settings if you experience a delay in the audio. If there are no latency issues, leave the existing values unchanged.
+9. Click OK to apply the settings.
+Troubleshooting Recording Device Detection
+If Audacity does not recognize your microphone:
+1. Navigate to Audio Setup > Recording Device and check whether your microphone is listed.
+2. If the microphone is not listed, select Audio Setup > Rescan Audio Devices.
+3. Ensure that your microphone and its cables are correctly connected to your computer.
+4. If the problem persists, close Audacity or restart your computer.
+Adjusting Audio Levels
+The microphone and output level controls are located at the top of the Audacity interface. Use these controls to adjust the recording and playback levels as required. Audio levels are expressed in decibels (dB).
+Configuring Interface Preferences
+1. Navigate to Edit > Preferences.
+2. Select Interface.
+3. Select your preferred display language and theme. Both light and dark themes are available.
+4. Adjust other appearance options according to your preferences.
+5. Click OK.
+Enabling Input Monitoring
+Input monitoring allows you to hear your own voice while recording. To enable this feature:
+1. Navigate to Edit > Preferences.
+2. Select Recording.
+3. Enable Audible Input Monitoring. This option may also be called Software Playthrough of Input.
+4. Click OK.
+This setting is optional and can be enabled according to your recording preferences.
+Adding an Audio Track
+1. Navigate to Tracks > Add New.
+2. Select Mono Track for microphone recordings or Stereo Track for music recordings.
+Alternatively, right-click and select Add Mono Track or Add Stereo Track. Repeat this procedure to add additional audio tracks as needed.
+Testing the Recording Setup
+1. Click the Record button to begin recording.
+2. Record a short audio sample.
+3. Stop the recording.
+4. Click Skip to Start to return to the beginning of the recording.
+5. Click Play to listen to the recorded audio.
+6. Adjust the audio settings or levels if necessary.

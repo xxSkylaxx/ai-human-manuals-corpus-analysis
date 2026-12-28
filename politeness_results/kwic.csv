@@ -1,0 +1,5 @@
+﻿ID,Pair_ID,Software,Task,Author,Location,Number,Node,POS,Dependency,Head,Function,Text
+H013,P013,VS Code,Feature Operation,Human,H013:864,1061,please,INTJ,intj,use,Version guidance,"If you are a VS Code vim extension user, please use the latest version of the extension to avoid any conflicts in keybindings with NES."
+H017,P017,Audacity,Troubleshooting,Human,H017:265,1283,please,INTJ,intj,see,Cross-reference,For details of how to fix this please see Error opening sound device.
+H019,P019,Blender,Troubleshooting,Human,H019:349,1310,please,INTJ,intj,do,Attachment restriction in app workflow,"Videos can also be attached, but please only do so if it is absolutely required to show the issue."
+H019,P019,Blender,Troubleshooting,Human,H019:580,1322,please,INTJ,intj,do,Attachment restriction in web workflow,"Videos can also be attached, but please only do so if it is absolutely required to show the issue."

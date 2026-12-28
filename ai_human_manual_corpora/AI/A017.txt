@@ -1,0 +1,50 @@
+# **Troubleshooting Error Opening Sound Device**
+
+The **Error opening sound device** message in Audacity may occur when an audio device is disabled, another application has exclusive control of the device, or the selected audio host is incompatible with the device. The following procedures describe how to resolve this issue on Windows.
+
+## **Enable the Audio Device in Windows**
+
+Windows may disable audio devices following system updates, driver changes, or extended periods of inactivity.
+
+1. Right-click the speaker icon in the bottom-right corner of the screen and select **Sounds**.
+2. In the Sound window, select the appropriate tab:
+   - **Recording** for microphones.
+   - **Playback** for speakers or headphones.
+3. Locate the audio device you want to use.
+4. If the device is disabled, right-click it and select **Enable**.
+5. Click **Apply**, if necessary, and then click **OK**.
+6. Reopen Audacity and check whether the error persists.
+
+## **Disable Exclusive Mode**
+
+Exclusive mode allows applications to take full control of an audio device, potentially preventing Audacity from accessing it.
+
+1. Open the Windows Sound Control Panel.
+2. Right-click the audio device and select **Properties**.
+3. Open the **Advanced** tab.
+4. Uncheck **Allow applications to take exclusive control of this device**.
+5. If the **Give exclusive mode applications priority** option is available, uncheck it as well.
+6. Click **Apply**, then **OK**.
+7. Restart Audacity and test the audio device again.
+
+## **Change the Audio Host**
+
+Audacity communicates with Windows audio devices through different audio hosts. Some hosts may work more reliably than others, depending on the system.
+
+1. Open Audacity.
+2. Locate the **Audio Setup** toolbar and find the **Host** setting.
+3. If the current host is **MME**, change it to **Windows DirectSound**.
+4. If the error persists, try **Windows WASAPI**.
+5. Select the appropriate input and output devices again, if necessary.
+6. Perform a test recording or playback to determine whether Audacity can open the sound device successfully.
+
+## **Check Device Selection and Application Conflicts**
+
+If the problem persists after completing the preceding procedures:
+
+- Verify that the correct audio device is selected in Audacity.
+- Check whether the default microphone or playback device in Windows matches the device you intend to use.
+- Check whether other applications, such as Discord, Zoom, Microsoft Teams, or browser tabs, are actively using the microphone.
+- Close any applications that may be interfering with Audacity.
+
+Reopen Audacity and test the audio device again.

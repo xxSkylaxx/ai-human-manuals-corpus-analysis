@@ -1,0 +1,7 @@
+﻿ID,Pair_ID,Software,Task,Author,Full,Short,Dominant_share
+A003,P003,VS Code,Installation,AI,9,0,1.0
+A013,P013,VS Code,Feature Operation,AI,2,0,1.0
+A016,P016,VS Code,Troubleshooting,AI,3,2,0.6
+H003,P003,VS Code,Installation,Human,2,5,0.71428571
+H013,P013,VS Code,Feature Operation,Human,1,7,0.875
+H016,P016,VS Code,Troubleshooting,Human,1,9,0.9

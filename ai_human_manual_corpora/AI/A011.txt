@@ -1,0 +1,193 @@
+# **Drawing a Curve in Blender**
+
+Curves can be used to create objects such as wires, cords, ropes, vines, hair, pipes, and tubes. Unlike mesh objects, curves are edited using control points and handles rather than vertices, edges, and faces. Curve objects support Object Mode and Edit Mode.
+
+## **Adding a Curve**
+
+1. Open the **Add** menu.
+2. Select **Curve**.
+3. Select **Bézier** to add a basic curve object.
+4. Select the curve and press **Tab** to enter Edit Mode.
+
+A Bézier curve consists of control points with handles on either side. Moving a control point changes its position, while adjusting its handles changes the shape of the curve.
+
+## **Drawing a Curve Freehand**
+
+1. Select a curve object.
+2. Press **Tab** to enter Edit Mode.
+3. Press **T** to open the toolbar.
+4. Select the **Draw** tool.
+5. Click and drag to draw the desired curve.
+6. Release the mouse button to create the curve along the drawn path.
+
+## **Editing Curve Points and Handles**
+
+Select a control point or handle and use the following keyboard shortcuts to modify the curve:
+
+| Shortcut | Function                                            |
+| -------- | --------------------------------------------------- |
+| G        | Move the selected point or handle.                  |
+| S        | Scale the selection.                                |
+| R        | Rotate the selection.                               |
+| E        | Extrude a new curve point.                          |
+| A        | Select all curve points and handles.                |
+| F        | Connect two selected endpoints.                     |
+| P        | Separate selected curve points into another object. |
+| V        | Change the handle type.                             |
+
+### **Extending a Curve**
+
+1. Select an endpoint of the curve.
+2. Press **E** to extrude a new point.
+3. Move the new point to the desired position.
+4. Repeat the process to extend the curve and create the desired shape.
+
+Alternatively, select a curve point and use **Ctrl + Right-click** to extrude and rotate the curve toward the clicked position. If Blender is configured to use right-click selection, use **Ctrl + Left-click** instead.
+
+### **Connecting Curve Endpoints**
+
+To create a closed curve, hold **Shift** and select both endpoints. Press **F** to connect them.
+
+### **Subdividing a Curve**
+
+Subdividing a curve adds an additional control point between two existing points.
+
+1. Hold **Shift** and select two adjacent curve points.
+2. Open the context menu and select **Subdivide**.
+
+Alternatively, select **Segments > Subdivide**.
+
+### **Separating Curve Points**
+
+Select the curve points you want to separate and press **P**. Return to Object Mode to access the separated curve as an independent object.
+
+## **Changing Handle Types**
+
+Handle types determine how the curve behaves when its handles are adjusted. To change the handle type, select the desired control points and press **V**.
+
+The available handle types include:
+
+- **Automatic:** Produces smooth curves through automatically adjusted handles.
+- **Vector:** Creates straight segments and allows handles to be adjusted independently.
+- **Aligned:** Maintains alignment between the handles.
+- **Free:** Allows the handles to be positioned and rotated independently.
+
+You can also toggle between Free and Aligned handle types.
+
+## **Configuring Curve Dimensions**
+
+Select the curve and open **Object Data Properties**. Choose between the following dimensional settings:
+
+- **2D:** Restricts the curve to a flat plane and prevents movement along the Z-axis. This setting can be useful for creating flat shapes such as logos.
+- **3D:** Allows the curve to be edited in three-dimensional space.
+
+## **Giving a Curve Thickness**
+
+A curve without visible geometry will not appear in a render. To give the curve thickness:
+
+1. Select the curve object.
+2. Open **Object Data Properties**.
+3. Expand the **Geometry** panel.
+4. Locate the **Bevel** settings.
+5. Increase the **Depth** value until the curve reaches the desired thickness.
+
+### **Adjusting Local Thickness**
+
+To vary the thickness along the curve, enter Edit Mode, select a control point, and press **Alt + S**. Adjust the selected point to make that section of the curve thicker or thinner.
+
+### **Adjusting Resolution**
+
+The bevel resolution determines the smoothness of the curve's cross-section. A lower resolution produces a more angular shape, while a higher resolution produces a smoother surface.
+
+To adjust the smoothness along the length of the curve, increase **Resolution U** under **Active Spline** or adjust **Resolution Preview** in Object Data Properties.
+
+Enable **Smooth** under Active Spline for smooth shading. Disable this option to display a faceted surface.
+
+### **Filling Curve Ends**
+
+Enable **Fill Caps** under the bevel settings to close the open ends of the curve.
+
+### **Changing the Fill Mode**
+
+The **Fill Mode** setting determines which portions of the curve geometry are displayed. The available options are **Full**, **Back**, **Front**, and **Half**.
+
+## **Modifying the Curve Geometry**
+
+Additional settings are available under the Geometry panel:
+
+- **Offset:** Shifts the visible geometry away from the original curve position.
+- **Extrude:** Extends the geometry to create a ribbon-like shape.
+- **Start and End Mapping:** Controls the visible length of the curve without removing its control points.
+
+### **Using a Taper Object**
+
+A taper object controls how the thickness changes along the length of a curve.
+
+1. Add another Bézier curve.
+2. Select the original curve.
+3. Open **Object Data Properties > Geometry**.
+4. Locate **Taper Object**.
+5. Use the eyedropper to select the second curve.
+6. Edit the shape of the second curve to adjust the taper.
+
+The taper object must be a curve object rather than a mesh object.
+
+### **Changing the Bevel Type**
+
+Three bevel types are available:
+
+**Round**
+
+Creates a rounded cross-section. Adjust the Depth and Resolution values to control its thickness and smoothness.
+
+**Object**
+
+Uses another curve object to determine the cross-sectional shape.
+
+1. Add a curve object, such as a Circle.
+2. Select the original curve.
+3. Set the bevel type to **Object**.
+4. Use the eyedropper to select the second curve.
+5. Edit the second curve to modify the cross-sectional shape of the original curve.
+
+**Profile**
+
+Allows the cross-sectional shape to be customized using a two-dimensional profile.
+
+1. Set the bevel type to **Profile**.
+2. Click within the profile editor to add control points.
+3. Drag the points to adjust the profile shape.
+4. To remove a point, select it and click the **X** button.
+
+## **Using Other Curve Types**
+
+Additional curve objects are available under **Add > Curve**.
+
+- **Circle:** Creates a circular curve.
+- **NURBS Curve:** Provides additional control points for shaping a smooth curve.
+- **NURBS Circle:** Creates a circular NURBS curve.
+- **Path:** Creates a straight curve whose control points can be moved or extruded without individual handles.
+
+## **Adding Additional Curve Shapes**
+
+The Extra Curve Objects extension provides additional predefined curve shapes.
+
+1. Open **Edit > Preferences**.
+2. Select **Get Extensions**.
+3. Search for *Curve*.
+4. Install the **Extra Curve Objects** extension.
+5. Open the **Add-ons** tab and ensure that the extension is enabled.
+6. Open **Add > Curve** to access the additional curve objects.
+
+Available shapes include curly curves, spirals, and flower profiles. After adding a curve, open its settings to adjust the available parameters. For example, changing the number of turns and height of a spiral creates a spring-like shape, while adjusting its radius growth changes its size along its length.
+
+## **Converting a Curve to a Mesh**
+
+Convert a curve to a mesh if you need to edit its vertices, edges, and faces, perform sculpting, or use UV unwrapping.
+
+1. Select the curve object in Object Mode.
+2. Open the **Object** menu.
+3. Select **Convert > Mesh**.
+4. Enter Edit Mode to edit the resulting mesh geometry.
+
+Alternatively, press **Ctrl + A** and select **Visual Geometry to Mesh**.

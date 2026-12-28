@@ -1,0 +1,23 @@
+1.1. Changing the Language
+GIMP automatically detects and uses the system language. In the unlikely event that language detection fails, or if you want to use a different language, the easiest way is to change the language used in the Interface Preferences: Edit → Preferences, then go to the Interface section; Language can be set at the top.
+
+If you prefer to change language by setting environment variables, you can use:
+
+Under Linux
+In LINUX: in console mode, type LANGUAGE=en gimp or LANG=en gimp replacing en with fr, de, etc. according to the language you want. Background: Using LANGUAGE=en sets an environment variable for the executed program gimp.
+
+Under Windows
+Control Panel → System → Advanced → Environment button in “System Variables” area: Add button: Enter LANG for Name and fr, de, etc. for Value. Watch out! You have to click OK three successive times to validate your choice.
+
+If you change languages often, you can create a batch file to change the language. Open NotePad. Type the following commands (for French for instance):
+
+set lang=fr
+start gimp-3.2.exe
+
+Save this file as GIMP-FR.BAT (or another name, but always with a .BAT extension). Create a shortcut and drag it to your desktop.
+
+Under Apple macOS
+From System Settings, click General in the sidebar. Then select Language & Region. The desired language should be the first in the list.
+
+Another GIMP Instance
+You can use command line parameter -n to run multiple instances of GIMP. For example, gimp-3.2 starts GIMP in the default system language, and LANGUAGE=en gimp-3.2 -n starts another instance of GIMP in English. This can be very useful for translators.

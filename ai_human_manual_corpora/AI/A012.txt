@@ -1,0 +1,129 @@
+# **Recording MIDI in REAPER**
+
+## **Installing a Virtual Instrument**
+
+REAPER includes virtual instrument plug-ins, but you can also use third-party VST instruments to generate sounds from MIDI input. This section uses the free Iota Mini plug-in to demonstrate MIDI recording.
+
+1. Open your web browser and search for Iota Mini.
+2. Select the download option for Windows or macOS.
+3. Enter your email address and download the plug-in.
+4. Install the plug-in and reopen REAPER.
+
+## **Configuring MIDI Devices**
+
+If you are using a USB MIDI controller, connect it to your computer and install any required drivers.
+
+1. Open Preferences by pressing **Ctrl+P** on Windows or **Command+,** on macOS.
+2. Navigate to **MIDI Devices**.
+3. Locate your connected MIDI controller.
+4. Double-click the device to configure its inputs or assign it a custom name.
+5. Enable the device for MIDI input. You can also enable control input if you want to use the controller to trigger actions in REAPER.
+6. Click **OK**.
+
+## **Creating a MIDI Track**
+
+1. Double-click in the track area to create a new track.
+2. Enter a name for the track, such as Drums.
+3. Record-arm the track.
+4. Open the track input menu and select **Input: MIDI**.
+5. Select one of the following input options:
+   - Your connected MIDI controller and all channels.
+   - All MIDI inputs and all channels.
+   - Virtual MIDI Keyboard.
+
+The Virtual MIDI Keyboard allows you to generate MIDI notes without a physical MIDI controller. To display it, open the **View** menu and select **Virtual MIDI Keyboard**. You can trigger notes by clicking the displayed keys or pressing the corresponding keys on your computer keyboard.
+
+Incoming MIDI signals appear on the track meter. However, MIDI input alone does not produce audible sound. A virtual instrument is required to generate sound from the incoming MIDI notes.
+
+## **Adding a Virtual Instrument**
+
+1. Click the **FX** button on the track.
+2. Enter Iota Mini in the plug-in filter.
+3. Double-click the plug-in to add it to the track.
+4. Select the desired instrument preset.
+5. Play notes using your MIDI controller or the Virtual MIDI Keyboard to hear the selected instrument.
+
+For a drum track, select a drum kit preset, such as Trap Drum Kit 6.
+
+## **Recording MIDI in Loop Mode**
+
+Loop recording allows you to record multiple layers of MIDI notes over the same section.
+
+1. Enable the grid and snapping.
+2. Drag in the timeline to create a four-bar time selection.
+3. Enable looping.
+4. Open the track recording mode menu and select **Record: MIDI overdub**.
+5. Enable the metronome.
+6. Right-click the metronome and configure it to run during recording with a one-bar count-in.
+7. Start recording and play the first part.
+
+MIDI overdub preserves previously recorded notes when additional notes are recorded during subsequent passes. For example, you can record the kick and snare during the first pass and add claps during the next pass without deleting the original notes.
+
+## **Editing MIDI Notes**
+
+Double-click a recorded MIDI item to open the MIDI editor. The editor displays the individual notes contained in the recording.
+
+You can perform the following editing operations:
+
+- Double-click a note to delete it.
+- Drag in the editor to add notes.
+- Drag existing notes to change their positions.
+- Adjust note velocities to modify their volume.
+- Select multiple notes to edit them together.
+
+### **Quantizing MIDI Notes**
+
+Quantization aligns recorded MIDI notes with the grid to correct timing inaccuracies.
+
+1. Open the MIDI editor.
+2. Click the quantization button in the toolbar.
+3. Select **Manual** in the quantization dialog.
+4. Select all notes.
+5. Set the quantization value, such as eighth notes.
+6. Click **OK**.
+
+If a note is still incorrectly positioned, drag it manually to the desired location.
+
+You can also quantize note positions and note ends. For example, selecting quarter-note quantization for both parameters aligns the beginning and end of each note with the grid.
+
+### **Adjusting Note Length**
+
+To assign the same length to multiple MIDI notes:
+
+1. Select the notes in the MIDI editor.
+2. Right-click and select **Event Properties**.
+3. Set the desired note length.
+4. Apply the changes.
+
+## **Quantizing MIDI During Recording**
+
+Input quantization applies quantization to incoming MIDI recordings, reducing the need to correct timing afterward.
+
+1. Right-click the track's record-arm button.
+2. Navigate to **Track recording settings > Input quantize**.
+3. Enable input quantization.
+4. Select the desired quantization value, such as quarter notes or eighth notes.
+5. Enable quantization of note-offs if you also want note endings to align with the grid.
+6. Record the MIDI part.
+
+You can open the recorded MIDI item afterward to inspect and further edit the quantized notes.
+
+## **Recording Additional Instrument Tracks**
+
+To record additional instruments using the same virtual instrument plug-in, duplicate an existing track instead of creating a new one.
+
+1. Disarm the previously recorded track.
+2. Right-click an existing track and select **Duplicate tracks**.
+3. Delete the existing MIDI item from the duplicated track.
+4. Rename the track according to the instrument you intend to record.
+5. Open the virtual instrument plug-in and select a different preset.
+6. Adjust the instrument settings, such as reverb and release, as needed.
+7. Record the new MIDI part.
+
+Repeat this procedure to create additional musical parts, such as bass, keyboard chords, and a plucked melody.
+
+Duplicated tracks retain their input quantization settings. Adjust these settings according to the rhythmic requirements of each instrument part.
+
+## **Mixing Recorded MIDI Tracks**
+
+After recording and editing the MIDI parts, hide the Virtual MIDI Keyboard to display the mixer. Adjust the levels of the individual tracks while listening to playback until the instruments are appropriately balanced.

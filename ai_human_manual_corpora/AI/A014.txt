@@ -1,0 +1,21 @@
+# **Creating a Bibliography in Zotero**
+
+The web-based version of Zotero allows you to create a bibliography from selected items in your library and copy it into a document using your preferred citation style.
+
+## **Selecting References**
+
+1. Log in to the web-based version of Zotero.
+2. Open the library containing the references you want to include in your bibliography.
+3. Select the desired references:
+   - To select individual items, hold down **Ctrl** (Windows) or **Command** (Mac) while clicking each item.
+   - To select all items, select the first item and scroll to the bottom of the list. On Mac, use **Option + Shift** to select the entire range, as demonstrated in the tutorial.
+
+## **Generating and Exporting the Bibliography**
+
+1. Click the book icon labeled **Create Bibliography**.
+2. Select the desired citation style, such as APA.
+3. Scroll down and select **Copy to Clipboard**.
+4. Open your document, such as a Google Docs document.
+5. Paste the bibliography into the document.
+
+The bibliography will appear in the selected citation style.

@@ -1,0 +1,16 @@
+Downloading and Installing Zotero
+Zotero is available for Windows, macOS, and Linux. The following instructions describe how to install Zotero on Windows and add the Zotero Connector to Google Chrome.
+Download and Install Zotero
+1. Open your web browser and go to zotero.org.
+2. Click Download and download the Windows version of Zotero.
+3. Open the downloaded file to launch the Zotero Setup Wizard.
+4. Click Next and proceed with the installation.
+5. Once the installation is complete, click Finish to launch the Zotero desktop application.
+Install the Zotero Connector
+After Zotero is installed, your web browser will open and prompt you to install the Zotero Connector. The connector allows you to save items from your browser to Zotero.
+1. Proceed to the Chrome Web Store.
+2. Click Add to Chrome to install the Zotero Connector.
+3. Once the installation is complete, the Zotero Connector icon will be available in your browser.
+If the connector icon is not visible, click the puzzle-shaped extensions icon in Chrome, locate the Zotero Connector, and click the pin icon next to it. This keeps the connector visible in your browser toolbar.
+Create a Zotero Account
+You can also register for a Zotero account to synchronize your files and access them across multiple devices.

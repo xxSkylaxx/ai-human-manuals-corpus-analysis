@@ -1,0 +1,1336 @@
+﻿ID,Source,Part,Kind,Length,Text
+A001,A001-3-1,1,Imperative,4,Open your web browser.
+A001,A001-4-1,1,Imperative,12,"Go to Google, search for Blender, and open the official website (blender.org)."
+A001,A001-5-1,1,Imperative,5,Click Download on the website.
+A001,A001-6-1,1,Declarative,8,The website automatically detects your Windows operating system.
+A001,A001-6-2,1,Imperative,7,Click Download Blender to download the installer.
+A001,A001-7-1,1,Imperative,14,"Once the download is complete, right-click the downloaded installer file and select Open."
+A001,A001-9-1,1,Imperative,7,"In the Blender Setup window, click Next."
+A001,A001-10-1,1,Declarative,13,Blender will be installed in the Program Files folder on the C: drive.
+A001,A001-10-2,1,Imperative,4,Click Next to proceed.
+A001,A001-11-1,1,Imperative,6,Click Install to begin the installation.
+A001,A001-12-1,1,Imperative,7,"Once the installation is complete, click Finish."
+A001,A001-15-1,1,Imperative,8,Double-click the Blender shortcut on your desktop.
+A001,A001-16-1,1,Imperative,13,"Open the Start menu, type Blender in the search field, and click Open."
+A001,A001-17-1,1,Imperative,5,"When Blender opens, click Continue."
+A001,A001-17-2,1,Declarative,11,You can now create a new file and start using Blender.
+A002,A002-2-1,1,Declarative,27,"REAPER is a digital audio workstation (DAW) that supports multitrack audio recording, non-linear and non-destructive editing, VST plug-ins, mixing, MIDI recording, and virtual instruments."
+A002,A002-4-1,1,Imperative,5,Go to the REAPER website.
+A002,A002-5-1,1,Imperative,11,Navigate to the download page at the top of the website.
+A002,A002-6-1,1,Imperative,11,Select the version of REAPER that corresponds to your operating system.
+A002,A002-7-1,1,Imperative,5,Download and run the installer.
+A002,A002-8-1,1,Imperative,9,Follow the on-screen instructions to complete the installation.
+A002,A002-9-1,1,Imperative,2,Launch REAPER.
+A002,A002-11-1,1,Declarative,17,"When you launch REAPER for the first time, a license agreement and software activation prompt will appear."
+A002,A002-15-1,1,Declarative,14,"After purchasing a license, you will receive a license key to activate the software."
+A002,A002-15-2,1,Declarative,9,Activating REAPER removes the evaluation message displayed at startup.
+A002,A002-16-1,1,Declarative,28,"If you continue using REAPER without purchasing a license, an evaluation message indicating how long you have used the software will appear each time you launch the program."
+A002,A002-16-2,1,Declarative,8,You must wait a few seconds before proceeding.
+A002,A002-18-1,1,Imperative,13,"After installing REAPER, configure your audio interface to enable audio recording and playback."
+A002,A002-19-1,1,Imperative,7,Open the Options menu and select Preferences.
+A002,A002-20-1,1,Imperative,5,Navigate to the Device section.
+A002,A002-21-1,1,Imperative,17,"If you are using Windows, select ASIO as the audio system to enable low-latency audio processing."
+A002,A002-22-1,1,Imperative,4,Select your audio interface.
+A002,A002-23-1,1,Imperative,17,Specify the first and last inputs to define the range of audio inputs you want to use.
+A002,A002-24-1,1,Imperative,17,Specify the first and last outputs to define the range of audio outputs you want to use.
+A002,A002-25-1,1,Imperative,16,Ensure that the selected ranges include all the inputs and outputs required for your recording setup.
+A002,A002-25-2,1,Declarative,15,Inputs and outputs outside these ranges will not be available for selection on your tracks.
+A002,A002-26-1,1,Declarative,19,"Once your audio interface is configured, you can create audio tracks, select the appropriate inputs, and begin music production."
+A003,A003-3-1,1,Imperative,4,Open your web browser.
+A003,A003-4-1,1,Imperative,15,Search for Visual Studio Code download and navigate to the official Visual Studio Code website.
+A003,A003-5-1,1,Imperative,6,Click the download button for Windows.
+A003,A003-5-2,1,Declarative,10,Visual Studio Code is also available for Linux and macOS.
+A003,A003-6-1,1,Imperative,7,Wait for the installer to finish downloading.
+A003,A003-8-1,1,Imperative,9,Open the downloaded installer to launch the installation wizard.
+A003,A003-9-1,1,Imperative,9,"Read and accept the license agreement, then click Next."
+A003,A003-10-1,1,Imperative,7,Review the installation location and click Next.
+A003,A003-11-1,1,Imperative,13,Proceed with the creation of the Visual Studio Code folder by clicking Next.
+A003,A003-12-1,1,Imperative,9,Select all the additional installation options and click Next.
+A003,A003-13-1,1,Imperative,6,Click Install to begin the installation.
+A003,A003-14-1,1,Imperative,7,"Once the installation is complete, click Finish."
+A003,A003-16-1,1,Declarative,9,A desktop shortcut is created during the installation process.
+A003,A003-16-2,1,Declarative,9,Visual Studio Code launches automatically after you click Finish.
+A003,A003-16-3,1,Declarative,11,You can maximize the application window and begin using the software.
+A004,A004-2-1,1,Declarative,8,"Zotero is available for Windows, macOS, and Linux."
+A004,A004-2-2,1,Declarative,18,The following instructions describe how to install Zotero on Windows and add the Zotero Connector to Google Chrome.
+A004,A004-4-1,1,Imperative,8,Open your web browser and go to zotero.org.
+A004,A004-5-1,1,Imperative,9,Click Download and download the Windows version of Zotero.
+A004,A004-6-1,1,Imperative,10,Open the downloaded file to launch the Zotero Setup Wizard.
+A004,A004-7-1,1,Imperative,7,Click Next and proceed with the installation.
+A004,A004-8-1,1,Declarative,13,"Once the installation is complete, click Finish to launch the Zotero desktop application."
+A004,A004-10-1,1,Declarative,17,"After Zotero is installed, your web browser will open and prompt you to install the Zotero Connector."
+A004,A004-10-2,1,Declarative,12,The connector allows you to save items from your browser to Zotero.
+A004,A004-11-1,1,Imperative,6,Proceed to the Chrome Web Store.
+A004,A004-12-1,1,Imperative,9,Click Add to Chrome to install the Zotero Connector.
+A004,A004-13-1,1,Declarative,15,"Once the installation is complete, the Zotero Connector icon will be available in your browser."
+A004,A004-14-1,1,Imperative,27,"If the connector icon is not visible, click the puzzle-shaped extensions icon in Chrome, locate the Zotero Connector, and click the pin icon next to it."
+A004,A004-14-2,1,Declarative,9,This keeps the connector visible in your browser toolbar.
+A004,A004-16-1,1,Declarative,18,You can also register for a Zotero account to synchronize your files and access them across multiple devices.
+A005,A005-2-1,1,Declarative,16,Inkscape is a free and open-source vector graphics editor for creating and editing vector graphics.
+A005,A005-2-2,1,Imperative,13,Follow the instructions below to download and install Inkscape on a Windows computer.
+A005,A005-4-1,1,Imperative,7,Open a web browser and navigate to inkscape.org.
+A005,A005-5-1,1,Imperative,12,Hover over Download in the navigation bar and select Current Stable Version.
+A005,A005-6-1,1,Imperative,24,"Click the main download link to download the installer directly, or select the additional download options to choose an installer for your operating system."
+A005,A005-7-1,1,Imperative,7,Select Windows from the available operating systems.
+A005,A005-8-1,1,Imperative,4,Select the 64-bit architecture.
+A005,A005-9-1,1,Imperative,5,Choose the Windows Installer Package.
+A005,A005-10-1,1,Declarative,5,The download should start automatically.
+A005,A005-10-2,1,Imperative,13,"If it does not, click the provided link to start the download manually."
+A005,A005-10-3,1,Imperative,6,Wait for the download to complete.
+A005,A005-12-1,1,Imperative,10,Open your Downloads folder and locate the Inkscape installer file.
+A005,A005-13-1,1,Imperative,9,Double-click the installer to launch the setup wizard.
+A005,A005-14-1,1,Imperative,6,"On the welcome screen, click Next."
+A005,A005-15-1,1,Imperative,16,"Leave the installation path unchanged if you wish to use the default location, then click Next."
+A005,A005-16-1,1,Imperative,6,Click Install to begin the installation.
+A005,A005-17-1,1,Imperative,6,Wait for the installation to complete.
+A005,A005-17-2,1,Declarative,9,An Inkscape shortcut will be added to your desktop.
+A005,A005-18-1,1,Imperative,7,Click Finish to close the setup wizard.
+A005,A005-20-1,1,Imperative,6,Open Inkscape using the desktop shortcut.
+A005,A005-20-2,1,Declarative,19,The application may take a few moments to launch for the first time due to initial setup and configuration.
+A005,A005-21-1,1,Imperative,8,Click New Document to create a new project.
+A005,A005-21-2,1,Declarative,10,Inkscape is now ready for creating and editing vector graphics.
+A006,A006-2-1,1,Imperative,18,"Before recording audio in Audacity, configure the audio devices, recording settings, and application preferences according to your requirements."
+A006,A006-4-1,1,Imperative,7,Click Audio Setup and select Audio Settings.
+A006,A006-5-1,1,Imperative,6,Select MME as the audio host.
+A006,A006-5-2,1,Declarative,20,"Windows WASAPI is an alternative, but MME is recommended for the configuration described here, particularly when stereo recording is required."
+A006,A006-6-1,1,Imperative,20,"Select the playback device through which you want to hear the audio, such as speakers, headphones, or a sound card."
+A006,A006-7-1,1,Imperative,12,Select your microphone or another audio input source as the recording device.
+A006,A006-11-1,1,Imperative,6,"Set the sample rate to 48,000 Hz."
+A006,A006-11-2,1,Declarative,10,"If you encounter problems, you may reduce it to 44,100 Hz."
+A006,A006-12-1,1,Imperative,8,Set the default sample format to 32-bit float.
+A006,A006-12-2,1,Imperative,7,"Alternatively, select 24-bit or 16-bit if necessary."
+A006,A006-13-1,1,Imperative,12,Adjust the latency settings if you experience a delay in the audio.
+A006,A006-13-2,1,Imperative,11,"If there are no latency issues, leave the existing values unchanged."
+A006,A006-14-1,1,Imperative,6,Click OK to apply the settings.
+A006,A006-17-1,1,Imperative,13,Navigate to Audio Setup > Recording Device and check whether your microphone is listed.
+A006,A006-18-1,1,Imperative,12,"If the microphone is not listed, select Audio Setup > Rescan Audio Devices."
+A006,A006-19-1,1,Imperative,13,Ensure that your microphone and its cables are correctly connected to your computer.
+A006,A006-20-1,1,Imperative,10,"If the problem persists, close Audacity or restart your computer."
+A006,A006-22-1,1,Declarative,15,The microphone and output level controls are located at the top of the Audacity interface.
+A006,A006-22-2,1,Imperative,12,Use these controls to adjust the recording and playback levels as required.
+A006,A006-22-3,1,Declarative,7,Audio levels are expressed in decibels (dB).
+A006,A006-24-1,1,Imperative,4,Navigate to Edit > Preferences.
+A006,A006-25-1,1,Imperative,2,Select Interface.
+A006,A006-26-1,1,Imperative,7,Select your preferred display language and theme.
+A006,A006-26-2,1,Declarative,7,Both light and dark themes are available.
+A006,A006-27-1,1,Imperative,8,Adjust other appearance options according to your preferences.
+A006,A006-28-1,1,Imperative,2,Click OK.
+A006,A006-30-1,1,Declarative,11,Input monitoring allows you to hear your own voice while recording.
+A006,A006-31-1,1,Imperative,4,Navigate to Edit > Preferences.
+A006,A006-32-1,1,Imperative,2,Select Recording.
+A006,A006-33-1,1,Imperative,4,Enable Audible Input Monitoring.
+A006,A006-33-2,1,Declarative,10,This option may also be called Software Playthrough of Input.
+A006,A006-34-1,1,Imperative,2,Click OK.
+A006,A006-35-1,1,Declarative,13,This setting is optional and can be enabled according to your recording preferences.
+A006,A006-37-1 A006-37-2,1,Imperative,5,Navigate to Tracks > Add New.
+A006,A006-38-1,1,Imperative,12,Select Mono Track for microphone recordings or Stereo Track for music recordings.
+A006,A006-39-1,1,Imperative,12,"Alternatively, right-click and select Add Mono Track or Add Stereo Track."
+A006,A006-39-2,1,Imperative,10,Repeat this procedure to add additional audio tracks as needed.
+A006,A006-41-1,1,Imperative,7,Click the Record button to begin recording.
+A006,A006-42-1,1,Imperative,5,Record a short audio sample.
+A006,A006-43-1,1,Imperative,3,Stop the recording.
+A006,A006-44-1,1,Imperative,12,Click Skip to Start to return to the beginning of the recording.
+A006,A006-45-1,1,Imperative,8,Click Play to listen to the recorded audio.
+A006,A006-46-1,1,Imperative,8,Adjust the audio settings or levels if necessary.
+A007,A007-2-1,1,Declarative,24,"Blender provides a range of preferences that allow you to customize its interface, navigation, rendering devices, and file management settings according to your workflow."
+A007,A007-3-1,1,Imperative,7,"To access these settings, select Edit > Preferences."
+A007,A007-3-2,1,Declarative,14,The available preference categories are displayed on the left side of the Preferences window.
+A007,A007-5-1,1,Declarative,13,The Interface tab contains settings related to the appearance and usability of Blender.
+A007,A007-6-1,1,Imperative,21,"Resolution Scale: Adjust the interface scale to improve readability, particularly when using a high-resolution display such as a 4K monitor."
+A007,A007-7-1,1,Imperative,12,Splash Screen: Enable or disable the splash screen displayed when Blender starts.
+A007,A007-8-1,1,Imperative,6,Tooltips: Manage the display of tooltips.
+A007,A007-9-1,1,Imperative,5,Language: Select the interface language.
+A007,A007-9-2,1,Declarative,17,English is recommended because it helps users recognize the relationship between keyboard shortcuts and their associated functions.
+A007,A007-11-1,1,Declarative,12,The Viewport tab allows you to configure viewport display and quality settings.
+A007,A007-11-2,1,Declarative,17,The default settings are suitable for general use and can be retained unless specific adjustments are required.
+A007,A007-13-1,1,Declarative,11,The Lights tab provides settings for lighting in the 3D Viewport.
+A007,A007-14-1,1,Imperative,12,Studio Lights: Manage the lighting used to display objects in the viewport.
+A007,A007-15-1,1,Imperative,10,MatCaps: Manage image-based lighting setups used to visualize objects.
+A007,A007-15-2,1,Declarative,12,"Blender provides several MatCaps by default, and additional ones can be imported."
+A007,A007-16-1,1,Imperative,13,HDRIs: Manage environment lighting used to visualize the lighting and volume of objects.
+A007,A007-16-2,1,Declarative,7,Additional HDRIs can be imported if required.
+A007,A007-18-1,1,Declarative,13,The Editing and Animation tabs contain settings related to editing and animation behavior.
+A007,A007-18-2,1,Declarative,11,"For general use, these settings can remain at their default values."
+A007,A007-20-1,1,Declarative,12,"Extensions provide additional functionality and customization options, including add-ons and themes."
+A007,A007-22-1,1,Imperative,6,Open the Extensions tab in Preferences.
+A007,A007-23-1,1,Imperative,4,Select Allow Online Access.
+A007,A007-24-1,1,Imperative,7,Browse or search for the desired extension.
+A007,A007-25-1,1,Imperative,3,Install the extension.
+A007,A007-26-1,1,Declarative,10,"Alternatively, you can browse available extensions on the Blender website."
+A007,A007-27-1,1,Declarative,12,The Add-ons tab provides access to add-ons available in Blender.
+A007,A007-27-2,1,Declarative,8,Additional add-ons can be obtained through Extensions.
+A007,A007-28-1,1,Declarative,21,"For example, the Screencast Keys add-on displays keyboard inputs on the screen, allowing users to visualize the shortcuts being used."
+A007,A007-30-1,1,Declarative,11,The Themes tab allows you to customize the appearance of Blender.
+A007,A007-30-2,1,Declarative,9,The default themes include Blender Dark and Blender Light.
+A007,A007-31-1,1,Declarative,7,Additional themes can be downloaded through Extensions.
+A007,A007-31-2,1,Declarative,15,"After installing a theme, you can use it or return to one of the default themes."
+A007,A007-33-1,1,Declarative,14,"The Input tab contains settings for input devices, including keyboards, mice, and graphics tablets."
+A007,A007-35-1,1,Declarative,9,Blender uses the numeric keypad for many viewport shortcuts.
+A007,A007-35-2,1,Imperative,12,"If your keyboard does not have a numeric keypad, enable Emulate Numpad."
+A007,A007-35-3,1,Declarative,15,This allows the number keys above the letter keys to function as numeric keypad keys.
+A007,A007-36-1,1,Declarative,12,A keyboard with a dedicated numeric keypad is recommended for 3D work.
+A007,A007-38-1,1,Declarative,14,The middle mouse button is used to navigate around objects in the 3D Viewport.
+A007,A007-39-1,1,Imperative,13,"If your mouse does not have a middle button, enable Emulate 3 Button Mouse."
+A007,A007-39-2,1,Declarative,14,You can then use Alt + left mouse button to perform the corresponding navigation actions.
+A007,A007-41-1,1,Declarative,13,A graphics tablet can be used for tasks such as sculpting and texturing.
+A007,A007-41-2,1,Declarative,9,These tasks can also be performed using a mouse.
+A007,A007-43-1,1,Declarative,7,The Navigation tab controls viewport navigation behavior.
+A007,A007-44-1,1,Imperative,22,"Consider disabling Auto Perspective if automatic changes to the viewport perspective interfere with your workflow, particularly when working in non-perspective views."
+A007,A007-45-1,1,Declarative,9,Other navigation settings can remain at their default values.
+A007,A007-47-1,1,Declarative,9,The Keymap tab contains Blender's keyboard shortcut settings.
+A007,A007-48-1,1,Declarative,10,You can modify the default shortcuts according to your preferences.
+A007,A007-48-2,1,Declarative,20,Customizing shortcuts may be particularly useful if you have previous experience with other software and prefer a different shortcut configuration.
+A007,A007-50-1,1,Declarative,17,"The System tab allows you to configure hardware-related settings, including the devices used for Cycles rendering."
+A007,A007-52-1,1,Imperative,4,Open the System tab.
+A007,A007-53-1,1,Imperative,4,Locate Cycles Render Devices.
+A007,A007-54-1,1,Imperative,8,Select the option corresponding to your graphics hardware.
+A007,A007-54-2,1,Declarative,9,"Options are available for NVIDIA, AMD, and Intel GPUs."
+A007,A007-55-1,1,Imperative,9,Select the GPU you want to use for rendering.
+A007,A007-56-1,1,Declarative,10,Using only the GPU is recommended as an initial configuration.
+A007,A007-56-2,1,Declarative,19,You can also enable the CPU and compare rendering performance to determine whether using both devices improves rendering speed.
+A007,A007-58-1,1,Declarative,12,The Save & Load tab contains settings for file versioning and automatic saving.
+A007,A007-59-1,1,Declarative,9,Blender can automatically save your work at regular intervals.
+A007,A007-59-2,1,Declarative,10,An autosave interval of two minutes is suitable for general use.
+A007,A007-60-1,1,Imperative,11,Save newly created projects to a folder before continuing your work.
+A007,A007-60-2,1,Declarative,14,Leaving a project unsaved may make recovery more difficult if Blender encounters a problem.
+A007,A007-62-1,1,Declarative,21,"The File Paths tab allows you to configure locations for resources and output files, including fonts, textures, sounds, and rendered output."
+A007,A007-63-1,1,Declarative,17,"If you have an existing texture library on your computer, you can specify its folder in Preferences."
+A007,A007-65-1,1,Declarative,12,Blender can be configured to work with external image and text editors.
+A007,A007-67-1,1,Imperative,8,Locate the image editor setting for external applications.
+A007,A007-68-1,1,Imperative,13,"Specify the executable file of your preferred image editor, such as Adobe Photoshop."
+A007,A007-69-1,1,Imperative,7,Open or create an image in Blender.
+A007,A007-70-1,1,Imperative,11,Select Edit Externally to open the image in the configured application.
+A007,A007-71-1,1,Imperative,9,Modify and save the image in the external editor.
+A007,A007-72-1,1,Imperative,11,Return to Blender and reload the image to apply the changes.
+A007,A007-73-1,1,Declarative,11,An external text editor can also be configured for scripting tasks.
+A007,A007-75-1,1,Imperative,11,"After completing the configuration, select Save Preferences to preserve your changes."
+A007,A007-75-2,1,Declarative,15,Explicitly saving preferences is recommended to prevent configuration changes from being lost if Blender crashes.
+A007,A007-77-1,1,Declarative,17,Viewport shading settings and scene contents belong to the current file rather than Blender's application preferences.
+A007,A007-77-2,1,Imperative,11,"To use these settings whenever Blender starts, configure the startup file."
+A007,A007-78-1,1,Imperative,7,Adjust the viewport shading settings as desired.
+A007,A007-79-1,1,Imperative,5,Select a MatCap if required.
+A007,A007-80-1,1,Imperative,12,Enable Cavity to improve the visibility of object edges and surface details.
+A007,A007-81-1,1,Imperative,12,Arrange the scene and its objects according to your preferred starting configuration.
+A007,A007-82-1,1,Imperative,6,Select File > Defaults > Save Startup File.
+A007,A007-83-1,1,Declarative,13,"Blender will subsequently open with the saved scene, viewport settings, and object configuration."
+A007,A007-83-2,1,Declarative,14,The startup file may contain an empty scene or objects that you frequently use.
+A008,A008-2-1,1,Imperative,21,"Before recording or producing music in REAPER, configure the audio preferences to ensure that the software works with your audio interface."
+A008,A008-4-1,1,Imperative,2,Launch REAPER.
+A008,A008-5-1,1,Imperative,7,Open the Options menu and select Preferences.
+A008,A008-6-1,1,Imperative,5,Navigate to the Device section.
+A008,A008-7-1,1,Imperative,11,"If you are using Windows, select ASIO as the audio system."
+A008,A008-7-2,1,Declarative,10,ASIO enables low-latency audio processing with your audio interface.
+A008,A008-8-1,1,Imperative,8,Select your audio interface from the available options.
+A008,A008-10-1,1,Imperative,16,Specify the range of inputs and outputs that you want to use with your audio interface.
+A008,A008-11-1,1,Imperative,13,Set the first and last inputs to include all the required audio inputs.
+A008,A008-12-1,1,Imperative,13,Set the first and last outputs to include all the required audio outputs.
+A008,A008-13-1,1,Imperative,15,Ensure that the selected ranges cover all the inputs and outputs you intend to use.
+A008,A008-13-2,1,Declarative,15,Inputs and outputs outside these ranges will not be available for selection on your tracks.
+A008,A008-15-1,1,Declarative,18,"Once the audio preferences have been configured, create audio tracks and select the appropriate inputs for each track."
+A008,A008-15-2,1,Declarative,10,You can now begin working on your music production project.
+A009,A009-2-1,1,Declarative,16,GIMP allows you to change the interface language without downloading or installing a different language version.
+A009,A009-4-1,1,Imperative,7,Open the Edit menu and select Preferences.
+A009,A009-5-1,1,Imperative,5,Navigate to the Interface section.
+A009,A009-6-1,1,Imperative,12,"Locate the language drop-down menu, which may currently display System Language."
+A009,A009-7-1,1,Imperative,14,Open the drop-down menu and select your preferred language from the available options.
+A009,A009-7-2,1,Imperative,11,"For example, select Deutsch to change the interface language to German."
+A009,A009-8-1,1,Imperative,6,Click OK to confirm your selection.
+A009,A009-9-1,1,Imperative,4,Close and restart GIMP.
+A009,A009-10-1,1,Imperative,9,Note: The language change does not take effect immediately.
+A009,A009-10-2,1,Declarative,11,You must restart GIMP for the new language settings to apply.
+A010,A010-2-1,1,Declarative,14,Scenes and sources are the basic components used to organize content in OBS Studio.
+A010,A010-2-2,1,Declarative,14,A scene is a collection of sources displayed in a recording or live stream.
+A010,A010-2-3,1,Declarative,18,"A source is an individual element within a scene, such as a webcam, display, audio device, or game."
+A010,A010-2-4,1,Declarative,13,"Each scene can contain multiple sources that can be arranged, resized, and layered."
+A010,A010-4-1,1,Imperative,3,Open OBS Studio.
+A010,A010-5-1,1,Imperative,4,Locate the Scenes panel.
+A010,A010-6-1,1,Imperative,3,Click the + button.
+A010,A010-7-1,1,Imperative,6,Enter a name for the scene.
+A010,A010-8-1,1,Declarative,13,A newly created scene does not display any content until sources are added.
+A010,A010-10-1,1,Imperative,15,"To add a source, select a scene and click the + button in the Sources panel."
+A010,A010-10-2,1,Imperative,15,Select the appropriate source type according to the content you want to capture or display.
+A010,A010-12-1,1,Imperative,7,Click the + button in the Sources panel.
+A010,A010-13-1,1,Imperative,3,Select Display Capture.
+A010,A010-14-1,1,Imperative,12,Select the display you want to capture from the drop-down menu.
+A010,A010-16-1,1,Imperative,7,Click the + button in the Sources panel.
+A010,A010-17-1,1,Imperative,4,Select Video Capture Device.
+A010,A010-18-1,1,Imperative,10,Enter a name for the new source and click OK.
+A010,A010-19-1,1,Imperative,11,Select your camera or webcam from the device drop-down menu.
+A010,A010-20-1,1,Imperative,6,Configure the settings for your device.
+A010,A010-21-1,1,Imperative,2,Click OK.
+A010,A010-22-1,1,Imperative,24,"If the camera has already been added to OBS Studio, select Add Existing and choose the corresponding source instead of creating a new one."
+A010,A010-24-1,1,Declarative,14,OBS Studio provides several source types for capturing and displaying different types of content.
+A010,A010-26-2,1,Imperative,7,Open the application and select its window.
+A010,A010-27-2,1,Imperative,9,Select the appropriate device from the drop-down menu.
+A010,A010-29-2,1,Imperative,14,Enter the website URL in the URL field and adjust the settings as needed.
+A010,A010-31-2,1,Imperative,7,Select the display you want to capture.
+A010,A010-32-2,1,Imperative,12,Select Capture any fullscreen application to capture games running in full-screen mode.
+A010,A010-33-2,1,Imperative,8,Browse for and select the desired image file.
+A010,A010-35-2,1,Imperative,14,Select the file and adjust settings such as looping and playback speed as needed.
+A010,A010-37-2,1,Imperative,8,Enter the desired text and configure its font.
+A010,A010-39-2,1,Imperative,7,Open the application and select its window.
+A010,A010-42-1,1,Declarative,9,Sources can be repositioned and resized within a scene.
+A010,A010-43-1,1,Imperative,7,Select the source you want to modify.
+A010,A010-43-2,1,Declarative,8,A red outline appears around the selected source.
+A010,A010-44-1,1,Imperative,6,Make sure the source is unlocked.
+A010,A010-45-1,1,Imperative,9,Click and drag the source to change its position.
+A010,A010-46-1,1,Imperative,14,Click and drag the outline to resize the source while maintaining its aspect ratio.
+A010,A010-46-2,1,Imperative,13,"To resize the source without maintaining its aspect ratio, hold Shift while dragging."
+A010,A010-47-1,1,Imperative,10,Lock the source once it is in the desired position.
+A010,A010-48-1,1,Declarative,9,Locking a source prevents it from being moved accidentally.
+A010,A010-50-1,1,Declarative,13,Sources are arranged in layers according to their order in the Sources panel.
+A010,A010-50-2,1,Declarative,15,Sources higher in the list are displayed in front of sources lower in the list.
+A010,A010-51-1,1,Imperative,17,"To change the layer order, drag a source above or below another source in the Sources panel."
+A010,A010-52-1,1,Imperative,17,"When combining gameplay with a webcam, place the Game Capture source below the Video Capture Device source."
+A010,A010-52-2,1,Declarative,7,"Otherwise, the gameplay may cover the webcam."
+A010,A010-52-3,1,Imperative,19,"Similarly, when using a camera border, place the border above the camera source so that the border remains visible."
+A010,A010-54-1,1,Declarative,12,Grouping allows multiple sources to be moved together as a single element.
+A010,A010-54-2,1,Declarative,15,"This is useful when working with related sources, such as a camera and its border."
+A010,A010-55-1,1,Imperative,7,Click the + button in the Sources panel.
+A010,A010-56-1,1,Imperative,2,Select Group.
+A010,A010-57-1,1,Imperative,6,Enter a name for the group.
+A010,A010-58-1,1,Imperative,7,Drag the desired sources into the group.
+A010,A010-59-1,1,Imperative,11,Arrange the sources within the group in the appropriate layer order.
+A010,A010-60-1,1,Imperative,7,Move the group to the desired position.
+A010,A010-61-1,1,Imperative,7,Lock the group to prevent accidental movement.
+A010,A010-62-1,1,Declarative,15,The sources within the group can now be repositioned together without moving each source individually.
+A010,A010-65-1,1,Imperative,4,Create a new scene.
+A010,A010-66-1,1,Imperative,10,Add a Video Capture Device source and select your webcam.
+A010,A010-67-1,1,Imperative,5,Add a Game Capture source.
+A010,A010-68-1,1,Imperative,13,Place the webcam source above the game capture source in the Sources panel.
+A010,A010-69-1,1,Imperative,7,Resize and position the webcam as desired.
+A010,A010-70-1,1,Imperative,3,Lock the sources.
+A010,A010-71-1,1,Imperative,24,"For a scene that displays only your webcam, add a Video Capture Device source, select your webcam, and leave it at full-screen size."
+A011,A011-2-1,1,Declarative,17,"Curves can be used to create objects such as wires, cords, ropes, vines, hair, pipes, and tubes."
+A011,A011-2-2,1,Declarative,17,"Unlike mesh objects, curves are edited using control points and handles rather than vertices, edges, and faces."
+A011,A011-2-3,1,Declarative,8,Curve objects support Object Mode and Edit Mode.
+A011,A011-4-1,1,Imperative,4,Open the Add menu.
+A011,A011-5-1,1,Imperative,2,Select Curve.
+A011,A011-6-1,1,Imperative,8,Select Bézier to add a basic curve object.
+A011,A011-7-1,1,Imperative,10,Select the curve and press Tab to enter Edit Mode.
+A011,A011-8-1,1,Declarative,12,A Bézier curve consists of control points with handles on either side.
+A011,A011-8-2,1,Declarative,17,"Moving a control point changes its position, while adjusting its handles changes the shape of the curve."
+A011,A011-10-1,1,Imperative,4,Select a curve object.
+A011,A011-11-1,1,Imperative,6,Press Tab to enter Edit Mode.
+A011,A011-12-1,1,Imperative,6,Press T to open the toolbar.
+A011,A011-13-1,1,Imperative,4,Select the Draw tool.
+A011,A011-14-1,1,Imperative,8,Click and drag to draw the desired curve.
+A011,A011-15-1,1,Imperative,12,Release the mouse button to create the curve along the drawn path.
+A011,A011-29-1,1,Imperative,6,Select an endpoint of the curve.
+A011,A011-30-1,1,Imperative,7,Press E to extrude a new point.
+A011,A011-31-1,1,Imperative,8,Move the new point to the desired position.
+A011,A011-32-1,1,Imperative,12,Repeat the process to extend the curve and create the desired shape.
+A011,A011-33-1,1,Imperative,20,"Alternatively, select a curve point and use Ctrl + Right-click to extrude and rotate the curve toward the clicked position."
+A011,A011-33-2,1,Imperative,14,"If Blender is configured to use right-click selection, use Ctrl + Left-click instead."
+A011,A011-35-1,1,Imperative,11,"To create a closed curve, hold Shift and select both endpoints."
+A011,A011-35-2,1,Imperative,5,Press F to connect them.
+A011,A011-37-1,1,Declarative,11,Subdividing a curve adds an additional control point between two existing points.
+A011,A011-38-1,1,Imperative,7,Hold Shift and select two adjacent curve points.
+A011,A011-39-1,1,Imperative,7,Open the context menu and select Subdivide.
+A011,A011-40-1,1,Imperative,4,"Alternatively, select Segments > Subdivide."
+A011,A011-42-1,1,Imperative,11,Select the curve points you want to separate and press P.
+A011,A011-42-1,2,Imperative,13,Return to Object Mode to access the separated curve as an independent object.
+A011,A011-44-1,1,Declarative,12,Handle types determine how the curve behaves when its handles are adjusted.
+A011,A011-44-2,1,Imperative,13,"To change the handle type, select the desired control points and press V."
+A011,A011-50-1,1,Declarative,10,You can also toggle between Free and Aligned handle types.
+A011,A011-52-1,1,Imperative,8,Select the curve and open Object Data Properties.
+A011,A011-53-2,1,Declarative,12,This setting can be useful for creating flat shapes such as logos.
+A011,A011-56-1,1,Declarative,11,A curve without visible geometry will not appear in a render.
+A011,A011-57-1,1,Imperative,4,Select the curve object.
+A011,A011-58-1,1,Imperative,4,Open Object Data Properties.
+A011,A011-59-1,1,Imperative,4,Expand the Geometry panel.
+A011,A011-60-1,1,Imperative,4,Locate the Bevel settings.
+A011,A011-61-1,1,Imperative,11,Increase the Depth value until the curve reaches the desired thickness.
+A011,A011-63-1,1,Imperative,18,"To vary the thickness along the curve, enter Edit Mode, select a control point, and press Alt + S."
+A011,A011-63-1,2,Imperative,14,Adjust the selected point to make that section of the curve thicker or thinner.
+A011,A011-65-1,1,Declarative,12,The bevel resolution determines the smoothness of the curve's cross-section.
+A011,A011-65-2,1,Declarative,16,"A lower resolution produces a more angular shape, while a higher resolution produces a smoother surface."
+A011,A011-66-1,1,Imperative,24,"To adjust the smoothness along the length of the curve, increase Resolution U under Active Spline or adjust Resolution Preview in Object Data Properties."
+A011,A011-67-1,1,Imperative,8,Enable Smooth under Active Spline for smooth shading.
+A011,A011-67-2,1,Imperative,8,Disable this option to display a faceted surface.
+A011,A011-69-1,1,Imperative,15,Enable Fill Caps under the bevel settings to close the open ends of the curve.
+A011,A011-71-1,1,Declarative,13,The Fill Mode setting determines which portions of the curve geometry are displayed.
+A011,A011-71-2,1,Declarative,9,"The available options are Full, Back, Front, and Half."
+A011,A011-78-1,1,Declarative,14,A taper object controls how the thickness changes along the length of a curve.
+A011,A011-79-1,1,Imperative,4,Add another Bézier curve.
+A011,A011-80-1,1,Imperative,4,Select the original curve.
+A011,A011-81-1,1,Imperative,5,Open Object Data Properties > Geometry.
+A011,A011-82-1,1,Imperative,3,Locate Taper Object.
+A011,A011-83-1,1,Imperative,8,Use the eyedropper to select the second curve.
+A011,A011-84-1,1,Imperative,11,Edit the shape of the second curve to adjust the taper.
+A011,A011-85-1,1,Declarative,13,The taper object must be a curve object rather than a mesh object.
+A011,A011-89-2,1,Imperative,12,Adjust the Depth and Resolution values to control its thickness and smoothness.
+A011,A011-92-1,1,Imperative,8,"Add a curve object, such as a Circle."
+A011,A011-93-1,1,Imperative,4,Select the original curve.
+A011,A011-94-1,1,Imperative,6,Set the bevel type to Object.
+A011,A011-95-1,1,Imperative,8,Use the eyedropper to select the second curve.
+A011,A011-96-1,1,Imperative,14,Edit the second curve to modify the cross-sectional shape of the original curve.
+A011,A011-99-1,1,Imperative,6,Set the bevel type to Profile.
+A011,A011-100-1,1,Imperative,9,Click within the profile editor to add control points.
+A011,A011-101-1,1,Imperative,8,Drag the points to adjust the profile shape.
+A011,A011-102-1,1,Imperative,11,"To remove a point, select it and click the X button."
+A011,A011-104-1,1,Declarative,8,Additional curve objects are available under Add > Curve.
+A011,A011-110-1,1,Declarative,10,The Extra Curve Objects extension provides additional predefined curve shapes.
+A011,A011-111-1,1,Imperative,3,Open Edit > Preferences.
+A011,A011-112-1,1,Imperative,3,Select Get Extensions.
+A011,A011-113-1,1,Imperative,3,Search for Curve.
+A011,A011-114-1,1,Imperative,6,Install the Extra Curve Objects extension.
+A011,A011-115-1,1,Imperative,12,Open the Add-ons tab and ensure that the extension is enabled.
+A011,A011-116-1,1,Imperative,9,Open Add > Curve to access the additional curve objects.
+A011,A011-117-1,1,Declarative,9,"Available shapes include curly curves, spirals, and flower profiles."
+A011,A011-117-2,1,Imperative,12,"After adding a curve, open its settings to adjust the available parameters."
+A011,A011-117-3,1,Declarative,28,"For example, changing the number of turns and height of a spiral creates a spring-like shape, while adjusting its radius growth changes its size along its length."
+A011,A011-119-1,1,Imperative,22,"Convert a curve to a mesh if you need to edit its vertices, edges, and faces, perform sculpting, or use UV unwrapping."
+A011,A011-120-1,1,Imperative,7,Select the curve object in Object Mode.
+A011,A011-121-1,1,Imperative,4,Open the Object menu.
+A011,A011-122-1,1,Imperative,3,Select Convert > Mesh.
+A011,A011-123-1,1,Imperative,9,Enter Edit Mode to edit the resulting mesh geometry.
+A011,A011-124-1,1,Imperative,10,"Alternatively, press Ctrl + A and select Visual Geometry to Mesh."
+A012,A012-3-1,1,Declarative,21,"REAPER includes virtual instrument plug-ins, but you can also use third-party VST instruments to generate sounds from MIDI input."
+A012,A012-3-2,1,Declarative,13,This section uses the free Iota Mini plug-in to demonstrate MIDI recording.
+A012,A012-4-1,1,Imperative,9,Open your web browser and search for Iota Mini.
+A012,A012-5-1,1,Imperative,8,Select the download option for Windows or macOS.
+A012,A012-6-1,1,Imperative,9,Enter your email address and download the plug-in.
+A012,A012-7-1,1,Imperative,7,Install the plug-in and reopen REAPER.
+A012,A012-9-1,1,Imperative,18,"If you are using a USB MIDI controller, connect it to your computer and install any required drivers."
+A012,A012-10-1,1,Imperative,11,"Open Preferences by pressing Ctrl+P on Windows or Command+, on macOS."
+A012,A012-11-1,1,Imperative,4,Navigate to MIDI Devices.
+A012,A012-12-1,1,Imperative,5,Locate your connected MIDI controller.
+A012,A012-13-1,1,Imperative,14,Double-click the device to configure its inputs or assign it a custom name.
+A012,A012-14-1,1,Imperative,6,Enable the device for MIDI input.
+A012,A012-14-2,1,Declarative,18,You can also enable control input if you want to use the controller to trigger actions in REAPER.
+A012,A012-15-1,1,Imperative,2,Click OK.
+A012,A012-17-1,1,Imperative,11,Double-click in the track area to create a new track.
+A012,A012-18-1,1,Imperative,9,"Enter a name for the track, such as Drums."
+A012,A012-19-1,1,Imperative,4,Record-arm the track.
+A012,A012-20-1,1,Imperative,9,Open the track input menu and select Input: MIDI.
+A012,A012-25-1,1,Declarative,15,The Virtual MIDI Keyboard allows you to generate MIDI notes without a physical MIDI controller.
+A012,A012-25-2,1,Imperative,12,"To display it, open the View menu and select Virtual MIDI Keyboard."
+A012,A012-25-3,1,Declarative,18,You can trigger notes by clicking the displayed keys or pressing the corresponding keys on your computer keyboard.
+A012,A012-26-1,1,Declarative,8,Incoming MIDI signals appear on the track meter.
+A012,A012-26-2,1,Declarative,9,"However, MIDI input alone does not produce audible sound."
+A012,A012-26-3,1,Declarative,13,A virtual instrument is required to generate sound from the incoming MIDI notes.
+A012,A012-28-1,1,Imperative,7,Click the FX button on the track.
+A012,A012-29-1,1,Imperative,8,Enter Iota Mini in the plug-in filter.
+A012,A012-30-1,1,Imperative,11,Double-click the plug-in to add it to the track.
+A012,A012-31-1,1,Imperative,5,Select the desired instrument preset.
+A012,A012-32-1,1,Imperative,16,Play notes using your MIDI controller or the Virtual MIDI Keyboard to hear the selected instrument.
+A012,A012-33-1,1,Imperative,14,"For a drum track, select a drum kit preset, such as Trap Drum Kit 6."
+A012,A012-35-1,1,Declarative,15,Loop recording allows you to record multiple layers of MIDI notes over the same section.
+A012,A012-36-1,1,Imperative,5,Enable the grid and snapping.
+A012,A012-37-1,1,Imperative,10,Drag in the timeline to create a four-bar time selection.
+A012,A012-38-1,1,Imperative,2,Enable looping.
+A012,A012-39-1,1,Imperative,11,Open the track recording mode menu and select Record: MIDI overdub.
+A012,A012-40-1,1,Imperative,3,Enable the metronome.
+A012,A012-41-1,1,Imperative,16,Right-click the metronome and configure it to run during recording with a one-bar count-in.
+A012,A012-42-1,1,Imperative,7,Start recording and play the first part.
+A012,A012-43-1,1,Declarative,14,MIDI overdub preserves previously recorded notes when additional notes are recorded during subsequent passes.
+A012,A012-43-2,1,Declarative,25,"For example, you can record the kick and snare during the first pass and add claps during the next pass without deleting the original notes."
+A012,A012-45-1,1,Imperative,11,Double-click a recorded MIDI item to open the MIDI editor.
+A012,A012-45-2,1,Declarative,10,The editor displays the individual notes contained in the recording.
+A012,A012-47-1,1,Imperative,7,Double-click a note to delete it.
+A012,A012-48-1,1,Imperative,7,Drag in the editor to add notes.
+A012,A012-49-1,1,Imperative,7,Drag existing notes to change their positions.
+A012,A012-50-1,1,Imperative,7,Adjust note velocities to modify their volume.
+A012,A012-51-1,1,Imperative,7,Select multiple notes to edit them together.
+A012,A012-53-1,1,Declarative,12,Quantization aligns recorded MIDI notes with the grid to correct timing inaccuracies.
+A012,A012-54-1,1,Imperative,4,Open the MIDI editor.
+A012,A012-55-1,1,Imperative,7,Click the quantization button in the toolbar.
+A012,A012-56-1,1,Imperative,6,Select Manual in the quantization dialog.
+A012,A012-57-1,1,Imperative,3,Select all notes.
+A012,A012-58-1,1,Imperative,8,"Set the quantization value, such as eighth notes."
+A012,A012-59-1,1,Imperative,2,Click OK.
+A012,A012-60-1,1,Imperative,14,"If a note is still incorrectly positioned, drag it manually to the desired location."
+A012,A012-61-1,1,Declarative,9,You can also quantize note positions and note ends.
+A012,A012-61-2,1,Declarative,20,"For example, selecting quarter-note quantization for both parameters aligns the beginning and end of each note with the grid."
+A012,A012-64-1,1,Imperative,7,Select the notes in the MIDI editor.
+A012,A012-65-1,1,Imperative,6,Right-click and select Event Properties.
+A012,A012-66-1,1,Imperative,5,Set the desired note length.
+A012,A012-67-1,1,Imperative,3,Apply the changes.
+A012,A012-69-1,1,Declarative,15,"Input quantization applies quantization to incoming MIDI recordings, reducing the need to correct timing afterward."
+A012,A012-70-1,1,Imperative,8,Right-click the track's record-arm button.
+A012,A012-71-1,1,Imperative,7,Navigate to Track recording settings > Input quantize.
+A012,A012-72-1,1,Imperative,3,Enable input quantization.
+A012,A012-73-1,1,Imperative,12,"Select the desired quantization value, such as quarter notes or eighth notes."
+A012,A012-74-1,1,Imperative,16,Enable quantization of note-offs if you also want note endings to align with the grid.
+A012,A012-75-1,1,Imperative,4,Record the MIDI part.
+A012,A012-76-1,1,Declarative,16,You can open the recorded MIDI item afterward to inspect and further edit the quantized notes.
+A012,A012-78-1,1,Imperative,21,"To record additional instruments using the same virtual instrument plug-in, duplicate an existing track instead of creating a new one."
+A012,A012-79-1,1,Imperative,5,Disarm the previously recorded track.
+A012,A012-80-1,1,Imperative,9,Right-click an existing track and select Duplicate tracks.
+A012,A012-81-1,1,Imperative,9,Delete the existing MIDI item from the duplicated track.
+A012,A012-82-1,1,Imperative,11,Rename the track according to the instrument you intend to record.
+A012,A012-83-1,1,Imperative,11,Open the virtual instrument plug-in and select a different preset.
+A012,A012-84-1,1,Imperative,11,"Adjust the instrument settings, such as reverb and release, as needed."
+A012,A012-85-1,1,Imperative,5,Record the new MIDI part.
+A012,A012-86-1,1,Imperative,17,"Repeat this procedure to create additional musical parts, such as bass, keyboard chords, and a plucked melody."
+A012,A012-87-1,1,Declarative,7,Duplicated tracks retain their input quantization settings.
+A012,A012-87-2,1,Imperative,12,Adjust these settings according to the rhythmic requirements of each instrument part.
+A012,A012-89-1,1,Imperative,16,"After recording and editing the MIDI parts, hide the Virtual MIDI Keyboard to display the mixer."
+A012,A012-89-2,1,Imperative,17,Adjust the levels of the individual tracks while listening to playback until the instruments are appropriately balanced.
+A013,A013-2-1,1,Declarative,21,"GitHub Copilot assists with coding in Visual Studio Code by providing code completions, interactive code modifications, and assistance with problem-solving."
+A013,A013-2-2,1,Declarative,15,"You can interact with Copilot through ghost text, inline chat, and a dedicated chat interface."
+A013,A013-4-1,1,Declarative,18,Ghost text is automatically enabled after you install the GitHub Copilot extension and sign in to GitHub Copilot.
+A013,A013-5-1,1,Imperative,15,"To verify that Copilot is active, locate the GitHub Copilot icon in the status bar."
+A013,A013-5-2,1,Imperative,18,"To disable Copilot for a specific file or programming language, click the icon and select the appropriate option."
+A013,A013-7-1,1,Declarative,8,Ghost text provides code suggestions as you type.
+A013,A013-7-2,1,Declarative,12,Copilot generates suggestions based on the code already present in your file.
+A013,A013-7-3,1,Declarative,15,You can also trigger suggestions by writing a comment describing what you want to accomplish.
+A013,A013-9-1,1,Imperative,5,Tab: Accept the entire suggestion.
+A013,A013-10-2,1,Imperative,5,Accept part of the suggestion.
+A013,A013-10-3,1,Imperative,5,Repeat to accept additional text.
+A013,A013-11-1,1,Imperative,4,Esc: Dismiss the suggestion.
+A013,A013-12-1,1,Imperative,10,Ctrl/Cmd + Enter: Open a side panel containing alternative suggestions.
+A013,A013-13-1,1,Declarative,11,Copilot can anticipate subsequent coding actions based on the existing code.
+A013,A013-13-2,1,Declarative,21,"For example, when you declare a variable, Copilot may suggest an appropriate value or generate a function call using that variable."
+A013,A013-14-1,1,Imperative,19,"If the initial suggestion does not meet your requirements, open the alternative suggestions panel to view other possible completions."
+A013,A013-16-1,1,Declarative,16,Inline chat allows you to interact with Copilot directly within the editor and modify existing code.
+A013,A013-17-1,1,Imperative,9,Highlight the block of code you want to modify.
+A013,A013-18-1,1,Imperative,8,Press Ctrl/Cmd + I to open inline chat.
+A013,A013-19-1,1,Imperative,8,Describe the changes you want Copilot to make.
+A013,A013-20-1,1,Imperative,16,"Review the proposed changes in the diff view, which displays additions and modifications to the code."
+A013,A013-21-1,1,Imperative,8,Accept the changes if they meet your requirements.
+A013,A013-22-1,1,Declarative,12,Proposed changes are not applied to your file until you accept them.
+A013,A013-22-2,1,Imperative,11,Press Esc to dismiss the proposed changes without modifying the file.
+A013,A013-24-1,1,Declarative,13,"The dedicated chat interface provides assistance with problem-solving, brainstorming, and implementation decisions."
+A013,A013-25-1,1,Imperative,12,"To open the chat interface, click the Chat icon in the sidebar."
+A013,A013-25-2,1,Declarative,14,You can then interact with Copilot to discuss coding problems and explore possible solutions.
+A013,A013-28-1,1,Imperative,5,Click the secondary sidebar icon.
+A013,A013-29-1,1,Imperative,8,Drag the chat interface into the secondary sidebar.
+A013,A013-31-1,1,Declarative,5,All chat conversations are saved.
+A013,A013-31-2,1,Imperative,15,Click the History icon at the top of the chat interface to access previous conversations.
+A013,A013-33-1,1,Declarative,15,"Copilot can explain coding problems, including compiler errors, and suggest fixes directly within the editor."
+A013,A013-34-1,1,Imperative,22,"When you encounter a problem in your code, open the light bulb or quick suggestion menu to access the available Copilot options."
+A013,A013-34-2,1,Imperative,14,Use these options to obtain an explanation of the error or a proposed fix.
+A013,A013-36-1,1,Declarative,15,"GitHub Copilot is also available in other areas of Visual Studio Code, including the terminal."
+A013,A013-37-1,1,Imperative,12,"Look for the sparkle icon, which indicates that Copilot assistance is available."
+A013,A013-37-2,1,Imperative,12,Click the icon to access the Copilot functionality provided in that area.
+A014,A014-2-1,1,Declarative,29,The web-based version of Zotero allows you to create a bibliography from selected items in your library and copy it into a document using your preferred citation style.
+A014,A014-4-1,1,Imperative,9,Log in to the web-based version of Zotero.
+A014,A014-5-1,1,Imperative,13,Open the library containing the references you want to include in your bibliography.
+A014,A014-7-1,1,Imperative,15,"To select individual items, hold down Ctrl (Windows) or Command (Mac) while clicking each item."
+A014,A014-8-1,1,Imperative,16,"To select all items, select the first item and scroll to the bottom of the list."
+A014,A014-8-2,1,Imperative,15,"On Mac, use Option + Shift to select the entire range, as demonstrated in the tutorial."
+A014,A014-10-1,1,Imperative,7,Click the book icon labeled Create Bibliography.
+A014,A014-11-1,1,Imperative,8,"Select the desired citation style, such as APA."
+A014,A014-12-1,1,Imperative,7,Scroll down and select Copy to Clipboard.
+A014,A014-13-1,1,Imperative,9,"Open your document, such as a Google Docs document."
+A014,A014-14-1,1,Imperative,6,Paste the bibliography into the document.
+A014,A014-15-1,1,Declarative,9,The bibliography will appear in the selected citation style.
+A015,A015-2-1,1,Declarative,9,A gradient is a transition between two or more colors.
+A015,A015-3-1,1,Declarative,8,Linear gradient: Colors transition along a straight path.
+A015,A015-4-1,1,Declarative,8,Radial gradient: Colors transition along a circular path.
+A015,A015-5-1,1,Declarative,19,Both types of gradients can be applied and modified using the Fill and Stroke panel and the Gradient tool.
+A015,A015-7-1,1,Imperative,4,Select the Rectangle tool.
+A015,A015-8-1,1,Imperative,10,Click and drag on the canvas to draw a rectangle.
+A015,A015-9-1,1,Imperative,18,Double-click the color stripe at the bottom of the screen to open the Fill and Stroke panel.
+A015,A015-10-1,1,Imperative,7,"Under the Fill tab, select Linear gradient."
+A015,A015-11-1,1,Imperative,10,Select the Gradient tool from the toolbar or press G.
+A015,A015-12-1,1,Declarative,19,"By default, the linear gradient transitions from the original fill color on the left to transparency on the right."
+A015,A015-14-1,1,Imperative,10,Click a gradient handle to select its corresponding color stop.
+A015,A015-14-2,1,Declarative,15,"The Fill and Stroke panel displays the color code, HSL values, and available gradient stops."
+A015,A015-16-1,1,Imperative,10,Select the handle at the transparent end of the gradient.
+A015,A015-17-1,1,Imperative,16,Select HSL from the color mode drop-down menu if the alpha channel is not displayed.
+A015,A015-18-1,1,Imperative,8,Set the alpha channel to 100 and press Enter.
+A015,A015-19-1,1,Imperative,8,Select a different color from the color palette.
+A015,A015-20-1,1,Imperative,13,"Alternatively, use the color wheel or HSL sliders to modify the selected color."
+A015,A015-21-1,1,Declarative,10,You can also sample a color from an existing graphic.
+A015,A015-21-2,1,Imperative,16,"Select a gradient stop, press D to activate the Dropper tool, and sample the desired color."
+A015,A015-23-1,1,Imperative,15,Click and drag the gradient handles to change the position and direction of the gradient.
+A015,A015-23-2,1,Imperative,11,Hold Ctrl while dragging to constrain the angle to 15-degree increments.
+A015,A015-23-3,1,Declarative,10,This allows you to create perfectly horizontal or vertical gradients.
+A015,A015-24-1,1,Imperative,16,"To reverse the direction of the gradient, click the reverse gradient button in the gradient controls."
+A015,A015-26-1,1,Declarative,12,The Repeat setting determines how the gradient is repeated beyond its endpoints.
+A015,A015-29-1,1,Declarative,6,None The gradient is not repeated.
+A015,A015-29-2,1,Declarative,5,This is the default setting.
+A015,A015-30-1,1,Declarative,11,"Direct The gradient repeats continuously, with an abrupt transition between repetitions."
+A015,A015-31-1,1,Declarative,14,"Reflected The gradient repeats by mirroring its direction each time, creating a smoother transition."
+A015,A015-33-1,1,Declarative,13,A gradient can contain additional color stops to create transitions between multiple colors.
+A015,A015-35-1,1,Imperative,4,Activate the Gradient tool.
+A015,A015-36-1,1,Imperative,7,Double-click anywhere along the gradient path.
+A015,A015-37-1,1,Imperative,5,Select the newly created stop.
+A015,A015-38-1,1,Imperative,6,Choose a color for the stop.
+A015,A015-39-1,1,Imperative,10,Repeat this procedure to add more colors to the gradient.
+A015,A015-40-1,1,Imperative,10,"To remove a gradient stop, select it and press Delete."
+A015,A015-41-1,1,Declarative,21,Gradient stops can also be selected by clicking their corresponding colors in the Stops index in the Fill and Stroke panel.
+A015,A015-43-1,1,Declarative,12,The gradient offset determines the relative distribution of colors within a gradient.
+A015,A015-44-1,1,Imperative,11,Drag individual stops along the gradient path to adjust their positions.
+A015,A015-44-2,1,Imperative,22,"Alternatively, use the offset slider in the Fill and Stroke panel to increase or decrease the area occupied by a particular color."
+A015,A015-46-1,1,Imperative,6,Select the Circles and Ellipses tool.
+A015,A015-47-1,1,Imperative,13,Hold Ctrl while clicking and dragging on the canvas to create a circle.
+A015,A015-48-1,1,Imperative,6,Open the Fill and Stroke panel.
+A015,A015-49-1,1,Imperative,7,"Under the Fill tab, select Radial gradient."
+A015,A015-50-1,1,Imperative,4,Activate the Gradient tool.
+A015,A015-51-1,1,Declarative,21,"Radial gradients use the same color stops and editing controls as linear gradients, but the colors transition along a circular path."
+A015,A015-53-1,1,Imperative,11,Drag the gradient handles to change the dimensions of the gradient.
+A015,A015-53-2,1,Declarative,9,Moving the handles independently can distort its circular shape.
+A015,A015-54-1,1,Imperative,19,"To resize the gradient while preserving its aspect ratio, hold Ctrl + Shift before clicking and dragging a gradient handle."
+A015,A015-55-1,1,Declarative,20,Additional colors can be introduced by double-clicking along the gradient path and assigning a color to the new stop.
+A015,A015-58-1,1,Declarative,15,A linear gradient can be used to create a gradual color transition across a sky.
+A015,A015-59-1,1,Imperative,6,Select the object representing the sky.
+A015,A015-60-1,1,Imperative,10,Apply a linear gradient using the Fill and Stroke panel.
+A015,A015-61-1,1,Imperative,9,Activate the Gradient tool and select the transparent endpoint.
+A015,A015-62-1,1,Imperative,12,Use the Dropper tool to sample a purple shade from the graphic.
+A015,A015-63-1,1,Imperative,8,Reposition the gradient handles vertically while holding Ctrl.
+A015,A015-65-1,1,Declarative,15,A radial gradient can be used to simulate the appearance of a three-dimensional spherical object.
+A015,A015-66-1,1,Imperative,7,Apply a radial gradient to a circle.
+A015,A015-67-1,1,Imperative,6,Reverse the direction of the gradient.
+A015,A015-68-1,1,Imperative,11,Select the central gradient stop and set its alpha channel to 100.
+A015,A015-69-1,1,Imperative,6,Change the central color to white.
+A015,A015-70-1,1,Imperative,8,Reposition the gradient upward and to the right.
+A015,A015-71-1,1,Imperative,10,Adjust the gradient offset to increase the proportion of white.
+A015,A015-72-1,1,Imperative,17,Hold Ctrl + Shift and drag a gradient handle to enlarge the gradient while preserving its aspect ratio.
+A015,A015-74-1,1,Declarative,16,A radial gradient can also be used to soften and fade the edges of a graphic.
+A015,A015-75-1,1,Imperative,4,Select the Rectangle tool.
+A015,A015-76-1,1,Imperative,8,Draw a rectangle that completely covers the graphic.
+A015,A015-77-1,1,Imperative,14,Hold Shift and click the X in the color palette to remove the stroke.
+A015,A015-78-1,1,Imperative,8,Set the rectangle's fill color to white.
+A015,A015-79-1,1,Imperative,4,Apply a radial gradient.
+A015,A015-80-1,1,Imperative,15,Reverse the gradient so that the center is transparent and the outer area is white.
+A015,A015-81-1,1,Imperative,16,Reduce the size of the gradient until its endpoints are within the boundaries of the image.
+A015,A015-82-1,1,Imperative,17,Adjust the gradient offset in favor of the transparent area to reveal more of the underlying image.
+A015,A015-83-1,1,Declarative,16,The resulting vignette produces a gradual transition from the visible image to white along its edges.
+A016,A016-2-1,1,Imperative,30,"If Visual Studio Code does not recognize Git commands, verify that Git is installed on your computer and that the required directories are included in the Windows PATH environment variable."
+A016,A016-5-1,1,Imperative,8,"Search for ""Git download"" in your web browser."
+A016,A016-6-1,1,Imperative,5,Open the official Git website.
+A016,A016-7-1,1,Imperative,4,Download and install Git.
+A016,A016-9-1,1,Imperative,3,Open File Explorer.
+A016,A016-10-1,1,Imperative,5,Navigate to the C: drive.
+A016,A016-11-1,1,Imperative,5,Open the Program Files folder.
+A016,A016-12-1,1,Imperative,4,Open the Git folder.
+A016,A016-13-1,1,Imperative,4,Open the cmd folder.
+A016,A016-14-1,1,Imperative,16,Click the address bar at the top of File Explorer and copy the entire directory path.
+A016,A016-16-1,1,Imperative,5,Open the Windows Start menu.
+A016,A016-17-1,1,Imperative,3,"Search for ""environment""."
+A016,A016-18-1,1,Imperative,6,Select Edit the system environment variables.
+A016,A016-19-1,1,Imperative,9,Click Environment Variables at the bottom of the window.
+A016,A016-20-1,1,Imperative,5,Select Path and click Edit.
+A016,A016-21-1,1,Imperative,12,Click New and paste the directory path copied in the previous section.
+A016,A016-22-1,1,Imperative,9,Click New again and paste the same directory path.
+A016,A016-23-1,1,Imperative,11,Replace cmd at the end of the second path with bin.
+A016,A016-27-1,1,Imperative,6,Click OK to confirm the changes.
+A016,A016-28-1,1,Imperative,3,Click OK again.
+A016,A016-29-1,1,Imperative,3,Restart your computer.
+A016,A016-32-1,1,Imperative,4,Open Visual Studio Code.
+A016,A016-33-1,1,Imperative,4,Open the terminal window.
+A016,A016-36-1,1,Imperative,2,Press Enter.
+A016,A016-37-1,1,Declarative,20,"If the terminal displays the installed Git version, Git has been successfully configured and is recognized by Visual Studio Code."
+A017,A017-2-1,1,Declarative,34,"The Error opening sound device message in Audacity may occur when an audio device is disabled, another application has exclusive control of the device, or the selected audio host is incompatible with the device."
+A017,A017-2-2,1,Declarative,11,The following procedures describe how to resolve this issue on Windows.
+A017,A017-4-1,1,Declarative,15,"Windows may disable audio devices following system updates, driver changes, or extended periods of inactivity."
+A017,A017-5-1,1,Imperative,16,Right-click the speaker icon in the bottom-right corner of the screen and select Sounds.
+A017,A017-9-1,1,Imperative,8,Locate the audio device you want to use.
+A017,A017-10-1,1,Imperative,11,"If the device is disabled, right-click it and select Enable."
+A017,A017-11-1,1,Imperative,8,"Click Apply, if necessary, and then click OK."
+A017,A017-12-1,1,Imperative,8,Reopen Audacity and check whether the error persists.
+A017,A017-14-1,1,Declarative,18,"Exclusive mode allows applications to take full control of an audio device, potentially preventing Audacity from accessing it."
+A017,A017-15-1,1,Imperative,6,Open the Windows Sound Control Panel.
+A017,A017-16-1,1,Imperative,8,Right-click the audio device and select Properties.
+A017,A017-17-1,1,Imperative,4,Open the Advanced tab.
+A017,A017-18-1,1,Imperative,10,Uncheck Allow applications to take exclusive control of this device.
+A017,A017-19-1,1,Imperative,14,"If the Give exclusive mode applications priority option is available, uncheck it as well."
+A017,A017-20-1,1,Imperative,4,"Click Apply, then OK."
+A017,A017-21-1,1,Imperative,8,Restart Audacity and test the audio device again.
+A017,A017-23-1,1,Declarative,10,Audacity communicates with Windows audio devices through different audio hosts.
+A017,A017-23-2,1,Declarative,12,"Some hosts may work more reliably than others, depending on the system."
+A017,A017-24-1,1,Imperative,2,Open Audacity.
+A017,A017-25-1,1,Imperative,10,Locate the Audio Setup toolbar and find the Host setting.
+A017,A017-26-1,1,Imperative,11,"If the current host is MME, change it to Windows DirectSound."
+A017,A017-27-1,1,Imperative,7,"If the error persists, try Windows WASAPI."
+A017,A017-28-1,1,Imperative,10,"Select the appropriate input and output devices again, if necessary."
+A017,A017-29-1,1,Imperative,16,Perform a test recording or playback to determine whether Audacity can open the sound device successfully.
+A017,A017-32-1,1,Imperative,10,Verify that the correct audio device is selected in Audacity.
+A017,A017-33-1,1,Imperative,17,Check whether the default microphone or playback device in Windows matches the device you intend to use.
+A017,A017-34-1,1,Imperative,18,"Check whether other applications, such as Discord, Zoom, Microsoft Teams, or browser tabs, are actively using the microphone."
+A017,A017-35-1,1,Imperative,9,Close any applications that may be interfering with Audacity.
+A017,A017-36-1,1,Imperative,8,Reopen Audacity and test the audio device again.
+A018,A018-2-1,1,Declarative,14,Backing up your Zotero data is recommended even if you sync your data online.
+A018,A018-2-2,1,Declarative,26,"The following method preserves all your Zotero data, including links to citations in your documents, allowing you to continue working on them after restoring your data."
+A018,A018-4-1,1,Imperative,21,"Before creating a backup, prepare an additional storage location, such as a USB drive, an external hard drive, or cloud storage."
+A018,A018-4-2,1,Declarative,13,You may create a folder named Zotero Backup to store your backup files.
+A018,A018-5-1,1,Imperative,2,Open Zotero.
+A018,A018-7-1,1,Imperative,5,"On Windows, select Edit > Preferences."
+A018,A018-8-1,1,Imperative,5,"On Mac, select Zotero > Preferences."
+A018,A018-9-1,1,Imperative,11,Select the Advanced tab and then the Files and Folders subtab.
+A018,A018-10-1,1,Imperative,8,"Under Data Directory Location, click Show Data Directory."
+A018,A018-10-2,1,Declarative,8,This opens the folder containing your Zotero data.
+A018,A018-11-1,1,Imperative,4,Close Zotero before proceeding.
+A018,A018-12-1,1,Imperative,10,Select all files and folders in the Zotero data directory.
+A018,A018-12-2,1,Imperative,10,Make sure to include the zotero.sqlite file and the storage folder.
+A018,A018-13-1,1,Imperative,11,Copy all selected files and folders to your backup storage location.
+A018,A018-15-1,1,Declarative,15,"If your Zotero data is lost or damaged, you can restore it from your backup."
+A018,A018-16-1,1,Imperative,5,Make sure Zotero is closed.
+A018,A018-17-1,1,Imperative,9,Navigate to the Zotero data directory on your computer.
+A018,A018-19-1,1,Imperative,6,"On Windows, press Alt + Up Arrow."
+A018,A018-20-1,1,Imperative,6,"On Mac, press Command + Up Arrow."
+A018,A018-21-1,1,Imperative,12,"Rename the existing Zotero folder to another name, such as Zotero Old."
+A018,A018-22-1,1,Imperative,10,Create a new folder named Zotero in the same location.
+A018,A018-23-1,1,Imperative,9,Open your Zotero backup folder in a separate window.
+A018,A018-24-1,1,Imperative,18,Copy all files and folders from the backup folder and paste them into the newly created Zotero folder.
+A018,A018-25-1,1,Imperative,23,Open Zotero and verify that your data has been restored to the state it was in at the time of your last backup.
+A019,A019-2-1,1,Imperative,31,"Before reporting a bug in Blender, verify that the issue still exists in the latest version, check whether it has already been reported, and identify the conditions under which it occurs."
+A019,A019-2-2,1,Declarative,15,Providing a clear and reproducible bug report helps developers investigate and resolve the issue efficiently.
+A019,A019-4-1,1,Imperative,10,Go to the Blender website and navigate to Download > Experimental.
+A019,A019-4-2,1,Imperative,3,"Alternatively, visit blender.org/experimental."
+A019,A019-5-1,1,Imperative,5,Download the latest experimental build.
+A019,A019-6-1,1,Imperative,16,Check the build date displayed in Blender to ensure that you are using a recent version.
+A019,A019-7-1,1,Imperative,5,Attempt to reproduce the issue.
+A019,A019-8-1,1,Declarative,13,The bug may have already been fixed in a newer version of Blender.
+A019,A019-10-1,1,Imperative,14,"Before submitting a new report, check whether another user has reported the same issue."
+A019,A019-11-1,1,Imperative,5,Open the Blender developer portal.
+A019,A019-12-1,1,Imperative,3,Select Browse Bugs.
+A019,A019-13-1,1,Imperative,3,Select Edit Query.
+A019,A019-14-1,1,Imperative,15,"Enter keywords describing the issue or the affected feature, such as crash or Grease Pencil."
+A019,A019-15-1,1,Imperative,9,Review the search results to identify potentially related reports.
+A019,A019-17-1,1,Imperative,21,"If the issue occurs in a complex scene, simplify the Blender file to identify the specific conditions that cause the problem."
+A019,A019-18-1,1,Imperative,11,Test whether the issue occurs with a simpler object or scene.
+A019,A019-19-1,1,Imperative,11,"Remove unnecessary objects, characters, materials, layers, actions, scenes, and node setups."
+A019,A019-20-1,1,Imperative,12,"If the issue involves modifiers, remove unnecessary modifiers to isolate the cause."
+A019,A019-21-1,1,Imperative,11,Test different configurations to determine which specific elements trigger the issue.
+A019,A019-22-1,1,Imperative,21,"For example, if deleting a material causes Blender to crash, test whether the crash occurs with different objects and material slots."
+A019,A019-22-2,1,Imperative,13,Determine whether the issue affects all material slots or only a particular one.
+A019,A019-23-1,1,Imperative,17,Save the simplified scene as a .blend file and verify that the issue can still be reproduced.
+A019,A019-24-1,1,Declarative,22,"If the original file contains confidential material belonging to a studio or client, remove or obscure that content before uploading the file."
+A019,A019-26-1,1,Declarative,11,A developer portal account is required to submit a bug report.
+A019,A019-26-2,1,Declarative,15,The account also allows you to follow the report and respond to questions from developers.
+A019,A019-27-1,1,Imperative,7,"In Blender, select Help > Report a Bug."
+A019,A019-28-1,1,Imperative,7,Sign in to your developer portal account.
+A019,A019-29-1,1,Imperative,9,Follow the instructions to access the bug report form.
+A019,A019-30-1,1,Declarative,19,"Opening the report form from Blender automatically fills in information about your Blender version, operating system, and graphics card."
+A019,A019-32-1,1,Imperative,13,Title: Enter a concise title that identifies the issue and the affected feature.
+A019,A019-33-1,1,Imperative,8,System Information: Review the automatically provided system information.
+A019,A019-34-1,1,Imperative,11,Broken Version: Specify the Blender version in which the issue occurs.
+A019,A019-35-1,1,Imperative,13,"Worked Version: Provide the version in which the feature previously worked, if known."
+A019,A019-35-2,1,Imperative,4,"Otherwise, omit this information."
+A019,A019-36-1,1,Imperative,11,Short Description of Error: Describe the issue and any relevant observations.
+A019,A019-37-1,1,Imperative,19,Exact Steps to Reproduce the Error: Provide a clear sequence of actions that allows developers to reproduce the issue.
+A019,A019-38-1,1,Imperative,22,Base the reproduction steps on the default startup scene or an attached Blender file that has been simplified as much as possible.
+A019,A019-40-1,1,Imperative,16,Attach the simplified .blend file to the report so that developers can reproduce the issue directly.
+A019,A019-41-1,1,Declarative,10,You can also include screenshots to clarify the reproduction steps.
+A019,A019-41-2,1,Imperative,12,Copy an image to the clipboard and paste it into the report.
+A019,A019-41-3,1,Imperative,9,"If necessary, set the image display size to Full."
+A019,A019-42-1,1,Imperative,29,"Include any additional observations that may help developers identify the cause of the issue, such as whether the problem occurs only with a particular object type or material slot."
+A019,A019-44-1,1,Imperative,8,"Review the title, description, reproduction steps, and attachments."
+A019,A019-44-2,1,Imperative,9,Select Create New Task to submit the bug report.
+A019,A019-45-1,1,Imperative,10,Follow the report and respond to any questions from developers.
+A019,A019-47-1,1,Declarative,13,Users can also assist developers by testing files attached to existing bug reports.
+A019,A019-47-2,1,Imperative,14,Attempt to reproduce the reported issue and indicate whether it occurs on your system.
+A019,A019-48-1,1,Imperative,15,Include relevant information about your operating system and graphics card when reporting your test results.
+A019,A019-48-2,1,Declarative,22,"Some bugs occur only under specific system configurations, so both successful and unsuccessful attempts to reproduce an issue can provide useful information."
+A020,A020-2-1,1,Declarative,24,"Image export errors in GIMP may occur due to missing file extensions, incompatible file formats, Windows permission restrictions, damaged plugins, or corrupted application settings."
+A020,A020-2-2,1,Imperative,10,Follow the procedures below to identify and resolve the problem.
+A020,A020-4-1,1,Declarative,14,GIMP may require you to specify the file extension manually when exporting an image.
+A020,A020-5-1,1,Imperative,3,Select Export As.
+A020,A020-6-1,1,Imperative,9,Check the file name in the file name field.
+A020,A020-10-1,1,Imperative,5,Try exporting the image again.
+A020,A020-11-1,1,Declarative,15,"Without a valid file extension, GIMP may be unable to determine the intended file format."
+A020,A020-13-1,1,Imperative,12,Ensure that the selected file format supports the properties of your image.
+A020,A020-14-1,1,Declarative,5,JPEG does not support transparency.
+A020,A020-14-2,1,Declarative,25,"When an image containing transparent areas is exported as a JPEG, GIMP flattens the image and replaces the transparent areas with a solid background color."
+A020,A020-15-1,1,Imperative,9,"If you need to preserve transparency, select PNG instead."
+A020,A020-15-2,1,Declarative,11,"PNG is suitable for transparent logos, overlays, icons, and other graphics."
+A020,A020-17-1,1,Declarative,17,"Windows Defender may prevent GIMP from saving files to protected folders, such as Documents, Pictures, or Desktop."
+A020,A020-17-2,1,Imperative,13,"If you encounter a permission denied error, check the controlled folder access settings."
+A020,A020-18-1,1,Imperative,7,Search for Controlled folder access in Windows.
+A020,A020-19-1,1,Imperative,3,Open the settings.
+A020,A020-20-1,1,Imperative,8,Select Allow an app through Controlled folder access.
+A020,A020-21-1,1,Imperative,5,Select Add an allowed app.
+A020,A020-22-1,1,Imperative,7,Check the list of recently blocked apps.
+A020,A020-23-1,1,Imperative,8,"If GIMP appears in the list, allow it."
+A020,A020-24-1,1,Imperative,5,Try exporting the image again.
+A020,A020-26-1,1,Declarative,11,GIMP uses internal plugins to export images in different file formats.
+A020,A020-26-2,1,Declarative,12,A missing or damaged plugin may prevent an image from being exported.
+A020,A020-27-1,1,Imperative,4,Open the Help menu.
+A020,A020-28-1,1,Imperative,3,Select Procedure Browser.
+A020,A020-29-1,1,Imperative,6,Search for the PNG export procedure.
+A020,A020-30-1,1,Declarative,18,"If the procedure does not appear, the corresponding plugin may be missing, damaged, or quarantined by antivirus software."
+A020,A020-30-2,1,Declarative,12,The plugin must be restored for the export function to work correctly.
+A020,A020-32-1,1,Declarative,11,Corrupted application settings or directory paths may interfere with image export.
+A020,A020-33-1,1,Imperative,4,Go to Edit > Preferences.
+A020,A020-34-1,1,Imperative,11,Locate the reset option at the bottom of the Preferences window.
+A020,A020-35-1,1,Imperative,3,Reset the preferences.
+A020,A020-36-1,1,Declarative,17,Resetting preferences restores the default system directory paths and may resolve export errors caused by damaged settings.
+A020,A020-38-1,1,Declarative,20,"Some file formats, such as PDF and GIF, may not handle layered compositions in the same way as GIMP projects."
+A020,A020-39-1,1,Declarative,28,"If an export warning appears when exporting to one of these formats, you may need to flatten the image or merge the visible layers before attempting to export again."
+A020,A020-41-1,1,Imperative,16,"If the preceding procedures do not resolve the export error, perform a clean reinstallation of GIMP."
+A020,A020-42-1,1,Imperative,3,Uninstall GIMP completely.
+A020,A020-43-1,1,Imperative,9,Download the latest version from the official GIMP website.
+A020,A020-44-1,1,Imperative,3,Install GIMP again.
+A020,A020-45-1,1,Imperative,4,Try exporting the image.
+A020,A020-46-1,1,Declarative,17,"A clean reinstallation can restore missing modules, damaged plugins, and corrupted configuration files required for image export."
+H001,H001-2-1,1,Imperative,26,Check the Downloading Blender page to find the minimum requirements and the different versions that are available for Blender (if you have not done so yet).
+H001,H001-3-1,1,Imperative,8,Download the zip-file or Windows Installer File.
+H001,H001-5-1,1,Declarative,9,Blender supports both x64 and arm64 architectures on Windows.
+H001,H001-5-2,1,Imperative,14,Make sure to download a variant that is compatible with your CPU's architecture.
+H001,H001-7-1,1,Declarative,27,"The Windows installer will let you choose an installation folder, and will create an entry in the start menu as well as associate blend-files with Blender."
+H001,H001-7-2,1,Declarative,4,It requires administrator rights.
+H001,H001-9-1,1,Declarative,25,"When choosing the zip-file, you have to manually extract Blender to the desired folder, where you can double-click the executable to run Blender."
+H001,H001-10-1,1,Declarative,24,"No start menu item will be created and no blend-file association will be registered, but there is also no need for administrator rights."
+H001,H001-10-2,1,Declarative,17,You can register the file association manually by clicking Register on the System tab of the Preferences.
+H001,H001-10-3,1,Declarative,9,"Alternatively, you can run blender -r from the Command Line."
+H001,H001-11-1,1,Imperative,14,"To make the installation and configuration fully self-contained, set up a Portable Installation."
+H001,H001-13-1,1,Declarative,19,Blender can be installed from the Microsoft Store by searching for Blender in the Microsoft Store and installing it.
+H001,H001-14-1,1,Declarative,12,"After installation, Blender can now be launched from the Windows Start menu."
+H001,H001-16-1,1,Declarative,10,On Windows there are a few ways to update Blender.
+H001,H001-16-2,1,Declarative,7,This section covers the most common approaches.
+H001,H001-18-1,1,Declarative,16,"When an update for Blender is released, it can be downloaded directly from the Blender website."
+H001,H001-18-2,1,Declarative,14,The Windows installer can then be run to install the updated version of Blender.
+H001,H001-18-3,1,Imperative,19,"To remove a previously installed version of Blender, use Windows settings or control panel to uninstall the desired version."
+H001,H001-20-1,1,Declarative,32,"When an update for Blender is released, it can be downloaded directly from the Blender website and extracted to the desired folder, where you can double-click the executable to run Blender."
+H001,H001-20-2,1,Imperative,16,"For more information on creating a portable version of Blender, see the section Install from Zip."
+H001,H001-21-1,1,Declarative,11,"Note, you do not have to overwrite your existing Blender installation."
+H001,H001-21-2,1,Declarative,12,It's perfectly possible to have multiple versions installed side by side.
+H001,H001-23-1,1,Declarative,18,"When an update for Blender is available on the Microsoft Store, it will be downloaded and installed automatically."
+H002,H002-1-1,1,Imperative,7,"To download REAPER, visit the download page."
+H002,H002-1-1,2,Imperative,21,Read the on-screen information carefully (especially about 32 bit and 64-bit) and be sure to select the correct version for yourcomputer.
+H002,H002-1-2,1,Declarative,15,If you keep the program for more than 60 days then you must purchase a license.
+H002,H002-1-3,1,Imperative,6,"To purchase yourREAPER license, go to."
+H002,H002-1-3,2,Declarative,9,After downloading you will need to install the program.
+H002,H002-1-4,1,Declarative,13,There are differences in the installation process forMacOS (Mac) and for Windows (PC).
+H002,H002-2-2,1,Imperative,6,"In Windows Explorer, findthe install file."
+H002,H002-2-3,1,Declarative,7,"The filename includes the currentversion number, e.g.reaper70-install.exe."
+H002,H002-2-4,1,Imperative,9,Double click on this file tostart the install program.
+H002,H002-2-5,1,Imperative,9,Click the I Agree button toaccept the conditions andcontinue.
+H002,H002-2-6 H002-2-7,1,Imperative,17,"For a normal install, acceptthe default folder offered toyou (but see note below) -for example, C:\ProgramFiles\REAPER (x64)."
+H002,H002-2-8,1,Imperative,12,"If you need to, enable thePortable install option(see note below), then clickNext."
+H002,H002-2-9,1,Imperative,22,Select which elements you wish to install (if in doubt accept the default settings - see also section 1.4below) and click on Install.
+H002,H002-2-10,1,Imperative,5,Wait while the program installs.
+H002,H002-2-11,1,Imperative,10,"When prompted, click on Close to close the Install program."
+H002,H002-2-12,1,Declarative,16,"You will beasked if you wish to run the program now: in this case, choose No."
+H003,H003-2-1,1,Imperative,18,"Install Visual Studio Code on Windows, macOS, or Linux, then open the application and choose where to start."
+H003,H003-3-1,1,Declarative,4,AI features are optional.
+H003,H003-3-2,1,Declarative,11,You don't need an account to use the core editor.
+H003,H003-4-2,1,Imperative,14,Get to know VS Code or go directly to a hands-on starting path.
+H003,H003-6-1,1,Imperative,6,Review the system requirements before installing.
+H003,H003-6-2,1,Imperative,14,"On a managed device, check your organization's installation policies or contact your administrator."
+H003,H003-8-1,1,Imperative,6,Download the Windows User Installer (.exe).
+H003,H003-9-1,1,Imperative,7,Run the installer and follow the prompts.
+H003,H003-10-1,1,Imperative,7,Open VS Code from the Start menu.
+H003,H003-11-1,1,Declarative,7,User setup doesn't require administrator permissions.
+H003,H003-11-2,1,Imperative,14,"For System setup, ZIP archives, or command-line setup, see the Windows installation guide."
+H003,H003-12-1,1,Declarative,6,The download page provides Stable builds.
+H003,H003-12-2,1,Imperative,10,"To try upcoming changes, install Insiders, which runs alongside Stable."
+H003,H003-13-1,1,Imperative,10,"For installation and update troubleshooting, see the VS Code FAQ."
+H003,H003-15-1,1,Imperative,16,Select File > Open Folder to open an existing project folder or a new folder you created.
+H003,H003-15-2,1,Declarative,6,You can also clone a repository.
+H003,H003-15-3,1,Declarative,14,"When the folder and its files appear in the Explorer, your project is open."
+H003,H003-16-1,1,Imperative,9,"If prompted, only trust projects from sources you know."
+H003,H003-16-2,1,Declarative,10,Workspace Trust lets you browse unfamiliar projects in Restricted Mode.
+H003,H003-18-1,1,Imperative,17,"To try AI, follow the GitHub Copilot setup guide, which covers sign-in, account access, and usage."
+H003,H003-18-2,1,Imperative,11,"For other providers and access options, explore AI in VS Code."
+H003,H003-18-3,1,Declarative,8,Your organization might restrict the available AI features.
+H004,H004-3-1,1,Declarative,9,You can download Zotero on the Zotero download page.
+H004,H004-3-2,1,Imperative,11,Be sure to also install the Zotero Connector for your browser.
+H004,H004-6-1 H004-6-2,1,Imperative,12,Open the .dmg you downloaded and drag Zotero to the Applications folder.
+H004,H004-6-3,1,Declarative,22,"You can then run Zotero from Spotlight, Launchpad, or the Applications folder and add it to your Dock like any other program."
+H004,H004-7-1,1,Declarative,11,"After installing Zotero, you can eject and delete the .dmg file."
+H004,H004-9-1,1,Imperative,6,Run the setup program you downloaded.
+H004,H004-12-1,1,Imperative,15,"Download the tarball, extract the contents, and run zotero from that directory to start Zotero."
+H004,H004-14-1,1,Imperative,12,"Move the extracted directory to a location of your choice (e.g., /opt/zotero)."
+H004,H004-15-1,1,Imperative,15,Run the set_launcher_icon script from a terminal to update the .desktop file for that location.
+H004,H004-15-3,1,Declarative,28,".desktop files require absolute paths for icons, so set_launcher_icon replaces the icon path with the current location of the icon based on where you've placed the directory."
+H004,H004-17-1,1,Declarative,30,"Zotero should then appear either in your launcher or in the applications list when you click the grid icon (“Show Applications”), from which you can drag it to the launcher."
+H004,H004-18-1,1,Declarative,11,You may need to re-run set_launcher_icon after certain Zotero updates.
+H004,H004-18-2,1,Declarative,30,"If something isn't working, it may help to remove the current symlink (~/.local/share/applications/zotero.desktop), wait a few seconds for Zotero to disappear from the launcher, and recreate it."
+H004,H004-20-1,1,Declarative,21,"A longtime community member maintains zotero-deb, a lightweight wrapper for the official tarball that uses apt for installation and updates."
+H004,H004-20-2,1,Declarative,21,"If you're not comfortable installing tarballs or are having trouble following the above instructions, this is what we recommend using."
+H004,H004-22-1,1,Declarative,31,"Unofficial packages are also available for various distros, but note that such packages are built by third parties, and we can only provide support for the official tarball and zotero-deb."
+H004,H004-22-2,1,Declarative,11,"In particular, third-party packages may be sandboxed, breaking various functionality."
+H004,H004-24-1,1,Imperative,12,"To set up Zotero on a Chromebook, see Installing on a Chromebook."
+H004,H004-26-1,1,Declarative,25,"Zotero should update itself automatically by default, or you can go to the Help menu and select “Check for Updates...” to check for updates manually."
+H004,H004-26-2,1,Declarative,19,You can also always manually install a new version of Zotero over your existing version without losing any data.
+H004,H004-28-1,1,Imperative,19,"If you're running older software, check the system requirements to be sure Zotero is compatible with your system."
+H004,H004-29-1,1,Imperative,13,"If something still isn't working, let us know in the Zotero Forums."
+H005,H005-2-1,1,Imperative,11,"Download Inkscape to draw, edit and export vector graphics on Windows."
+H005,H005-2-2,1,Declarative,12,"The editor includes shape and path tools, typography, layers and SVG editing."
+H005,H005-2-3,1,Declarative,10,"It is free software, with no trial timer or subscription."
+H005,H005-4-1,1,Imperative,8,Open Settings → System → About and read System type.
+H005,H005-4-2,1,Declarative,8,An x64 processor normally uses the x64 build.
+H005,H005-4-3,1,Declarative,10,Windows on Arm devices use the ARM64 build when available.
+H005,H005-4-4,1,Declarative,8,“64-bit Windows” alone does not distinguish the two architectures.
+H005,H005-10-1,1,Imperative,6,Save open documents and close Inkscape.
+H005,H005-11-1,1,Imperative,9,Check the downloaded file's package type and architecture.
+H005,H005-11-2,1,Imperative,18,"If an existing installation uses another package type, follow the package's removal and upgrade instructions before switching."
+H005,H005-12-1,1,Imperative,12,"Run the installer, or extract the complete archive into an empty folder."
+H005,H005-12-2,1,Imperative,11,Keep the default components unless you have a specific deployment requirement.
+H005,H005-13-1,1,Imperative,11,Start Inkscape and open Help → About Inkscape to confirm the version.
+H005,H005-14-1,1,Imperative,14,"Create a small drawing, save it as SVG, reopen it and export a PNG."
+H005,H005-14-2,1,Declarative,8,These are useful checks for your own installation.
+H005,H005-16-1,1,Declarative,13,"Inkscape 1.4.4 is a maintenance release dated May 6, 2026 and includes Windows on Arm packages."
+H005,H005-16-2,1,Declarative,6,Package availability can differ by architecture.
+H005,H005-16-3,1,Imperative,11,See the release overview and Windows requirements before choosing a build.
+H006,H006-2-1,1,Declarative,27,"For many users, Audacity will just work ""out of the box"", and you can immediately begin playing or recording using the system-default playback and recording devices."
+H006,H006-2-2,1,Declarative,29,"However, because there are so many different types of computers and ways to configure them, some users may need to set up Audacity the first time they use it."
+H006,H006-4-1,1,Declarative,25,The main place to set up Audacity and customize it to work the way that you require is to use Audacity's Preferences dialog screens.
+H006,H006-5-1,1,Declarative,11,Preferences let you change most of the default behaviors of Audacity.
+H006,H006-5-2,1,Declarative,17,The Preferences dialog can be accessed using the Edit Menu (or by using the shortcut Ctrl + P).
+H006,H006-5-3,1,Declarative,14,"On a Mac, Preferences can be found under the Audacity Menu or its shortcut ⌘ + ,."
+H006,H006-5-4,1,Declarative,16,The Preferences dialog is split into a number of sections each with its own dialog page.
+H006,H006-5-5,1,Imperative,21,"There are many settings that can be made in your Preferences, so do take some time to explore and understand these."
+H006,H006-6-1,1,Declarative,22,"The image below shows an example of the Audio Setup section of the Preferences dialog, showing default settings for Host and Channels."
+H006,H006-12-1,1,Declarative,21,"Transport Menu can be used to control Hear other tracks during recording (overdub), Enable audible input monitoring and Sound Activated Recording."
+H006,H006-13-1,1,Declarative,14,Using these can be quicker than accessing the preferences dialog to change these settings.
+H006,H006-14-1,1,Declarative,11,You can also reset Audacity settings to their factory-shipped state.
+H006,H006-14-2,1,Declarative,8,This may occasionally fix unexpected or unwanted behavior.
+H007,H007-1-1,1,Declarative,14,This chapter explains how to change Blender's default configuration with the Preferences editor.
+H007,H007-2-1,1,Declarative,10,The Blender Preferences contains settings to control how Blender behaves.
+H007,H007-2-2,1,Declarative,13,"At the left of the editor, the available options are grouped into sections."
+H007,H007-2-3,1,Declarative,12,A search field above the section list allows filtering preferences by name.
+H007,H007-4-1,1,Declarative,11,Default preferences are managed from the ☰ menu in the preferences window.
+H007,H007-7-1,1,Declarative,27,"By default changes to preferences are saved on exit, this allows changes to the keymap and Quick Favorites menu to be stored and used between Blender Sessions."
+H007,H007-8-1,1,Declarative,13,"When disabled, a Save Preferences button is shown to manually perform the operation."
+H007,H007-12-1,1,Imperative,17,"Completely undo all the modifications made to the preferences, resetting to the state used before making customizations."
+H007,H007-14-1,1,Declarative,14,"After running Load Factory Preferences, auto-save will be disabled for the current session."
+H007,H007-15-1,1,Declarative,31,"This allows you to switch back to the factory settings for testing or following tutorials for example, without the risk of accidentally auto-saving over the preferences you have manually configured."
+H007,H007-16-1,1,Imperative,13,"If you wish to save these as your preferences, run Save Preferences manually."
+H007,H007-18-1,1,Declarative,15,This only resets the preferences and will not affect settings stored in the startup file.
+H007,H007-18-2,1,Declarative,15,"This includes app templates, area locations, and any Blender properties not part of the preferences."
+H007,H007-19-1,1,Declarative,7,These must be reverted through File ‣ Defaults.
+H007,H007-21-1,1,Declarative,19,The search field at the top of the Preferences editor filters sections and panels based on the entered text.
+H007,H007-22-1,1,Declarative,18,"Matching categories and panel headers are highlighted, this makes it easy to locate specific settings in large sections."
+H007,H007-23-1,1,Declarative,6,Ctrl-F focuses the search field.
+H007,H007-24-1,1,Declarative,6,Alt-F clears the search text.
+H007,H007-26-1,1,Declarative,18,"The Extensions and Add-ons sections are excluded from this filter, as they provide their own search functionality."
+H007,H007-28-1,1,Declarative,19,It can be valuable to make a backup of your preferences in the event that you lose your configuration.
+H007,H007-29-1,1,Imperative,12,See the directory layout section to see where your preferences are stored.
+H008,H008-1-1,1,Imperative,21,"Setting Up For Audio (PC Windows)To set up your AudioDevice, first chooseOptions, Preferencesfrom REAPER's Main Menu,then under Audio selectDevice."
+H008,H008-1-2,1,Imperative,16,"If using the PC's internalsound card, get to know itscontrol software (openedfrom the Windows ControlPanel)."
+H008,H008-1-3,1,Declarative,17,This can preventpreviously recordedmaterial from being mixedback in and re-recordedwith new material whennew tracks are overlaid.
+H008,H008-1-4,1,Declarative,10,Ifyour sound card includesits own ASIO drivers thenthese are usuallypreferred.
+H008,H008-2-2,1,Declarative,13,The other items on this screen will vary with the audio system selected.
+H008,H008-2-3,1,Imperative,16,Choose ASIOand ASIO drivers if they are available for your sound card or Firewire or USB device.
+H008,H008-2-4,1,Declarative,23,"Otherwise, WASAPI or WaveOut will usually give better performance than will theDirect Sound setting: you might need to set WASAPI to Exclusive mode."
+H008,H008-2-6,1,Declarative,16,This option needs to be turned on (ticked) if you wish to use REAPER for recording.
+H008,H008-2-8,1,Imperative,18,"If your device has multiple inputs (up to 512), specify the first and last that you want tobe available."
+H008,H008-2-9,1,Declarative,21,"In this example, eight inputs are available, allowing up to eightmicrophones or lines (in any combination) to be used simultaneously for recording."
+H008,H008-2-11,1,Imperative,18,"If your device has multiple outputs (up to 512), specify the first and last that you wishto be available."
+H008,H008-2-12,1,Declarative,23,"Usually, your MASTER bus will direct output to a single pair of outputs,but you can use the others also if you wish."
+H008,H008-2-14,1,Imperative,32,"If unsure, start with 44100 and 512.ASIOConfigurationIf your sound card/audio device uses ASIO drivers, then clicking this button will giveyou direct access to the control software for your sound card/audio device."
+H008,H008-2-15,1,Declarative,18,Audio ThreadPriorityAssigning a higher priority will ensure that audio threads will be processed ahead ofother threads (e.g. graphics).
+H009,H009-2-1,1,Declarative,8,GIMP automatically detects and uses the system language.
+H009,H009-2-2,1,Declarative,45,"In the unlikely event that language detection fails, or if you want to use a different language, the easiest way is to change the language used in the Interface Preferences: Edit → Preferences, then go to the Interface section; Language can be set at the top."
+H009,H009-5-1,1,Imperative,25,"In LINUX: in console mode, type LANGUAGE=en gimp or LANG=en gimp replacing en with fr, de, etc. according to the language you want."
+H009,H009-5-2,1,Declarative,13,Background: Using LANGUAGE=en sets an environment variable for the executed program gimp.
+H009,H009-7-3,1,Imperative,10,"Enter LANG for Name and fr, de, etc. for Value."
+H009,H009-7-4,1,Imperative,2,Watch out!
+H009,H009-7-5,1,Declarative,11,You have to click OK three successive times to validate your choice.
+H009,H009-8-1,1,Declarative,15,"If you change languages often, you can create a batch file to change the language."
+H009,H009-8-2,1,Imperative,2,Open NotePad.
+H009,H009-11-1,1,Imperative,15,"Save this file as GIMP-FR.BAT (or another name, but always with a .BAT extension)."
+H009,H009-11-2,1,Imperative,9,Create a shortcut and drag it to your desktop.
+H009,H009-13-1,1,Imperative,8,"From System Settings, click General in the sidebar."
+H009,H009-13-2,1,Imperative,4,Then select Language & Region.
+H009,H009-13-3,1,Declarative,10,The desired language should be the first in the list.
+H009,H009-15-1,1,Declarative,12,You can use command line parameter -n to run multiple instances of GIMP.
+H009,H009-15-2,1,Declarative,21,"For example, gimp-3.2 starts GIMP in the default system language, and LANGUAGE=en gimp-3.2 -n starts another instance of GIMP in English."
+H009,H009-15-3,1,Declarative,7,This can be very useful for translators.
+H010,H010-3-1,1,Declarative,9,Scenes and Sources are the meat of OBS Studio.
+H010,H010-3-2,1,Declarative,25,"These are where you set up your stream layout, add your games, webcams, and any other devices or media that you want in the output."
+H010,H010-4-1,1,Imperative,24,Right click in the box under Scenes (or use the plus at the bottom) to add a scene if there are none listed yet.
+H010,H010-4-2,1,Declarative,17,"You can create as many Scenes as you want, and name them to easily distinguish between them."
+H010,H010-4-4,1,Declarative,10,The arrow buttons can be used to change the order.
+H010,H010-4-5,1,Declarative,20,"As an important note, all Scenes and Sources are global in OBS Studio, so they can not share a name."
+H010,H010-4-6,1,Declarative,18,"This means if you name a source Game, you can't have a Scene with the name Game."
+H010,H010-5-1,1,Imperative,27,"Once you have created a Scene, right click in the Sources box (or use the plus at the bottom) to add what ever you want to capture."
+H010,H010-5-2,1,Declarative,36,"Whether it's a specific window, a capture card or game, image, text or your entire display that you want to capture, there are several different sources available in OBS Studio for you to choose from."
+H010,H010-5-3,1,Imperative,3,Try them out!
+H010,H010-7-1,1,Declarative,28,"You can re-align sources in the preview and change their order by using drag and drop in the list, or using the up and down arrow buttons."
+H010,H010-7-2,1,Declarative,22,A Source that is listed above another Source in the list will be on top and might hide what's beneath it.
+H010,H010-7-3,1,Declarative,25,"This can also be useful for situations where you want something on top of another source, like a webcam to show over your game play."
+H010,H010-8-1,1,Declarative,20,"When a Source is selected in the Sources list, you will see a red box that shows up around it."
+H010,H010-8-2,1,Declarative,24,"This is the bounding box, and can be used to position sources within the preview as well as make the source larger or smaller."
+H010,H010-10-1,1,Imperative,16,"If you need to crop a source, hold the Alt key and drag the bounding box."
+H010,H010-10-2,1,Declarative,12,The edges will change to green to show it's being cropped.
+H010,H010-12-1,1,Declarative,23,"If you later on change the Base (Canvas) Resolution of OBS Studio, you will have to re-align or re-size the sources."
+H010,H010-12-2 H010-12-3,1,Declarative,10,Changing the Output (Scaled) Resolution does not have this effect.
+H010,H010-20-1,1,Declarative,14,You can also right-click each source in the list to access further options.
+H010,H010-20-2,1,Declarative,15,"This is also how you access filters, which is discussed in the very next section!"
+H011,H011-3-1,1,Declarative,11,"Splines are the fundamental components of curve objects, defining their shapes."
+H011,H011-3-2,1,Declarative,19,"A curve object can consist of multiple splines, similar to how a mesh object can contain multiple disconnected meshes."
+H011,H011-3-3,1,Declarative,10,Each spline's shape is determined by its Control Points.
+H011,H011-3-4,1,Declarative,24,"Splines come in several types: Poly, Bézier, and NURBS, each with its own algorithm for representing curves, as described in the Spline Types section."
+H011,H011-5-1,1,Declarative,13,"Splines are made up of control points, which connect to form the spline."
+H011,H011-5-2,1,Declarative,13,Control points can be selected and transformed to adjust the spline's shape.
+H011,H011-5-3,1,Declarative,9,This is analogous to vertices in a mesh object.
+H011,H011-10-1,1,Declarative,12,"Poly splines are the simplest type, with no interpolation between control points."
+H011,H011-10-2,1,Declarative,15,They are used when converting meshes to curves for accurate representation of the original mesh.
+H011,H011-10-3,1,Declarative,15,"While Poly splines are precise, Bézier or NURBS splines are generally preferred for smooth curves."
+H011,H011-12-1,1,Declarative,11,Bézier splines use control points and handles to define their shape.
+H011,H011-12-2,1,Declarative,13,"A curve segment exists between two control points, with the handles controlling the curvature."
+H011,H011-13-1,1,Declarative,20,"In the illustration below, the control points are at the center of the pink lines, while the handles extend outward."
+H011,H011-13-2,1,Declarative,10,"The arrows represent the curve normals, indicating direction and tilt."
+H011,H011-19-1,1,Declarative,13,"Handles point directly toward adjacent control points, enabling straight lines or sharp corners."
+H011,H011-21-1,1,Declarative,10,"Handles remain on a straight line, ensuring smooth, continuous curves."
+H011,H011-23-1,1,Declarative,7,"Handles move independently, allowing for asymmetric curves."
+H011,H011-25-1,1,Declarative,16,"When a control point is selected, its handles are highlighted in red, altering their usual color."
+H011,H011-25-2,1,Declarative,17,"For example, Vector handles (normally green) appear yellow when selected, which can be confused with Automatic handles."
+H011,H011-26-1,1,Imperative,16,"To disable this effect, adjust the color settings in 3D Viewport ‣ Active Spline under Theme Preferences."
+H011,H011-28-1,1,Declarative,13,"NURBS (Non-Uniform Rational B-Splines) are mathematically precise splines, offering exact shapes."
+H011,H011-28-2,1,Declarative,19,"Unlike Bézier curves, which approximate shapes (e.g., a Bézier circle approximates a perfect circle), NURBS can represent exact geometry."
+H011,H011-29-1,1,Imperative,8,"For more information, refer to the Wikipedia page."
+H011,H011-31-1,1,Declarative,12,"If all control points have the same weight, their influences cancel out."
+H011,H011-31-2,1,Declarative,15,Differences in weight cause the curve to move toward or away from specific control points.
+H011,H011-33-1,1,Declarative,18,Catmull Rom splines are a spline type which generates a smooth curve which passes through all control points.
+H011,H011-33-2,1,Declarative,21,The advantage over Bézier curves is that the direction in each control point is derived from the previous and next point.
+H011,H011-33-3,1,Declarative,24,"This makes them less flexible, but since they don't need to store extra data for the handles Catmull Rom splines are more lightweight."
+H011,H011-33-4,1,Declarative,12,This makes them a good choice for hair curves or generated vegetation.
+H011,H011-38-1,1,Imperative,11,Set the surface object as the parent of the new object.
+H011,H011-41-2,1,Declarative,21,The fur setup is based on Geometry Nodes and built with Hair Node Groups that come with Blender as bundled assets.
+H011,H011-42-1,1,Imperative,6,See Quick Fur for more information.
+H012,H012-1-1,1,Declarative,21,"You have a number of options for recording MIDI, depending on what equipment you have and how it is set up."
+H012,H012-1-2 H012-1-3,1,Declarative,32,"You will need to use either REAPER's virtual keyboard or a MIDI input device, such as a keyboard attachedvia a MIDI In port on your sound card or other audio device."
+H012,H012-1-2 H012-1-3,2,Declarative,15,You will need to create a track (or assign an existing one) for your MIDI recording.
+H012,H012-1-2 H012-1-3,3,Declarative,11,You will need to assign an output device for your track.
+H012,H012-1-2 H012-1-3,4,Declarative,11,You will need to assign a Channel for the MIDI item.
+H012,H012-1-2 H012-1-3,5,Declarative,17,You will need to turn Input Monitoring on to be able to hear what you are playing.
+H012,H012-1-4,1,Declarative,12,"REAPER's Virtual MIDIKeyboard, can be played usingyour mouse or PC keyboard."
+H012,H012-1-5,1,Declarative,8,"Thiskeyboard is displayed using thecommand View, Virtual MIDIKeyboard."
+H012,H012-1-6,1,Declarative,12,The shortcut keys AltB can be used to toggle displayon and off.
+H012,H012-1-7,1,Declarative,10,MIDI Ports: MIDI architectureimposes a limit of 16 channels per device.
+H012,H012-1-8,1,Declarative,19,"However, you can use a MIDI patch bay to work round this restrictionby allowing multiple devices to be connected."
+H012,H012-1-9,1,Declarative,11,REAPER allows up to 62 MIDI ports for input and 64 for output.
+H012,H012-2-2,1,Imperative,8,Insert a new track into a project file.
+H012,H012-2-3,1,Imperative,5,Arm this track for recording.
+H012,H012-2-4,1,Imperative,24,"Ensure that your MIDI keyboard is connected to the computer, MIDI Input of your sound card or AudioDevice and that it is switched on."
+H012,H012-2-5,1,Declarative,11,"In this example, we will use the REAPER Virtual MIDI Keyboard."
+H012,H012-2-6,1,Imperative,7,"Ifthis is not visible, press Alt B."
+H012,H012-2-6,2,Imperative,13,Right click over any key that you wish to be your centre note.
+H012,H012-2-7,1,Imperative,27,Right click on the track's arm record button Select both Monitor Input and Record Input (Audio orMIDI): Select Input MIDI and choose the Virtual MIDI Keyboard .
+H012,H012-2-8,1,Imperative,20,"Select a Source Channels (e.g.channel 1) and a channel for mapped output from the Map output to menu (e.g., also channel 1).4."
+H012,H012-2-9,1,Imperative,15,"Make sure the track'soutput goes to themaster, and that themaster output goesto your hardwareaudio outputs."
+H012,H012-2-10,1,Imperative,6,Open the FX Windowfor this track.
+H012,H012-2-11,1,Imperative,6,Insert aSynthesizer such asthe VSTi ReaSynth(Cockos).
+H012,H012-2-12,1,Imperative,5,Leave theReaS.ynthparameters at theirdefault settings.
+H012,H012-2-13,1,Imperative,5,Press Ctrl R to startrecording.
+H012,H012-2-14,1,Imperative,6,Play asimple tune on theVirtual Keyboard.
+H012,H012-2-15,1,Imperative,16,"Use your mouse or PC Keyboard – e.g., zxcvbvcxz will play half a scale up and down."
+H012,H012-2-17,1,Imperative,7,Press Ctrl R again to stop recording.
+H012,H012-2-18,1,Imperative,6,"If prompted, save your media item."
+H012,H012-2-19,1,Imperative,11,See also Recording MIDI from keyboard checklist later in this chapter.
+H012,H012-2-20,1,Declarative,18,In Chapter 13 we will see how your MIDI data can be editedusing REAPER's built in midi editor.
+H012,H012-2-22,1,Declarative,18,"As it plays, you can alter the nature andshape of the sound by adjusting the soft synth parameters."
+H012,H012-2-23,1,Declarative,32,"When you have found a sound you like, you can click on the+ button in the FXWindow (indicated bythe mouse cursor,shown left) and thenchoose Save Presetto name andSave that set ofparameters."
+H012,H012-2-24,1,Declarative,10,Yournamed preset can berecalled from thepreset drop down listany time.
+H012,H012-2-25,1,Declarative,9,You canuse presets for all FXPlug-ins and Synths.
+H012,H012-2-26,1,Declarative,13,"With VSTi synths, youcan also import and export patch/bank files (see above)."
+H012,H012-3-1,1,Declarative,12,Note: The example above demonstrates an important difference between MIDI and Audio.
+H012,H012-3-2,1,Declarative,12,With Audio theactual sounds made by the instrument or voice are recorded.
+H012,H012-3-3,1,Declarative,27,"It is possible to use FX like EQ and Compression toalter how the audio item sounds when played back, but the audio item itself stays the same."
+H012,H012-3-4,1,Declarative,16,"With MIDI, you are essentially recording a series of instructions that by themselves have no sound."
+H012,H012-3-5,1,Declarative,11,The music iscreated when those instructions are fed to a synthesizer.
+H012,H012-3-6,1,Declarative,22,By changing the parameters of the synthesizer'ssettings – or even by changing the synthesizer – we are able to produce a completely different sound.
+H012,H012-3-7,1,Declarative,15,"Despite these differences, both audio and MIDI items can be included on the same track."
+H012,H012-3-8,1,Declarative,17,"Note: Before recording, you can assign sequential input channels to a number of MIDI tracks in one action."
+H012,H012-3-9,1,Imperative,13,"Select the tracks, then click on the Input button for any one of them."
+H012,H012-3-10,1,Imperative,27,"From the menu, choose first Assigninputs sequentially, then MIDI (sequential inputs or channels), then select the MIDI device, then thechannel selection (e.g. for four tracks, perhaps channels 1 to 4)."
+H013,H013-3-1,1,Imperative,22,"Use inline suggestions when you want to keep writing code yourself, with help completing code, comments, or tests and making related edits."
+H013,H013-3-2,1,Declarative,10,GitHub Copilot suggests changes in the editor as you type.
+H013,H013-3-3,1,Declarative,17,"You review each suggestion and decide whether to accept it, accept part of it, or keep typing."
+H013,H013-6-1,1,Declarative,17,"Next edit suggestions: Based on your recent edits, Copilot suggests another change and where to make it."
+H013,H013-7-1,1,Declarative,11,You don't need to start a chat for inline suggestions.
+H013,H013-7-2,1,Declarative,13,You can also combine them with chat and agents as your task changes.
+H013,H013-9-2,1,Imperative,8,Follow these steps to set up VS Code.
+H013,H013-10-2,1,Imperative,8,Follow these steps to set up GitHub Copilot.
+H013,H013-10-3,1,Declarative,17,You can set up Copilot Free to get a monthly allowance of inline suggestions and AI credits.
+H013,H013-13-1,1,Declarative,23,"Copilot offers dimmed ghost text suggestions as you type: sometimes the completion of the current line, sometimes a whole new block of code."
+H013,H013-14-1,1,Imperative,10,Try completing a small JavaScript function in a temporary file.
+H013,H013-14-2,1,Declarative,12,"Suggestions vary, so check the behavior rather than expecting an exact implementation."
+H013,H013-15-1,1,Imperative,11,Create and save a file named inline-suggestions-practice.js in a temporary folder.
+H013,H013-18-1,1,Imperative,16,Place the cursor after the opening { and press Enter to start a line inside the function.
+H013,H013-18-2,1,Imperative,4,Pause for a suggestion.
+H013,H013-19-1,1,Imperative,13,"If no suggestion appears, run Trigger Inline Suggestion from the Command Palette (Ctrl+Shift+P)."
+H013,H013-19-2,1,Imperative,12,"If it still doesn't appear, check the inline suggestion troubleshooting steps."
+H013,H013-20-1,1,Imperative,4,Review the suggested code.
+H013,H013-20-2,1,Imperative,10,"Press Tab to accept it, or Escape to dismiss it."
+H013,H013-22-1,1,Imperative,7,Use Ctrl+Right to accept the next word.
+H013,H013-23-1,1,Imperative,17,Run Accept Next Line Of Inline Suggestion from the Command Palette (Ctrl+Shift+P) to accept the next line.
+H013,H013-24-1,1,Imperative,24,"When the function is complete, copy it and these calls into a browser's JavaScript console, or run them in your existing JavaScript runtime."
+H013,H013-28-1,1,Imperative,21,"If a result differs, correct the code yourself or use inline chat to describe the failing case, then repeat the checks."
+H013,H013-28-2,1,Imperative,15,"For changes to project code, run the relevant tests before relying on an accepted suggestion."
+H013,H013-30-1,1,Declarative,10,"For a given input, Copilot might offer more than one suggestion."
+H013,H013-30-2,1,Imperative,18,"Hover over the suggestion to see the toolbar, then use its next and previous controls to compare alternatives."
+H013,H013-32-1,1,Declarative,21,"Instead of relying on Copilot to provide suggestions, you can provide hints about what code you expect by using code comments."
+H013,H013-32-2,1,Declarative,32,"For example, you could specify a type of algorithm or concept to use (for example, ""use recursion"" or ""use a singleton pattern""), or which methods and properties to add to a class."
+H013,H013-35-1,1,Declarative,14,"When one edit leads to another, next edit suggestions help you make the related changes."
+H013,H013-35-2,1,Declarative,19,"For example, after you add a parameter to a function, Copilot can suggest updates to code that uses it."
+H013,H013-35-3,1,Declarative,21,"Suggestions can appear at your cursor or elsewhere in the file, and can change a symbol, a line, or several lines."
+H013,H013-36-1 H013-37-1,1,Imperative,12,"To use next edit suggestions (Copilot NES), verify that github.copilot.nextEditSuggestions.enabled is enabled."
+H013,H013-39-1,1,Imperative,8,Press Tab to navigate to a suggested edit.
+H013,H013-39-2,1,Imperative,16,"Review the proposed change, then press Tab again to accept it or Escape to dismiss it."
+H013,H013-40-1,1,Declarative,13,An arrow in the gutter indicates if there is an edit suggestion available.
+H013,H013-40-2,1,Declarative,16,"The arrow indicates where the next edit suggestion is located, relative to your current cursor position."
+H013,H013-44-1,1,Imperative,25,"If you are a VS Code vim extension user, please use the latest version of the extension to avoid any conflicts in keybindings with NES."
+H013,H013-46-1,1,Declarative,19,"By default, edit suggestions are indicated by the gutter arrow and the code changes are shown in the editor."
+H013,H013-46-2 H013-47-1 H013-48-1,1,Imperative,13,Enable editor.inlineSuggest.edits.showCollapsed to keep the suggested changes collapsed until you navigate to them.
+H013,H013-48-2,1,Imperative,13,"Alternatively, hover over the gutter arrow and select Show Collapsed from the menu."
+H013,H013-51-1,1,Declarative,7,Copilot helps with simple mistakes like typos.
+H013,H013-51-2,1,Declarative,20,"It'll suggest fixes where letters are missing or swapped, like cont x = 5 or conts x = 5, which should've been const x = 5."
+H013,H013-58-1,1,Declarative,16,Copilot suggests changes to the rest of your code that match a new change in intent.
+H013,H013-58-2,1,Declarative,21,"For example, when changing a class from Point to Point3D, Copilot will suggest adding a z variable to the class definition."
+H013,H013-61-1,1,Imperative,15,"Rename a variable once in a file, and Copilot will suggest updating it everywhere else."
+H013,H013-61-2,1,Declarative,15,"If you use a new name or naming pattern, Copilot suggests updating subsequent code similarly."
+H013,H013-63-2,1,Declarative,21,"After copy-pasting some code, Copilot will suggest how to adjust it to match the current code where the paste happened."
+H013,H013-65-1,1,Declarative,16,You can enable or disable inline suggestions either for all languages or for specific languages only.
+H013,H013-65-2,1,Imperative,27,"To enable or disable inline suggestions, select the Copilot menu in the Status Bar, and then check or uncheck the options to enable or disable inline suggestions."
+H013,H013-65-3,1,Declarative,19,The option to disable inline suggestions for a specific language is dependent on the language of the active editor.
+H013,H013-67-1 H013-68-1 H013-69-1,1,Imperative,9,"Alternatively, modify the github.copilot.enable setting in the Settings editor."
+H013,H013-69-2,1,Imperative,15,Add an entry for each language you want to enable or disable inline suggestions for.
+H013,H013-69-3,1,Imperative,17,"To enable or disable inline suggestions for all languages, set the value for to true or false."
+H013,H013-70-1,1,Imperative,30,"To temporarily disable all inline suggestions in the editor, select the Copilot menu in the Status Bar, and then select the Snooze button to increment the snooze time by five minutes."
+H013,H013-70-2,1,Imperative,13,"To resume inline suggestions, select the Cancel Snooze button in the Copilot menu."
+H013,H013-71-1,1,Imperative,16,"Alternatively, use the Snooze Inline Suggestions and Cancel Snooze Inline Suggestions commands in the Command Palette."
+H013,H013-73-1,1,Declarative,23,"When VS Code treats your network connection as metered, GitHub Copilot does not start new automatic ghost text or next edit suggestion requests."
+H013,H013-73-2,1,Declarative,5,Requests already in progress continue.
+H013,H013-74-1,1,Declarative,7,You can still request a suggestion explicitly.
+H013,H013-74-2,1,Imperative,10,Run the Trigger Inline Suggestion command from the Command Palette.
+H013,H013-75-1,1,Declarative,10,This behavior applies only to the built-in Copilot provider.
+H013,H013-75-2,1,Declarative,13,It does not change how local-only or third-party completion providers behave.
+H013,H013-77-1,1,Declarative,19,Different Large Language Models (LLMs) are trained on different types of data and might have different capabilities and strengths.
+H013,H013-77-2,1,Imperative,14,Learn more about how to choose between different AI language models in VS Code.
+H013,H013-79-1,1,Imperative,14,Select Configure Inline Suggestions... from the Chat menu in the VS Code title bar.
+H013,H013-80-1,1,Imperative,13,"Select Change Completions Model..., and then select one of the models from the list."
+H013,H013-82-1,1,Declarative,11,The list of available models might vary and change over time.
+H013,H013-82-2,1,Declarative,15,"When no alternative models are available, the option to change the model is not available."
+H013,H013-83-1,1,Declarative,33,"If you are a Copilot Business or Enterprise user, your Administrator needs to enable certain models for your organization by opting in to Editor Preview Features in the Copilot policy settings on GitHub.com."
+H013,H013-86-1,1,Declarative,25,"To give you relevant inline suggestions, Copilot looks at the current and open files in your editor to analyze the context and create appropriate suggestions."
+H013,H013-86-2,1,Imperative,24,Having related files open in VS Code while using Copilot helps set this context and lets Copilot get a bigger picture of your project.
+H013,H013-88-1,1,Declarative,10,Inline suggestions use the code around your cursor as context.
+H013,H013-89-1,1,Imperative,5,Use descriptive names and comments.
+H013,H013-89-2,1,Imperative,7,Name functions for the behavior they implement.
+H013,H013-89-3,1,Imperative,27,"Use a short module comment to explain its purpose, and focused function comments to specify inputs, expected results, or constraints that aren't clear from the name."
+H013,H013-90-1,1,Imperative,7,Include the imports you intend to use.
+H013,H013-90-2,1,Declarative,12,Existing imports help indicate the libraries and APIs that fit your project.
+H013,H013-90-3,1,Declarative,20,"For example, importing your project's logging library provides a more specific starting point than leaving the logging choice unspecified."
+H013,H013-91-1,1,Imperative,4,Provide a representative example.
+H013,H013-91-2,1,Imperative,17,"Keep a small, correct example of the intended API or coding pattern in a related open file."
+H013,H013-91-3,1,Declarative,10,This can help when working with an unfamiliar library version.
+H013,H013-91-4,1,Imperative,9,Don't leave temporary sample code in production files.
+H013,H013-92-1,1,Imperative,7,Keep patterns consistent and review the result.
+H013,H013-92-2,1,Declarative,12,Suggestions can repeat mistakes in surrounding code as well as useful patterns.
+H013,H013-92-3,1,Imperative,11,"Check the proposed APIs, dependencies, and behavior before accepting a suggestion."
+H013,H013-95-1,1,Imperative,12,"For a focused edit described in your own words, use inline chat."
+H013,H013-96-1,1,Imperative,16,"To ask questions or work through a larger change beside your code, use the Chat view."
+H013,H013-97-1,1,Imperative,13,"To assign tasks and manage agent sessions across projects, use the Agents window."
+H013,H013-98-1,1,Declarative,12,You can keep using inline suggestions while working with chat or agents.
+H013,H013-98-2,1,Imperative,17,"If you already have an agent conversation, see how to continue a supported session in another interface."
+H013,H013-102-1,1,Imperative,10,enable or disable inline completions for all or specific languages.
+H013,H013-104-1,1,Imperative,7,configure the font for the inline completions.
+H013,H013-106-1,1,Imperative,10,enable or disable the toolbar that appears for inline completions.
+H013,H013-108-1,1,Imperative,8,enable or disable syntax highlighting for inline completions.
+H013,H013-115-1,1,Declarative,26,"auto (default): show larger edit suggestions side-by-side if there is enough space in the viewport, otherwise the suggestions are shown below the relevant code."
+H013,H013-118-1,1,Imperative,8,enable next edit suggestions based on diagnostics (squiggles).
+H013,H013-120-2,1,Declarative,2,Default is 0.
+H014,H014-3-2,1,Declarative,16,Zotero's word processor integration allow you to add citations and bibliographies directly from your documents.
+H014,H014-6-1,1,Declarative,25,"If you just want to quickly add references to a paper, email, or blog post, Zotero's Quick Copy is the easiest way to go."
+H014,H014-6-2,1,Imperative,14,Simply select items in the center column and drag them into any text field.
+H014,H014-6-3,1,Declarative,9,Zotero will automatically create a formatted bibliography for you.
+H014,H014-6-4,1,Imperative,15,"To copy citations instead of references, hold down Shift at the start of the drag."
+H014,H014-7-1,1,Imperative,13,"To configure your Quick Copy preferences, open the Zotero settings and select Export."
+H014,H014-11-1,1,Declarative,27,You can also use Edit → Copy Bibliography or press Ctrl/Cmd-Shift-C to copy bibliography entries to your system clipboard and then paste them into documents.
+H014,H014-11-2,1,Imperative,16,"To copy citations instead of bibliography entries, use Edit → Copy Citation or Ctrl/Cmd-Shift-A."
+H014,H014-12-1,1,Declarative,16,"In addition to bibliographic output, Quick Copy also supports export formats such as BibTeX and RIS."
+H014,H014-14-1,1,Imperative,23,"To create a bibliography or a citations list in Zotero, highlight one or more items, right-click them, and select “Create Bibliography from Item(s)...”."
+H014,H014-14-2,1,Imperative,23,Then select a citation style for your citation/bibliography format and choose either to create a list of Citations/Notes or a Bibliography.
+H014,H014-15-1,1,Declarative,12,Save as RTF will save the bibliography as a rich-text file.
+H014,H014-16-1,1,Declarative,17,Save as HTML will save the bibliography as an HTML file for viewing in a web browser.
+H014,H014-16-2,1,Declarative,17,This format will also embed metadata allowing other Zotero users viewing the document to capture bibliographic information.
+H014,H014-17-1,1,Declarative,16,Copy to Clipboard will copy the bibliography to your clipboard for pasting into any text field.
+H014,H014-18-1,1,Declarative,9,Print will send your bibliography straight to a printer.
+H014,H014-20-1,1,Declarative,23,"With RTF Scan, you can write in plain text, and use Zotero to finalize your citations and bibliographies in the style you want."
+H015,H015-3-1,1,Declarative,11,Inkscape allows you to comfortably create and modify gradients on-canvas.
+H015,H015-3-2,1,Declarative,21,"However, it is useful to always have the Fill and Stroke dialog within reach, so you can modify the colors easily."
+H015,H015-4-1,1,Declarative,10,The Gradient Tool can be activated in the tool bar.
+H015,H015-4-2,1,Declarative,14,"To apply a gradient to an object, you need to first select an object."
+H015,H015-4-3,1,Imperative,11,"Then, click-and-drag over the object with the Gradient tool."
+H015,H015-5-1,1,Declarative,18,"There will now appear two new handles on the object, one square, one circular, which are connected by a blue line."
+H015,H015-5-2,1,Declarative,13,"The square symbolizes the beginning of the gradient, and the circle its end."
+H015,H015-6-1,1,Declarative,14,"By default, the tool creates linear gradients with two stops (i.e. 2 handles with one color each)."
+H015,H015-6-2,1,Declarative,17,"The color of the start stop is opaque, the color of the end stop is entirely transparent."
+H015,H015-6-3,1,Declarative,12,"This way, your object will look as if it is fading out."
+H015,H015-7-1,1,Imperative,19,"To change a gradient's direction and position, just move the square or the circular handle with the mouse."
+H015,H015-10-1,1,Imperative,27,"in the Fill and Stroke dialog, select the color you want, or click on a color in the palette to assign it to the selected gradient stop."
+H015,H015-11-1,1,Declarative,26,"To create a gradient that has more than 2 colors, you can double-click with the Gradient tool on the blue line that spans between the handles."
+H015,H015-11-2,1,Declarative,8,"This will create a new, diamond-shaped handle."
+H015,H015-11-3,1,Declarative,6,You can now change its color.
+H015,H015-11-4,1,Declarative,8,The result will immediately show on the canvas.
+H015,H015-11-5,1,Declarative,21,"When you move the diamond-shaped handle along the line with the mouse, the colors of the gradient will move, too."
+H015,H015-12-1,1,Declarative,24,You can transform a linear gradient into a radial one by using the top row button Radial gradient icon in the Fill and Stroke dialog.
+H015,H015-12-2,1,Declarative,15,You can also replace the old gradient by creating a new one with the Gradient tool.
+H015,H015-12-3,1,Declarative,15,"For this, the button for radial gradients in the tool controls bar must be selected."
+H015,H015-13-1,1,Declarative,40,"When an object has a radial gradient applied to it, the gradient is symbolized not by a straight line, but by an angle, that has a square handle in the middle, and two circular handles at the end of its arms."
+H015,H015-13-2,1,Declarative,12,The length of the arms represents the diameter of the radial gradient.
+H015,H015-14-1,1,Declarative,15,There can be separate gradients applied to an object's fill and to its stroke.
+H016,H016-2-1,1,Imperative,12,Use this article to resolve common Git problems in Visual Studio Code.
+H016,H016-2-2,1,Imperative,26,"Start with the symptom that matches your problem, then use the Git Output window to collect more information if the suggested fix doesn't resolve it."
+H016,H016-4-1,1,Declarative,22,"If VS Code reports 'Git not found', it can't locate a Git executable in the environment where your repository is open."
+H016,H016-5-1,1,Imperative,8,Run git --version in a terminal in that environment.
+H016,H016-5-2,1,Imperative,13,"For a remote workspace, check the remote environment, not only your local machine."
+H016,H016-6-1,1,Imperative,15,"If the command isn't found, follow the Git installation prerequisites, then restart VS Code."
+H016,H016-7-1,1,Imperative,22,"If Git works in the terminal but not in VS Code, check the Git Output window for the executable paths it tried."
+H016,H016-7-2 H016-8-1 H016-9-1,1,Imperative,16,"If needed, set git.path to the full path of the Git executable, then restart VS Code."
+H016,H016-10-1,1,Declarative,22,"When detection succeeds, the Git Output window shows the Git executable and version, and the Source Control view can open your repository."
+H016,H016-12-1,1,Declarative,25,"The error 'Make sure you configure your ""user.name"" and ""user.email"" in git' means Git doesn't have the author identity needed to create a commit."
+H016,H016-12-2,1,Declarative,12,Signing in to your Git hosting service doesn't configure this identity.
+H016,H016-19-1,1,Declarative,7,These commands affect only the current repository.
+H016,H016-19-2,1,Imperative,12,"To use the same identity across repositories, follow the global configuration steps."
+H016,H016-20-1,1,Imperative,3,Retry the commit.
+H016,H016-20-2,1,Declarative,9,The new commit uses the configured name and email.
+H016,H016-20-3,1,Declarative,6,This doesn't change existing commits.
+H016,H016-22-1,1,Declarative,7,Git ignore rules apply to untracked files.
+H016,H016-22-2,1,Declarative,19,Adding a file to .gitignore doesn't stop Git from tracking a file that is already committed or staged.
+H016,H016-25-1,1,Declarative,10,"If the command lists the file, Git is tracking it."
+H016,H016-25-2,1,Imperative,14,"If you only staged a new file, unstage it and add an ignore rule."
+H016,H016-25-3,1,Imperative,18,"If the file is already committed, keep it tracked or use the procedure below to stop tracking it."
+H016,H016-28-1,1,Imperative,7,Correct missing or negated patterns in .gitignore.
+H016,H016-28-2,1,Declarative,12,A pattern beginning with ! makes a matching file eligible for inclusion again.
+H016,H016-28-3,1,Imperative,9,See the Git ignore pattern reference for pattern syntax.
+H016,H016-28-4,1,Declarative,15,"After a matching ignore rule applies, the untracked file no longer appears as a change."
+H016,H016-29-1 H016-30-1 H016-31-1,1,Declarative,8,The files.exclude setting hides files in the Explorer.
+H016,H016-31-2,1,Declarative,9,It doesn't change Git tracking or ignore rules.
+H016,H016-35-1,1,Declarative,19,"Removing a tracked file from Git's index stages a deletion from the repository, not from your working folder."
+H016,H016-35-2,1,Declarative,8,Committing and pushing it changes tracking for everyone.
+H016,H016-35-3,1,Declarative,11,"When collaborators pull the commit, Git can remove their tracked copies."
+H016,H016-35-4,1,Imperative,6,Coordinate this change before sharing it.
+H016,H016-35-5,1,Declarative,6,The file remains in earlier commits.
+H016,H016-36-1,1,Imperative,9,Add an ignore rule for the file to .gitignore.
+H016,H016-39-1,1,Imperative,17,Review and commit .gitignore and the staged deletion when you're ready to share the tracking change.
+H016,H016-40-1,1,Declarative,12,"After the commit, your local file remains on disk and is ignored."
+H016,H016-40-2 H016-41-1 H016-42-1,1,Imperative,14,"To hide a file from the Explorer without changing repository tracking, use files.exclude instead."
+H016,H016-44-1,1,Declarative,22,A rejection containing non-fast-forward or fetch first means the remote branch has commits that your local branch doesn't contain.
+H016,H016-44-2,1,Declarative,9,Git rejects the push to avoid overwriting remote history.
+H016,H016-45-1,1,Imperative,10,Fetch the remote commits and review incoming and outgoing history.
+H016,H016-45-2,1,Imperative,11,Confirm that you're working on the intended branch and remote.
+H016,H016-46-1,1,Imperative,13,Commit your local changes or stash unfinished work before integrating the incoming commits.
+H016,H016-47-1,1,Imperative,12,"Pull the remote commits, using your team's merge or rebase workflow."
+H016,H016-47-2,1,Imperative,9,"If conflicts occur, resolve them and complete the operation."
+H016,H016-48-1,1,Imperative,2,Push again.
+H016,H016-48-2,1,Declarative,18,The push can succeed once your branch includes the remote history and you have permission to update it.
+H016,H016-50-1,1,Imperative,8,Don't force push to bypass this rejection.
+H016,H016-50-2,1,Declarative,10,A force push can overwrite commits that others depend on.
+H016,H016-50-3,1,Imperative,15,"If you intentionally rewrote shared history, agree on a recovery plan with your collaborators first."
+H016,H016-51-1,1,Imperative,17,"If the error instead mentions permissions or branch protection, use the next section rather than pulling repeatedly."
+H016,H016-53-1,1,Declarative,5,These errors have different causes.
+H016,H016-53-2,1,Imperative,13,Check the Git Output window for the failing command and the full error.
+H016,H016-53-3,1,Imperative,21,Run git remote -v in the repository folder to confirm that the fetch and push URLs point to the intended repository.
+H016,H016-56-1,1,Declarative,10,Authentication failed or Permission denied (publickey) Git couldn't authenticate.
+H016,H016-56-2,1,Imperative,12,"For HTTPS, check the account and credentials stored by your credential helper."
+H016,H016-56-3,1,Imperative,12,"For SSH, check your key and agent using the SSH authentication guidance."
+H016,H016-56-4,1,Imperative,5,Retry after correcting the credentials.
+H016,H016-57-1,1,Declarative,31,"The remote reports that you don't have permission to push Your account might have read access but not write access, or Git might be using credentials for the wrong account."
+H016,H016-57-2,1,Imperative,19,"Update the stored credentials, request write access from a maintainer, or push a branch to a fork you own."
+H016,H016-58-1,1,Declarative,25,"The remote rejects an update to a protected branch or reports a repository rule violation Authentication succeeded, but the host's policy blocks the update."
+H016,H016-58-2,1,Imperative,21,"Push your work to an allowed feature branch and open a pull request, or follow the checks required by your repository."
+H016,H016-58-3,1,Declarative,10,Changing credentials or force pushing doesn't bypass these rules.
+H016,H016-59-2,1,Imperative,12,"Check filesystem permissions, ownership, and whether the drive is mounted read-only."
+H016,H016-59-3,1,Imperative,8,Restore write access for your account before retrying.
+H016,H016-60-1,1,Imperative,8,Retry the failed operation after correcting its cause.
+H016,H016-60-2,1,Declarative,12,Successful authentication doesn't grant repository write access or override branch protection.
+H016,H016-62-1,1,Declarative,22,A Git operation that doesn't finish often indicates that Git is waiting for authentication but the credential prompt isn't visible.
+H016,H016-63-1,1,Imperative,15,Open the Git Output window and check the most recent command for an authentication error.
+H016,H016-64-1,1,Imperative,9,Configure a Git credential helper for your operating system.
+H016,H016-65-1,1,Imperative,10,Run the operation again and complete any sign-in prompt.
+H016,H016-66-1,1,Declarative,13,"Git Credential Manager is the recommended credential helper for Windows, macOS, and Linux."
+H016,H016-66-2,1,Declarative,7,Git for Windows includes Git Credential Manager.
+H016,H016-68-1 H016-69-1 H016-70-1,1,Declarative,20,"If git.autofetch is on, background fetches can trigger repeated authentication prompts even when you haven't selected a Git action."
+H016,H016-70-2,1,Declarative,18,Automatic fetching is off by default in the editor window and on by default in the Agents window.
+H016,H016-71-1,1,Imperative,12,Check the Git Output window to see which command triggered the prompt.
+H016,H016-71-2,1,Imperative,12,Configure a Git credential helper to store valid credentials for the remote.
+H016,H016-73-2,1,Declarative,17,"This stops those fetches but doesn't fix credentials needed for manual fetch, pull, or push operations."
+H016,H016-75-1,1,Imperative,8,"Push, pull, and sync require a remote repository."
+H016,H016-75-2,1,Declarative,9,Initializing a local repository doesn't create a remote.
+H016,H016-75-3,1,Imperative,10,"To connect to an existing hosted repository, add a remote."
+H016,H016-75-4,1,Imperative,10,"To create a new GitHub repository, use Publish to GitHub."
+H016,H016-76-1,1,Imperative,20,"After adding a remote, push your committed branch and accept the prompt to publish it if it has no upstream."
+H016,H016-76-2,1,Declarative,8,The branch then has an upstream for synchronization.
+H016,H016-76-3,1,Declarative,12,"Local actions, such as staging and committing, don't require a remote."
+H016,H016-78-1,1,Declarative,13,Git blocks operations in a repository owned by a different operating-system user.
+H016,H016-78-2,1,Declarative,13,This protects you from running Git configuration or hooks from an untrusted repository.
+H016,H016-79-1,1,Imperative,11,Select Manage Unsafe Repositories in the Source Control view or notification.
+H016,H016-79-2,1,Imperative,10,Review the repository location before you mark it as safe.
+H016,H016-79-3,1,Declarative,13,Marking a repository as safe adds its location to Git's safe.directory configuration.
+H016,H016-80-1,1,Declarative,29,"On Windows, this can happen when you clone a repository from an application running as administrator and later open it from an application that isn't running as administrator."
+H016,H016-82-1,1,Declarative,25,VS Code doesn't automatically open Git repositories in parent folders because doing so can expose changes outside the folder you intended to work with.
+H016,H016-83-1,1,Imperative,21,"When VS Code detects a repository in a parent folder, use the notification or Source Control welcome view to open it."
+H016,H016-83-2 H016-84-1 H016-85-1,1,Imperative,13,"To always open repositories in parent folders, set the git.openRepositoryInParentFolders setting to always."
+H016,H016-87-1,1,Declarative,12,VS Code uses your machine's Git installation for source control operations.
+H016,H016-87-2,1,Declarative,14,"The Git Output window records the Git executable, commands, errors, timestamps, and command duration."
+H016,H016-89-1 H016-89-2,1,Imperative,11,"In the Source Control view, select More Actions (...) > Show Git Output."
+H016,H016-90-1,1,Imperative,10,Run Git: Show Git Output from the Command Palette (Ctrl+Shift+P).
+H016,H016-91-1,1,Imperative,12,Open the Output panel (Ctrl+Shift+U) and select Git from the channel list.
+H016,H016-93-1,1,Imperative,8,Review the most recent command and error message.
+H016,H016-93-2,1,Declarative,17,The first error after the command is usually more useful than later errors that result from it.
+H016,H016-95-1,1,Declarative,14,"By default, the Git Output window shows standard output only when a command fails."
+H016,H016-95-2 H016-96-1 H016-97-1,1,Imperative,14,Use the git.commandsToLog setting to choose commands that should always log their standard output.
+H016,H016-100-1,1,Imperative,12,"Select a log level such as trace, debug, info, warning, or error."
+H016,H016-100-2,1,Declarative,5,The default level is info.
+H016,H016-101-1,1,Imperative,8,Select a category such as git or repository.
+H016,H016-101-2,1,Imperative,9,Select git to focus on commands executed by Git.
+H016,H016-103-1,1,Imperative,13,"Use the search box (Ctrl+F) to find a command, repository path, or error."
+H016,H016-103-2,1,Declarative,6,The search box supports regular expressions.
+H016,H016-107-1,1,Imperative,5,Open the Git Output window.
+H016,H016-108-1,1,Imperative,9,Select the gear icon in the Output panel header.
+H016,H016-109-1,1,Imperative,2,Select Trace.
+H016,H016-111-1,1,Imperative,9,Reproduce the problem and review the new log entries.
+H016,H016-112-1,1,Declarative,14,"Trace logs can contain repository paths, remote URLs, branch names, and other development information."
+H016,H016-112-2,1,Imperative,11,Review the output and remove sensitive information before you share it.
+H017,H017-2-1,1,Declarative,19,These error messages ask you to check the recording or playback device settings and the Audacity project sample rate.
+H017,H017-2-2,1,Declarative,22,"If the message mentions ""recording device"", it means there's a problem with your Audacity, operating system or sound device recording settings."
+H017,H017-2-3,1,Declarative,16,"If the message mentions ""playback device"", it means there is a problem with your playback settings."
+H017,H017-4-1,1,Declarative,35,"Error opening recording device - Error code -xxxx this means there is a problem with your Audacity, operating system or sound device recording settings, where xxxx is replaced by a numeric code see here for details."
+H017,H017-5-2,1,Declarative,17,this is a generic message that is associated with a failure to start the audio playback stream.
+H017,H017-6-1,1,Declarative,28,"These messages can suggest a problem with the drivers of the sound device, or possibly that you are asking the device to do something it cannot do."
+H017,H017-6-2,1,Declarative,38,"For example you will see this error if you attempt to Record to more channels than your device supports, or if you try to overdub on a device that can either record or play back but not both."
+H017,H017-7-1,1,Declarative,31,The recording device message most commonly occurs on Windows when one of the sound device inputs is not properly enabled or otherwise cannot respond to Audacity's request to start recording.
+H017,H017-8-1,1,Imperative,13,For details of how to fix this please see Error opening sound device.
+H018,H018-2-1,1,Declarative,12,We strongly recommend that you regularly back up your Zotero data directory.
+H018,H018-2-2,1,Declarative,68,"While syncing is a great way to make sure you can restore your libraries if something happens to your computer, it's not a complete substitute for a proper backup: the Zotero servers only store the most recent version of your libraries, and it takes just a single (possibly automatic) sync to change the server copy (though some inadvertent changes can be restored from Zotero's automatic backups)."
+H018,H018-3-1,1,Declarative,43,"Rather than backing up just your Zotero database, we recommend using a backup utility that automatically backs up your entire hard drive to an external device on a regular basis and keeps incremental backups so that you can restore to a given version."
+H018,H018-3-2,1,Declarative,12,"Most modern operating systems offer such functionality (e.g., Time Machine on Macs)."
+H018,H018-4-1,1,Imperative,41,"If you really want to back up your Zotero data specifically, locate your Zotero data, close Zotero, and copy your data directory (the entire folder, including zotero.sqlite and storage and the other subfolders) to a backup location, preferably on another storage device."
+H018,H018-4-2,1,Declarative,28,"As with all important data, it's a good idea to back up your Zotero data frequently, which is why we recommend an automated full-system backup instead."
+H018,H018-5-1,1,Imperative,29,"Note that if you're using “download files as needed” for file syncing, your attachment files may not all exist locally and may not be included in a backup."
+H018,H018-5-2,1,Declarative,55,"Zotero Storage provides reliable storage of uploaded files, so you might choose to exclude the storage folder from your backup, but if you'd like a local backup of attachments as well, you would need to use “download files at sync time” on one computer and make a backup of the data directory from that computer."
+H018,H018-6-1,1,Declarative,17,"Warning: You shouldn't use export (e.g., to Zotero RDF, BibTeX, or RIS) as a backup method."
+H018,H018-6-2,1,Declarative,34,"Exporting and re-importing a library doesn't produce an exact copy — it will reset Date Added/Modified times and break links to existing citations in word processor documents, along with other potential changes."
+H019,H019-2-1,1,Declarative,21,The best way to help the Blender team to fix a bug is to report the bug using the proper process.
+H019,H019-4-1,1,Declarative,19,"Before reporting a bug, some basic steps should be taken to ensure that you are reporting a real issue."
+H019,H019-5-1,1,Imperative,15,Ensure you have installed Blender according to the guidance in this manual under Installing Blender.
+H019,H019-6-1,1,Imperative,13,"Follow the steps in this Troubleshooting section first, starting with loading factory settings."
+H019,H019-6-2,1,Declarative,26,Many crashes and errors may be caused by bad settings or add-ons that have not been updated to work with the newest release of Blender.
+H019,H019-8-1,1,Declarative,29,"If this is your first time using one of the Blender Projects sites, you will be required to register a new Blender ID before you can file a bug report."
+H019,H019-8-2,1,Declarative,8,The screen will guide you through the process.
+H019,H019-10-1,1,Declarative,11,It is recommended to initiate your bug report from within Blender.
+H019,H019-10-2,1,Declarative,26,"Doing so allows Blender to automatically populate a number of fields in the bug report template including your computer configuration, operating system, and specific Blender build."
+H019,H019-12-1,1,Imperative,9,Select Topbar ‣ Help ‣ Report a Bug from the menu.
+H019,H019-12-2,1,Declarative,20,This will open your default web browser to the bug reporting page on blender.org with some of your information prepopulated.
+H019,H019-13-1,1,Imperative,16,"Give the bug a clear, easy-to-understand title - try to avoid long run-on sentences."
+H019,H019-14-1,1,Imperative,9,Enter details about the steps to reproduce the bug.
+H019,H019-14-2,1,Declarative,21,"Bugs that are not consistently reproducible may be more difficult to track down, so provide any additional information that you can."
+H019,H019-14-3,1,Imperative,21,Make sure to fill in the Short description of error and the Exact steps for others to reproduce the error sections.
+H019,H019-15-1,1,Imperative,16,Attach any pictures if you feel they will help the developers understand the issue more clearly.
+H019,H019-15-2,1,Declarative,19,"Videos can also be attached, but please only do so if it is absolutely required to show the issue."
+H019,H019-16-1,1,Imperative,15,"If a crash occurs, attach a crash log as discussed below: Attaching a Crash Log."
+H019,H019-18-1,1,Declarative,13,"If Blender crashes before fully starting, this process will not work for you."
+H019,H019-18-2,1,Declarative,12,"In that case, you will need to manually Report on the Web."
+H019,H019-20-1,1,Declarative,20,"The process here is similar to reporting from within Blender, with the added step of specifying details about your computer."
+H019,H019-22-1,1,Imperative,7,Open the bug reporting template on projects.blender.org.
+H019,H019-23-1,1,Imperative,16,"Give the bug a clear, easy-to-understand title - try to avoid long run-on sentences."
+H019,H019-24-1,1,Imperative,16,Specify details about your computer and operating system in the System Information and Blender Version sections.
+H019,H019-25-1,1,Imperative,9,Enter details about the steps to reproduce the bug.
+H019,H019-25-2,1,Declarative,21,"Bugs that are not consistently reproducible may be more difficult to track down, so provide any additional information that you can."
+H019,H019-25-3,1,Imperative,21,Make sure to fill in the Short description of error and the Exact steps for others to reproduce the error sections.
+H019,H019-26-1,1,Imperative,16,Attach any pictures if you feel they will help the developers understand the issue more clearly.
+H019,H019-26-2,1,Declarative,19,"Videos can also be attached, but please only do so if it is absolutely required to show the issue."
+H019,H019-27-1,1,Imperative,15,"If a crash occurs, attach a crash log as discussed below: Attaching a Crash Log."
+H019,H019-29-1,1,Declarative,26,Attaching a crash log to your bug report (in the case of a hard crash) may help the development team to identify the problem more easily.
+H019,H019-29-2,1,Imperative,17,Follow the directions in Crashes to locate the text file and upload it to the bug report.
+H020,H020-3-1,1,Declarative,14,"When exporting images, you need to be aware that most image formats have limitations."
+H020,H020-3-2,1,Declarative,12,"A limitation of jpeg images is, that it does not support transparency."
+H020,H020-3-3,1,Declarative,18,"When exporting to jpeg, GIMP fills the transparent areas with the background color, which by default is white."
+H020,H020-4-1,1,Declarative,21,"To fix this, you will have to choose a different image format that does support transparency, such as png or tiff."
+H020,H020-6-1,1,Declarative,14,"When exporting images, you need to be aware that most image formats have limitations."
+H020,H020-6-2,1,Declarative,13,"A limitation of gif images is, that it supports a maximum of 256 colors."
+H020,H020-6-3,1,Declarative,22,"For animated gif, this is 256 colors per frame; however, GIMP does not support exporting each frame with a different set of 256 colors."
+H020,H020-6-4,1,Declarative,22,"When exporting to gif, GIMP reduces the number of colors in your image to 256 by combining more or less similar colors together."
+H020,H020-6-5,1,Declarative,8,This can cause noticeable changes in your image.
+H020,H020-7-1,1,Declarative,33,"To fix this, you will have to choose a different image format that does support more colors; or convert your image to Indexed Mode and manually adjust any colors before exporting to gif."

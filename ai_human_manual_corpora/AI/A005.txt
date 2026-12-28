@@ -1,0 +1,22 @@
+Installing Inkscape on Windows
+Inkscape is a free and open-source vector graphics editor for creating and editing vector graphics. Follow the instructions below to download and install Inkscape on a Windows computer.
+Downloading Inkscape
+1. Open a web browser and navigate to inkscape.org.
+2. Hover over Download in the navigation bar and select Current Stable Version.
+3. Click the main download link to download the installer directly, or select the additional download options to choose an installer for your operating system.
+4. Select Windows from the available operating systems.
+5. Select the 64-bit architecture.
+6. Choose the Windows Installer Package.
+The download should start automatically. If it does not, click the provided link to start the download manually. Wait for the download to complete.
+Installing Inkscape
+1. Open your Downloads folder and locate the Inkscape installer file.
+2. Double-click the installer to launch the setup wizard.
+3. On the welcome screen, click Next.
+4. Leave the installation path unchanged if you wish to use the default location, then click Next.
+5. Click Install to begin the installation.
+6. Wait for the installation to complete. An Inkscape shortcut will be added to your desktop.
+7. Click Finish to close the setup wizard.
+Launching Inkscape
+Open Inkscape using the desktop shortcut. The application may take a few moments to launch for the first time due to initial setup and configuration.
+
+Click New Document to create a new project. Inkscape is now ready for creating and editing vector graphics.

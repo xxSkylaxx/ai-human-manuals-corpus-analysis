@@ -1,0 +1,1147 @@
+﻿"ID","Pair_ID","Software","Task","Author","Text"
+"A001","P001","Blender","Installation","AI","Installing Blender on Windows 11
+Downloading Blender
+1. Open your web browser.
+2. Go to Google, search for Blender, and open the official website (blender.org).
+3. Click Download on the website.
+4. The website automatically detects your Windows operating system. Click Download Blender to download the installer.
+5. Once the download is complete, right-click the downloaded installer file and select Open.
+Installing Blender
+1. In the Blender Setup window, click Next.
+2. Blender will be installed in the Program Files folder on the C: drive. Click Next to proceed.
+3. Click Install to begin the installation.
+4. Once the installation is complete, click Finish.
+Launching Blender
+You can launch Blender using either of the following methods:
+- Double-click the Blender shortcut on your desktop.
+- Open the Start menu, type Blender in the search field, and click Open.
+When Blender opens, click Continue. You can now create a new file and start using Blender."
+"A002","P002","Reaper","Installation","AI","Installing REAPER
+REAPER is a digital audio workstation (DAW) that supports multitrack audio recording, non-linear and non-destructive editing, VST plug-ins, mixing, MIDI recording, and virtual instruments.
+Downloading and Installing REAPER
+1. Go to the REAPER website.
+2. Navigate to the download page at the top of the website.
+3. Select the version of REAPER that corresponds to your operating system.
+4. Download and run the installer.
+5. Follow the on-screen instructions to complete the installation.
+6. Launch REAPER.
+Licensing and Activation
+When you launch REAPER for the first time, a license agreement and software activation prompt will appear.
+
+REAPER offers two types of licenses:
+- Discounted license ($60): Available for individual use, educational or non-profit use, and commercial use by businesses with an annual gross revenue of less than $20,000.
+- Commercial license ($225): Available for commercial use.
+After purchasing a license, you will receive a license key to activate the software. Activating REAPER removes the evaluation message displayed at startup.
+
+If you continue using REAPER without purchasing a license, an evaluation message indicating how long you have used the software will appear each time you launch the program. You must wait a few seconds before proceeding.
+Configuring Your Audio Interface
+After installing REAPER, configure your audio interface to enable audio recording and playback.
+1. Open the Options menu and select Preferences.
+2. Navigate to the Device section.
+3. If you are using Windows, select ASIO as the audio system to enable low-latency audio processing.
+4. Select your audio interface.
+5. Specify the first and last inputs to define the range of audio inputs you want to use.
+6. Specify the first and last outputs to define the range of audio outputs you want to use.
+Ensure that the selected ranges include all the inputs and outputs required for your recording setup. Inputs and outputs outside these ranges will not be available for selection on your tracks.
+
+Once your audio interface is configured, you can create audio tracks, select the appropriate inputs, and begin music production."
+"A003","P003","VS Code","Installation","AI","Installing Visual Studio Code on Windows
+Downloading Visual Studio Code
+1. Open your web browser.
+2. Search for Visual Studio Code download and navigate to the official Visual Studio Code website.
+3. Click the download button for Windows. Visual Studio Code is also available for Linux and macOS.
+4. Wait for the installer to finish downloading.
+Installing Visual Studio Code
+1. Open the downloaded installer to launch the installation wizard.
+2. Read and accept the license agreement, then click Next.
+3. Review the installation location and click Next.
+4. Proceed with the creation of the Visual Studio Code folder by clicking Next.
+5. Select all the additional installation options and click Next.
+6. Click Install to begin the installation.
+7. Once the installation is complete, click Finish.
+Launching Visual Studio Code
+A desktop shortcut is created during the installation process. Visual Studio Code launches automatically after you click Finish. You can maximize the application window and begin using the software."
+"A004","P004","Zotero","Installation","AI","Downloading and Installing Zotero
+Zotero is available for Windows, macOS, and Linux. The following instructions describe how to install Zotero on Windows and add the Zotero Connector to Google Chrome.
+Download and Install Zotero
+1. Open your web browser and go to zotero.org.
+2. Click Download and download the Windows version of Zotero.
+3. Open the downloaded file to launch the Zotero Setup Wizard.
+4. Click Next and proceed with the installation.
+5. Once the installation is complete, click Finish to launch the Zotero desktop application.
+Install the Zotero Connector
+After Zotero is installed, your web browser will open and prompt you to install the Zotero Connector. The connector allows you to save items from your browser to Zotero.
+1. Proceed to the Chrome Web Store.
+2. Click Add to Chrome to install the Zotero Connector.
+3. Once the installation is complete, the Zotero Connector icon will be available in your browser.
+If the connector icon is not visible, click the puzzle-shaped extensions icon in Chrome, locate the Zotero Connector, and click the pin icon next to it. This keeps the connector visible in your browser toolbar.
+Create a Zotero Account
+You can also register for a Zotero account to synchronize your files and access them across multiple devices."
+"A005","P005","Inkscape","Installation","AI","Installing Inkscape on Windows
+Inkscape is a free and open-source vector graphics editor for creating and editing vector graphics. Follow the instructions below to download and install Inkscape on a Windows computer.
+Downloading Inkscape
+1. Open a web browser and navigate to inkscape.org.
+2. Hover over Download in the navigation bar and select Current Stable Version.
+3. Click the main download link to download the installer directly, or select the additional download options to choose an installer for your operating system.
+4. Select Windows from the available operating systems.
+5. Select the 64-bit architecture.
+6. Choose the Windows Installer Package.
+The download should start automatically. If it does not, click the provided link to start the download manually. Wait for the download to complete.
+Installing Inkscape
+1. Open your Downloads folder and locate the Inkscape installer file.
+2. Double-click the installer to launch the setup wizard.
+3. On the welcome screen, click Next.
+4. Leave the installation path unchanged if you wish to use the default location, then click Next.
+5. Click Install to begin the installation.
+6. Wait for the installation to complete. An Inkscape shortcut will be added to your desktop.
+7. Click Finish to close the setup wizard.
+Launching Inkscape
+Open Inkscape using the desktop shortcut. The application may take a few moments to launch for the first time due to initial setup and configuration.
+
+Click New Document to create a new project. Inkscape is now ready for creating and editing vector graphics."
+"A006","P006","Audacity","Configuration and Setting","AI","Setting Up Audacity
+Before recording audio in Audacity, configure the audio devices, recording settings, and application preferences according to your requirements.
+Configuring Audio Settings
+1. Click Audio Setup and select Audio Settings.
+2. Select MME as the audio host. Windows WASAPI is an alternative, but MME is recommended for the configuration described here, particularly when stereo recording is required.
+3. Select the playback device through which you want to hear the audio, such as speakers, headphones, or a sound card.
+4. Select your microphone or another audio input source as the recording device.
+5. Select the appropriate recording channels:
+   - Mono: Recommended for recording voice through a microphone.
+   - Stereo: Recommended for recording music.
+6. Set the sample rate to 48,000 Hz. If you encounter problems, you may reduce it to 44,100 Hz.
+7. Set the default sample format to 32-bit float. Alternatively, select 24-bit or 16-bit if necessary.
+8. Adjust the latency settings if you experience a delay in the audio. If there are no latency issues, leave the existing values unchanged.
+9. Click OK to apply the settings.
+Troubleshooting Recording Device Detection
+If Audacity does not recognize your microphone:
+1. Navigate to Audio Setup > Recording Device and check whether your microphone is listed.
+2. If the microphone is not listed, select Audio Setup > Rescan Audio Devices.
+3. Ensure that your microphone and its cables are correctly connected to your computer.
+4. If the problem persists, close Audacity or restart your computer.
+Adjusting Audio Levels
+The microphone and output level controls are located at the top of the Audacity interface. Use these controls to adjust the recording and playback levels as required. Audio levels are expressed in decibels (dB).
+Configuring Interface Preferences
+1. Navigate to Edit > Preferences.
+2. Select Interface.
+3. Select your preferred display language and theme. Both light and dark themes are available.
+4. Adjust other appearance options according to your preferences.
+5. Click OK.
+Enabling Input Monitoring
+Input monitoring allows you to hear your own voice while recording. To enable this feature:
+1. Navigate to Edit > Preferences.
+2. Select Recording.
+3. Enable Audible Input Monitoring. This option may also be called Software Playthrough of Input.
+4. Click OK.
+This setting is optional and can be enabled according to your recording preferences.
+Adding an Audio Track
+1. Navigate to Tracks > Add New.
+2. Select Mono Track for microphone recordings or Stereo Track for music recordings.
+Alternatively, right-click and select Add Mono Track or Add Stereo Track. Repeat this procedure to add additional audio tracks as needed.
+Testing the Recording Setup
+1. Click the Record button to begin recording.
+2. Record a short audio sample.
+3. Stop the recording.
+4. Click Skip to Start to return to the beginning of the recording.
+5. Click Play to listen to the recorded audio.
+6. Adjust the audio settings or levels if necessary."
+"A007","P007","Blender","Configuration and Setting","AI","Configuring Blender Preferences
+Blender provides a range of preferences that allow you to customize its interface, navigation, rendering devices, and file management settings according to your workflow.
+
+To access these settings, select Edit > Preferences. The available preference categories are displayed on the left side of the Preferences window.
+Interface
+The Interface tab contains settings related to the appearance and usability of Blender.
+- Resolution Scale: Adjust the interface scale to improve readability, particularly when using a high-resolution display such as a 4K monitor.
+- Splash Screen: Enable or disable the splash screen displayed when Blender starts.
+- Tooltips: Manage the display of tooltips.
+- Language: Select the interface language. English is recommended because it helps users recognize the relationship between keyboard shortcuts and their associated functions.
+Viewport
+The Viewport tab allows you to configure viewport display and quality settings. The default settings are suitable for general use and can be retained unless specific adjustments are required.
+Lights
+The Lights tab provides settings for lighting in the 3D Viewport.
+- Studio Lights: Manage the lighting used to display objects in the viewport.
+- MatCaps: Manage image-based lighting setups used to visualize objects. Blender provides several MatCaps by default, and additional ones can be imported.
+- HDRIs: Manage environment lighting used to visualize the lighting and volume of objects. Additional HDRIs can be imported if required.
+Editing and Animation
+The Editing and Animation tabs contain settings related to editing and animation behavior. For general use, these settings can remain at their default values.
+Extensions and Add-ons
+Extensions provide additional functionality and customization options, including add-ons and themes.
+
+To download and install an extension directly from Blender:
+1. Open the Extensions tab in Preferences.
+2. Select Allow Online Access.
+3. Browse or search for the desired extension.
+4. Install the extension.
+Alternatively, you can browse available extensions on the Blender website.
+
+The Add-ons tab provides access to add-ons available in Blender. Additional add-ons can be obtained through Extensions.
+
+For example, the Screencast Keys add-on displays keyboard inputs on the screen, allowing users to visualize the shortcuts being used.
+Themes
+The Themes tab allows you to customize the appearance of Blender. The default themes include Blender Dark and Blender Light.
+
+Additional themes can be downloaded through Extensions. After installing a theme, you can use it or return to one of the default themes.
+Input
+The Input tab contains settings for input devices, including keyboards, mice, and graphics tablets.
+Emulate Numpad
+Blender uses the numeric keypad for many viewport shortcuts. If your keyboard does not have a numeric keypad, enable Emulate Numpad. This allows the number keys above the letter keys to function as numeric keypad keys.
+
+A keyboard with a dedicated numeric keypad is recommended for 3D work.
+Emulate 3 Button Mouse
+The middle mouse button is used to navigate around objects in the 3D Viewport.
+
+If your mouse does not have a middle button, enable Emulate 3 Button Mouse. You can then use Alt + left mouse button to perform the corresponding navigation actions.
+Graphics Tablet
+A graphics tablet can be used for tasks such as sculpting and texturing. These tasks can also be performed using a mouse.
+Navigation
+The Navigation tab controls viewport navigation behavior.
+
+Consider disabling Auto Perspective if automatic changes to the viewport perspective interfere with your workflow, particularly when working in non-perspective views.
+
+Other navigation settings can remain at their default values.
+Keymap
+The Keymap tab contains Blender's keyboard shortcut settings.
+
+You can modify the default shortcuts according to your preferences. Customizing shortcuts may be particularly useful if you have previous experience with other software and prefer a different shortcut configuration.
+System
+The System tab allows you to configure hardware-related settings, including the devices used for Cycles rendering.
+
+To configure rendering devices:
+1. Open the System tab.
+2. Locate Cycles Render Devices.
+3. Select the option corresponding to your graphics hardware. Options are available for NVIDIA, AMD, and Intel GPUs.
+4. Select the GPU you want to use for rendering.
+Using only the GPU is recommended as an initial configuration. You can also enable the CPU and compare rendering performance to determine whether using both devices improves rendering speed.
+Save & Load
+The Save & Load tab contains settings for file versioning and automatic saving.
+
+Blender can automatically save your work at regular intervals. An autosave interval of two minutes is suitable for general use.
+
+Save newly created projects to a folder before continuing your work. Leaving a project unsaved may make recovery more difficult if Blender encounters a problem.
+File Paths
+The File Paths tab allows you to configure locations for resources and output files, including fonts, textures, sounds, and rendered output.
+
+If you have an existing texture library on your computer, you can specify its folder in Preferences.
+External Applications
+Blender can be configured to work with external image and text editors.
+
+To configure and use an external image editor on Windows:
+1. Locate the image editor setting for external applications.
+2. Specify the executable file of your preferred image editor, such as Adobe Photoshop.
+3. Open or create an image in Blender.
+4. Select Edit Externally to open the image in the configured application.
+5. Modify and save the image in the external editor.
+6. Return to Blender and reload the image to apply the changes.
+An external text editor can also be configured for scripting tasks.
+Saving Preferences
+After completing the configuration, select Save Preferences to preserve your changes. Explicitly saving preferences is recommended to prevent configuration changes from being lost if Blender crashes.
+Configuring the Startup File
+Viewport shading settings and scene contents belong to the current file rather than Blender's application preferences. To use these settings whenever Blender starts, configure the startup file.
+1. Adjust the viewport shading settings as desired.
+2. Select a MatCap if required.
+3. Enable Cavity to improve the visibility of object edges and surface details.
+4. Arrange the scene and its objects according to your preferred starting configuration.
+5. Select File > Defaults > Save Startup File.
+Blender will subsequently open with the saved scene, viewport settings, and object configuration. The startup file may contain an empty scene or objects that you frequently use."
+"A008","P008","Reaper","Configuration and Setting","AI","Configuring Audio Preferences in REAPER
+Before recording or producing music in REAPER, configure the audio preferences to ensure that the software works with your audio interface.
+Selecting the Audio System and Interface
+1. Launch REAPER.
+2. Open the Options menu and select Preferences.
+3. Navigate to the Device section.
+4. If you are using Windows, select ASIO as the audio system. ASIO enables low-latency audio processing with your audio interface.
+5. Select your audio interface from the available options.
+Configuring Audio Inputs and Outputs
+Specify the range of inputs and outputs that you want to use with your audio interface.
+1. Set the first and last inputs to include all the required audio inputs.
+2. Set the first and last outputs to include all the required audio outputs.
+Ensure that the selected ranges cover all the inputs and outputs you intend to use. Inputs and outputs outside these ranges will not be available for selection on your tracks.
+Using the Configured Audio Interface
+Once the audio preferences have been configured, create audio tracks and select the appropriate inputs for each track. You can now begin working on your music production project."
+"A009","P009","GIMP","Configuration and Setting","AI","Changing the Language in GIMP
+GIMP allows you to change the interface language without downloading or installing a different language version.
+
+To change the interface language:
+1. Open the Edit menu and select Preferences.
+2. Navigate to the Interface section.
+3. Locate the language drop-down menu, which may currently display System Language.
+4. Open the drop-down menu and select your preferred language from the available options. For example, select Deutsch to change the interface language to German.
+5. Click OK to confirm your selection.
+6. Close and restart GIMP.
+Note: The language change does not take effect immediately. You must restart GIMP for the new language settings to apply."
+"A010","P010","OBS Studio","Configuration and Setting","AI","Scenes and Sources
+Scenes and sources are the basic components used to organize content in OBS Studio. A scene is a collection of sources displayed in a recording or live stream. A source is an individual element within a scene, such as a webcam, display, audio device, or game. Each scene can contain multiple sources that can be arranged, resized, and layered.
+Creating a Scene
+1. Open OBS Studio.
+2. Locate the Scenes panel.
+3. Click the + button.
+4. Enter a name for the scene.
+A newly created scene does not display any content until sources are added.
+Adding Sources to a Scene
+To add a source, select a scene and click the + button in the Sources panel. Select the appropriate source type according to the content you want to capture or display.
+Adding a Display Capture
+1. Click the + button in the Sources panel.
+2. Select Display Capture.
+3. Select the display you want to capture from the drop-down menu.
+Adding a Video Capture Device
+1. Click the + button in the Sources panel.
+2. Select Video Capture Device.
+3. Enter a name for the new source and click OK.
+4. Select your camera or webcam from the device drop-down menu.
+5. Configure the settings for your device.
+6. Click OK.
+If the camera has already been added to OBS Studio, select Add Existing and choose the corresponding source instead of creating a new one.
+Source Types
+OBS Studio provides several source types for capturing and displaying different types of content.
+Source type	Description and configuration
+Application Audio Capture	Captures audio from a specific running application. Open the application and select its window.
+Audio Input Capture	Captures audio from an input device, such as a microphone. Select the appropriate device from the drop-down menu.
+Audio Output Capture	Captures audio from an output device, such as speakers or headphones.
+Browser	Displays website content. Enter the website URL in the URL field and adjust the settings as needed.
+Color Source	Adds an area of solid color to the scene.
+Display Capture	Captures a computer display. Select the display you want to capture.
+Game Capture	Captures gameplay. Select Capture any fullscreen application to capture games running in full-screen mode.
+Image	Displays an image. Browse for and select the desired image file.
+Image Slide Show	Displays a slideshow of images.
+Media Source	Plays a video file. Select the file and adjust settings such as looping and playback speed as needed.
+Scene	Adds an existing scene as a source within another scene.
+Text (GDI+)	Displays text. Enter the desired text and configure its font.
+Video Capture Device	Captures video from a camera or webcam.
+Window Capture	Captures a specific open window. Open the application and select its window.
+Group	Combines multiple sources so that they can be moved together.
+
+Positioning and Resizing Sources
+Sources can be repositioned and resized within a scene.
+1. Select the source you want to modify. A red outline appears around the selected source.
+2. Make sure the source is unlocked.
+3. Click and drag the source to change its position.
+4. Click and drag the outline to resize the source while maintaining its aspect ratio. To resize the source without maintaining its aspect ratio, hold Shift while dragging.
+5. Lock the source once it is in the desired position.
+Locking a source prevents it from being moved accidentally.
+Arranging Source Layers
+Sources are arranged in layers according to their order in the Sources panel. Sources higher in the list are displayed in front of sources lower in the list.
+
+To change the layer order, drag a source above or below another source in the Sources panel.
+
+When combining gameplay with a webcam, place the Game Capture source below the Video Capture Device source. Otherwise, the gameplay may cover the webcam. Similarly, when using a camera border, place the border above the camera source so that the border remains visible.
+Grouping Sources
+Grouping allows multiple sources to be moved together as a single element. This is useful when working with related sources, such as a camera and its border.
+1. Click the + button in the Sources panel.
+2. Select Group.
+3. Enter a name for the group.
+4. Drag the desired sources into the group.
+5. Arrange the sources within the group in the appropriate layer order.
+6. Move the group to the desired position.
+7. Lock the group to prevent accidental movement.
+The sources within the group can now be repositioned together without moving each source individually.
+Setting Up a Gameplay Scene with a Webcam
+To create a scene that displays both gameplay and a webcam:
+1. Create a new scene.
+2. Add a Video Capture Device source and select your webcam.
+3. Add a Game Capture source.
+4. Place the webcam source above the game capture source in the Sources panel.
+5. Resize and position the webcam as desired.
+6. Lock the sources.
+For a scene that displays only your webcam, add a Video Capture Device source, select your webcam, and leave it at full-screen size."
+"A011","P011","Blender","Feature Operation","AI","# **Drawing a Curve in Blender**
+
+Curves can be used to create objects such as wires, cords, ropes, vines, hair, pipes, and tubes. Unlike mesh objects, curves are edited using control points and handles rather than vertices, edges, and faces. Curve objects support Object Mode and Edit Mode.
+
+## **Adding a Curve**
+
+1. Open the **Add** menu.
+2. Select **Curve**.
+3. Select **Bézier** to add a basic curve object.
+4. Select the curve and press **Tab** to enter Edit Mode.
+
+A Bézier curve consists of control points with handles on either side. Moving a control point changes its position, while adjusting its handles changes the shape of the curve.
+
+## **Drawing a Curve Freehand**
+
+1. Select a curve object.
+2. Press **Tab** to enter Edit Mode.
+3. Press **T** to open the toolbar.
+4. Select the **Draw** tool.
+5. Click and drag to draw the desired curve.
+6. Release the mouse button to create the curve along the drawn path.
+
+## **Editing Curve Points and Handles**
+
+Select a control point or handle and use the following keyboard shortcuts to modify the curve:
+
+| Shortcut | Function                                            |
+| -------- | --------------------------------------------------- |
+| G        | Move the selected point or handle.                  |
+| S        | Scale the selection.                                |
+| R        | Rotate the selection.                               |
+| E        | Extrude a new curve point.                          |
+| A        | Select all curve points and handles.                |
+| F        | Connect two selected endpoints.                     |
+| P        | Separate selected curve points into another object. |
+| V        | Change the handle type.                             |
+
+### **Extending a Curve**
+
+1. Select an endpoint of the curve.
+2. Press **E** to extrude a new point.
+3. Move the new point to the desired position.
+4. Repeat the process to extend the curve and create the desired shape.
+
+Alternatively, select a curve point and use **Ctrl + Right-click** to extrude and rotate the curve toward the clicked position. If Blender is configured to use right-click selection, use **Ctrl + Left-click** instead.
+
+### **Connecting Curve Endpoints**
+
+To create a closed curve, hold **Shift** and select both endpoints. Press **F** to connect them.
+
+### **Subdividing a Curve**
+
+Subdividing a curve adds an additional control point between two existing points.
+
+1. Hold **Shift** and select two adjacent curve points.
+2. Open the context menu and select **Subdivide**.
+
+Alternatively, select **Segments > Subdivide**.
+
+### **Separating Curve Points**
+
+Select the curve points you want to separate and press **P**. Return to Object Mode to access the separated curve as an independent object.
+
+## **Changing Handle Types**
+
+Handle types determine how the curve behaves when its handles are adjusted. To change the handle type, select the desired control points and press **V**.
+
+The available handle types include:
+
+- **Automatic:** Produces smooth curves through automatically adjusted handles.
+- **Vector:** Creates straight segments and allows handles to be adjusted independently.
+- **Aligned:** Maintains alignment between the handles.
+- **Free:** Allows the handles to be positioned and rotated independently.
+
+You can also toggle between Free and Aligned handle types.
+
+## **Configuring Curve Dimensions**
+
+Select the curve and open **Object Data Properties**. Choose between the following dimensional settings:
+
+- **2D:** Restricts the curve to a flat plane and prevents movement along the Z-axis. This setting can be useful for creating flat shapes such as logos.
+- **3D:** Allows the curve to be edited in three-dimensional space.
+
+## **Giving a Curve Thickness**
+
+A curve without visible geometry will not appear in a render. To give the curve thickness:
+
+1. Select the curve object.
+2. Open **Object Data Properties**.
+3. Expand the **Geometry** panel.
+4. Locate the **Bevel** settings.
+5. Increase the **Depth** value until the curve reaches the desired thickness.
+
+### **Adjusting Local Thickness**
+
+To vary the thickness along the curve, enter Edit Mode, select a control point, and press **Alt + S**. Adjust the selected point to make that section of the curve thicker or thinner.
+
+### **Adjusting Resolution**
+
+The bevel resolution determines the smoothness of the curve's cross-section. A lower resolution produces a more angular shape, while a higher resolution produces a smoother surface.
+
+To adjust the smoothness along the length of the curve, increase **Resolution U** under **Active Spline** or adjust **Resolution Preview** in Object Data Properties.
+
+Enable **Smooth** under Active Spline for smooth shading. Disable this option to display a faceted surface.
+
+### **Filling Curve Ends**
+
+Enable **Fill Caps** under the bevel settings to close the open ends of the curve.
+
+### **Changing the Fill Mode**
+
+The **Fill Mode** setting determines which portions of the curve geometry are displayed. The available options are **Full**, **Back**, **Front**, and **Half**.
+
+## **Modifying the Curve Geometry**
+
+Additional settings are available under the Geometry panel:
+
+- **Offset:** Shifts the visible geometry away from the original curve position.
+- **Extrude:** Extends the geometry to create a ribbon-like shape.
+- **Start and End Mapping:** Controls the visible length of the curve without removing its control points.
+
+### **Using a Taper Object**
+
+A taper object controls how the thickness changes along the length of a curve.
+
+1. Add another Bézier curve.
+2. Select the original curve.
+3. Open **Object Data Properties > Geometry**.
+4. Locate **Taper Object**.
+5. Use the eyedropper to select the second curve.
+6. Edit the shape of the second curve to adjust the taper.
+
+The taper object must be a curve object rather than a mesh object.
+
+### **Changing the Bevel Type**
+
+Three bevel types are available:
+
+**Round**
+
+Creates a rounded cross-section. Adjust the Depth and Resolution values to control its thickness and smoothness.
+
+**Object**
+
+Uses another curve object to determine the cross-sectional shape.
+
+1. Add a curve object, such as a Circle.
+2. Select the original curve.
+3. Set the bevel type to **Object**.
+4. Use the eyedropper to select the second curve.
+5. Edit the second curve to modify the cross-sectional shape of the original curve.
+
+**Profile**
+
+Allows the cross-sectional shape to be customized using a two-dimensional profile.
+
+1. Set the bevel type to **Profile**.
+2. Click within the profile editor to add control points.
+3. Drag the points to adjust the profile shape.
+4. To remove a point, select it and click the **X** button.
+
+## **Using Other Curve Types**
+
+Additional curve objects are available under **Add > Curve**.
+
+- **Circle:** Creates a circular curve.
+- **NURBS Curve:** Provides additional control points for shaping a smooth curve.
+- **NURBS Circle:** Creates a circular NURBS curve.
+- **Path:** Creates a straight curve whose control points can be moved or extruded without individual handles.
+
+## **Adding Additional Curve Shapes**
+
+The Extra Curve Objects extension provides additional predefined curve shapes.
+
+1. Open **Edit > Preferences**.
+2. Select **Get Extensions**.
+3. Search for *Curve*.
+4. Install the **Extra Curve Objects** extension.
+5. Open the **Add-ons** tab and ensure that the extension is enabled.
+6. Open **Add > Curve** to access the additional curve objects.
+
+Available shapes include curly curves, spirals, and flower profiles. After adding a curve, open its settings to adjust the available parameters. For example, changing the number of turns and height of a spiral creates a spring-like shape, while adjusting its radius growth changes its size along its length.
+
+## **Converting a Curve to a Mesh**
+
+Convert a curve to a mesh if you need to edit its vertices, edges, and faces, perform sculpting, or use UV unwrapping.
+
+1. Select the curve object in Object Mode.
+2. Open the **Object** menu.
+3. Select **Convert > Mesh**.
+4. Enter Edit Mode to edit the resulting mesh geometry.
+
+Alternatively, press **Ctrl + A** and select **Visual Geometry to Mesh**."
+"A012","P012","Reaper","Feature Operation","AI","# **Recording MIDI in REAPER**
+
+## **Installing a Virtual Instrument**
+
+REAPER includes virtual instrument plug-ins, but you can also use third-party VST instruments to generate sounds from MIDI input. This section uses the free Iota Mini plug-in to demonstrate MIDI recording.
+
+1. Open your web browser and search for Iota Mini.
+2. Select the download option for Windows or macOS.
+3. Enter your email address and download the plug-in.
+4. Install the plug-in and reopen REAPER.
+
+## **Configuring MIDI Devices**
+
+If you are using a USB MIDI controller, connect it to your computer and install any required drivers.
+
+1. Open Preferences by pressing **Ctrl+P** on Windows or **Command+,** on macOS.
+2. Navigate to **MIDI Devices**.
+3. Locate your connected MIDI controller.
+4. Double-click the device to configure its inputs or assign it a custom name.
+5. Enable the device for MIDI input. You can also enable control input if you want to use the controller to trigger actions in REAPER.
+6. Click **OK**.
+
+## **Creating a MIDI Track**
+
+1. Double-click in the track area to create a new track.
+2. Enter a name for the track, such as Drums.
+3. Record-arm the track.
+4. Open the track input menu and select **Input: MIDI**.
+5. Select one of the following input options:
+   - Your connected MIDI controller and all channels.
+   - All MIDI inputs and all channels.
+   - Virtual MIDI Keyboard.
+
+The Virtual MIDI Keyboard allows you to generate MIDI notes without a physical MIDI controller. To display it, open the **View** menu and select **Virtual MIDI Keyboard**. You can trigger notes by clicking the displayed keys or pressing the corresponding keys on your computer keyboard.
+
+Incoming MIDI signals appear on the track meter. However, MIDI input alone does not produce audible sound. A virtual instrument is required to generate sound from the incoming MIDI notes.
+
+## **Adding a Virtual Instrument**
+
+1. Click the **FX** button on the track.
+2. Enter Iota Mini in the plug-in filter.
+3. Double-click the plug-in to add it to the track.
+4. Select the desired instrument preset.
+5. Play notes using your MIDI controller or the Virtual MIDI Keyboard to hear the selected instrument.
+
+For a drum track, select a drum kit preset, such as Trap Drum Kit 6.
+
+## **Recording MIDI in Loop Mode**
+
+Loop recording allows you to record multiple layers of MIDI notes over the same section.
+
+1. Enable the grid and snapping.
+2. Drag in the timeline to create a four-bar time selection.
+3. Enable looping.
+4. Open the track recording mode menu and select **Record: MIDI overdub**.
+5. Enable the metronome.
+6. Right-click the metronome and configure it to run during recording with a one-bar count-in.
+7. Start recording and play the first part.
+
+MIDI overdub preserves previously recorded notes when additional notes are recorded during subsequent passes. For example, you can record the kick and snare during the first pass and add claps during the next pass without deleting the original notes.
+
+## **Editing MIDI Notes**
+
+Double-click a recorded MIDI item to open the MIDI editor. The editor displays the individual notes contained in the recording.
+
+You can perform the following editing operations:
+
+- Double-click a note to delete it.
+- Drag in the editor to add notes.
+- Drag existing notes to change their positions.
+- Adjust note velocities to modify their volume.
+- Select multiple notes to edit them together.
+
+### **Quantizing MIDI Notes**
+
+Quantization aligns recorded MIDI notes with the grid to correct timing inaccuracies.
+
+1. Open the MIDI editor.
+2. Click the quantization button in the toolbar.
+3. Select **Manual** in the quantization dialog.
+4. Select all notes.
+5. Set the quantization value, such as eighth notes.
+6. Click **OK**.
+
+If a note is still incorrectly positioned, drag it manually to the desired location.
+
+You can also quantize note positions and note ends. For example, selecting quarter-note quantization for both parameters aligns the beginning and end of each note with the grid.
+
+### **Adjusting Note Length**
+
+To assign the same length to multiple MIDI notes:
+
+1. Select the notes in the MIDI editor.
+2. Right-click and select **Event Properties**.
+3. Set the desired note length.
+4. Apply the changes.
+
+## **Quantizing MIDI During Recording**
+
+Input quantization applies quantization to incoming MIDI recordings, reducing the need to correct timing afterward.
+
+1. Right-click the track's record-arm button.
+2. Navigate to **Track recording settings > Input quantize**.
+3. Enable input quantization.
+4. Select the desired quantization value, such as quarter notes or eighth notes.
+5. Enable quantization of note-offs if you also want note endings to align with the grid.
+6. Record the MIDI part.
+
+You can open the recorded MIDI item afterward to inspect and further edit the quantized notes.
+
+## **Recording Additional Instrument Tracks**
+
+To record additional instruments using the same virtual instrument plug-in, duplicate an existing track instead of creating a new one.
+
+1. Disarm the previously recorded track.
+2. Right-click an existing track and select **Duplicate tracks**.
+3. Delete the existing MIDI item from the duplicated track.
+4. Rename the track according to the instrument you intend to record.
+5. Open the virtual instrument plug-in and select a different preset.
+6. Adjust the instrument settings, such as reverb and release, as needed.
+7. Record the new MIDI part.
+
+Repeat this procedure to create additional musical parts, such as bass, keyboard chords, and a plucked melody.
+
+Duplicated tracks retain their input quantization settings. Adjust these settings according to the rhythmic requirements of each instrument part.
+
+## **Mixing Recorded MIDI Tracks**
+
+After recording and editing the MIDI parts, hide the Virtual MIDI Keyboard to display the mixer. Adjust the levels of the individual tracks while listening to playback until the instruments are appropriately balanced."
+"A013","P013","VS Code","Feature Operation","AI","# **Coding with GitHub Copilot**
+
+GitHub Copilot assists with coding in Visual Studio Code by providing code completions, interactive code modifications, and assistance with problem-solving. You can interact with Copilot through ghost text, inline chat, and a dedicated chat interface.
+
+## **Enabling GitHub Copilot**
+
+Ghost text is automatically enabled after you install the GitHub Copilot extension and sign in to GitHub Copilot.
+
+To verify that Copilot is active, locate the GitHub Copilot icon in the status bar. To disable Copilot for a specific file or programming language, click the icon and select the appropriate option.
+
+## **Using Ghost Text**
+
+Ghost text provides code suggestions as you type. Copilot generates suggestions based on the code already present in your file. You can also trigger suggestions by writing a comment describing what you want to accomplish.
+
+Use the following keyboard shortcuts to interact with ghost text:
+
+- **Tab:** Accept the entire suggestion.
+- **Ctrl/Cmd + Right Arrow:** Accept part of the suggestion. Repeat to accept additional text.
+- **Esc:** Dismiss the suggestion.
+- **Ctrl/Cmd + Enter:** Open a side panel containing alternative suggestions.
+
+Copilot can anticipate subsequent coding actions based on the existing code. For example, when you declare a variable, Copilot may suggest an appropriate value or generate a function call using that variable.
+
+If the initial suggestion does not meet your requirements, open the alternative suggestions panel to view other possible completions.
+
+## **Using Inline Chat**
+
+Inline chat allows you to interact with Copilot directly within the editor and modify existing code.
+
+1. Highlight the block of code you want to modify.
+2. Press **Ctrl/Cmd + I** to open inline chat.
+3. Describe the changes you want Copilot to make.
+4. Review the proposed changes in the diff view, which displays additions and modifications to the code.
+5. Accept the changes if they meet your requirements.
+
+Proposed changes are not applied to your file until you accept them. Press **Esc** to dismiss the proposed changes without modifying the file.
+
+## **Using the Chat Interface**
+
+The dedicated chat interface provides assistance with problem-solving, brainstorming, and implementation decisions.
+
+To open the chat interface, click the Chat icon in the sidebar. You can then interact with Copilot to discuss coding problems and explore possible solutions.
+
+### **Changing the Chat Location**
+
+To display the chat interface alongside your code and project files:
+
+1. Click the secondary sidebar icon.
+2. Drag the chat interface into the secondary sidebar.
+
+### **Accessing Chat History**
+
+All chat conversations are saved. Click the History icon at the top of the chat interface to access previous conversations.
+
+## **Explaining and Fixing Code Errors**
+
+Copilot can explain coding problems, including compiler errors, and suggest fixes directly within the editor.
+
+When you encounter a problem in your code, open the light bulb or quick suggestion menu to access the available Copilot options. Use these options to obtain an explanation of the error or a proposed fix.
+
+## **Accessing Copilot in Other Areas**
+
+GitHub Copilot is also available in other areas of Visual Studio Code, including the terminal.
+
+Look for the sparkle icon, which indicates that Copilot assistance is available. Click the icon to access the Copilot functionality provided in that area."
+"A014","P014","Zotero","Feature Operation","AI","# **Creating a Bibliography in Zotero**
+
+The web-based version of Zotero allows you to create a bibliography from selected items in your library and copy it into a document using your preferred citation style.
+
+## **Selecting References**
+
+1. Log in to the web-based version of Zotero.
+2. Open the library containing the references you want to include in your bibliography.
+3. Select the desired references:
+   - To select individual items, hold down **Ctrl** (Windows) or **Command** (Mac) while clicking each item.
+   - To select all items, select the first item and scroll to the bottom of the list. On Mac, use **Option + Shift** to select the entire range, as demonstrated in the tutorial.
+
+## **Generating and Exporting the Bibliography**
+
+1. Click the book icon labeled **Create Bibliography**.
+2. Select the desired citation style, such as APA.
+3. Scroll down and select **Copy to Clipboard**.
+4. Open your document, such as a Google Docs document.
+5. Paste the bibliography into the document.
+
+The bibliography will appear in the selected citation style."
+"A015","P015","Inkscape","Feature Operation","AI","# **Creating Gradients**
+
+A gradient is a transition between two or more colors. Inkscape provides two basic types of gradients:
+
+- **Linear gradient:** Colors transition along a straight path.
+- **Radial gradient:** Colors transition along a circular path.
+
+Both types of gradients can be applied and modified using the Fill and Stroke panel and the Gradient tool.
+
+## **Creating a Linear Gradient**
+
+1. Select the Rectangle tool.
+2. Click and drag on the canvas to draw a rectangle.
+3. Double-click the color stripe at the bottom of the screen to open the Fill and Stroke panel.
+4. Under the **Fill** tab, select **Linear gradient**.
+5. Select the Gradient tool from the toolbar or press **G**.
+
+By default, the linear gradient transitions from the original fill color on the left to transparency on the right.
+
+### **Changing Gradient Colors**
+
+Click a gradient handle to select its corresponding color stop. The Fill and Stroke panel displays the color code, HSL values, and available gradient stops.
+
+To change the transparent end of the gradient to another color:
+
+1. Select the handle at the transparent end of the gradient.
+2. Select **HSL** from the color mode drop-down menu if the alpha channel is not displayed.
+3. Set the alpha channel to 100 and press **Enter**.
+4. Select a different color from the color palette.
+
+Alternatively, use the color wheel or HSL sliders to modify the selected color.
+
+You can also sample a color from an existing graphic. Select a gradient stop, press **D** to activate the Dropper tool, and sample the desired color.
+
+### **Adjusting Gradient Direction**
+
+Click and drag the gradient handles to change the position and direction of the gradient. Hold **Ctrl** while dragging to constrain the angle to 15-degree increments. This allows you to create perfectly horizontal or vertical gradients.
+
+To reverse the direction of the gradient, click the reverse gradient button in the gradient controls.
+
+### **Setting Gradient Repetition**
+
+The **Repeat** setting determines how the gradient is repeated beyond its endpoints.
+
+| Option    | Description                                                                                |
+| --------- | ------------------------------------------------------------------------------------------ |
+| None      | The gradient is not repeated. This is the default setting.                                 |
+| Direct    | The gradient repeats continuously, with an abrupt transition between repetitions.          |
+| Reflected | The gradient repeats by mirroring its direction each time, creating a smoother transition. |
+
+### **Adding and Removing Gradient Stops**
+
+A gradient can contain additional color stops to create transitions between multiple colors.
+
+To add a gradient stop:
+
+1. Activate the Gradient tool.
+2. Double-click anywhere along the gradient path.
+3. Select the newly created stop.
+4. Choose a color for the stop.
+
+Repeat this procedure to add more colors to the gradient.
+
+To remove a gradient stop, select it and press **Delete**.
+
+Gradient stops can also be selected by clicking their corresponding colors in the Stops index in the Fill and Stroke panel.
+
+### **Adjusting the Gradient Offset**
+
+The gradient offset determines the relative distribution of colors within a gradient.
+
+Drag individual stops along the gradient path to adjust their positions. Alternatively, use the offset slider in the Fill and Stroke panel to increase or decrease the area occupied by a particular color.
+
+## **Creating a Radial Gradient**
+
+1. Select the Circles and Ellipses tool.
+2. Hold **Ctrl** while clicking and dragging on the canvas to create a circle.
+3. Open the Fill and Stroke panel.
+4. Under the **Fill** tab, select **Radial gradient**.
+5. Activate the Gradient tool.
+
+Radial gradients use the same color stops and editing controls as linear gradients, but the colors transition along a circular path.
+
+### **Resizing a Radial Gradient**
+
+Drag the gradient handles to change the dimensions of the gradient. Moving the handles independently can distort its circular shape.
+
+To resize the gradient while preserving its aspect ratio, hold **Ctrl + Shift** before clicking and dragging a gradient handle.
+
+Additional colors can be introduced by double-clicking along the gradient path and assigning a color to the new stop.
+
+## **Applying Gradient Effects**
+
+### **Creating a Sunset Effect**
+
+A linear gradient can be used to create a gradual color transition across a sky.
+
+1. Select the object representing the sky.
+2. Apply a linear gradient using the Fill and Stroke panel.
+3. Activate the Gradient tool and select the transparent endpoint.
+4. Use the Dropper tool to sample a purple shade from the graphic.
+5. Reposition the gradient handles vertically while holding **Ctrl**.
+
+### **Creating a Three-Dimensional Sphere Effect**
+
+A radial gradient can be used to simulate the appearance of a three-dimensional spherical object.
+
+1. Apply a radial gradient to a circle.
+2. Reverse the direction of the gradient.
+3. Select the central gradient stop and set its alpha channel to 100.
+4. Change the central color to white.
+5. Reposition the gradient upward and to the right.
+6. Adjust the gradient offset to increase the proportion of white.
+7. Hold **Ctrl + Shift** and drag a gradient handle to enlarge the gradient while preserving its aspect ratio.
+
+### **Creating a Vignette Effect**
+
+A radial gradient can also be used to soften and fade the edges of a graphic.
+
+1. Select the Rectangle tool.
+2. Draw a rectangle that completely covers the graphic.
+3. Hold **Shift** and click the **X** in the color palette to remove the stroke.
+4. Set the rectangle's fill color to white.
+5. Apply a radial gradient.
+6. Reverse the gradient so that the center is transparent and the outer area is white.
+7. Reduce the size of the gradient until its endpoints are within the boundaries of the image.
+8. Adjust the gradient offset in favor of the transparent area to reveal more of the underlying image.
+
+The resulting vignette produces a gradual transition from the visible image to white along its edges."
+"A016","P016","VS Code","Troubleshooting","AI","Troubleshooting Git Not Found in VS Code
+If Visual Studio Code does not recognize Git commands, verify that Git is installed on your computer and that the required directories are included in the Windows PATH environment variable.
+1. Verify Git Installation
+If Git is not already installed on your computer:
+1. Search for ""Git download"" in your web browser.
+2. Open the official Git website.
+3. Download and install Git.
+2. Locate the Git Installation Directory
+1. Open File Explorer.
+2. Navigate to the C: drive.
+3. Open the Program Files folder.
+4. Open the Git folder.
+5. Open the cmd folder.
+6. Click the address bar at the top of File Explorer and copy the entire directory path.
+3. Configure the PATH Environment Variable
+1. Open the Windows Start menu.
+2. Search for ""environment"".
+3. Select Edit the system environment variables.
+4. Click Environment Variables at the bottom of the window.
+5. Select Path and click Edit.
+6. Click New and paste the directory path copied in the previous section.
+7. Click New again and paste the same directory path.
+8. Replace cmd at the end of the second path with bin.
+The two directory entries should be:
+C:\Program Files\Git\cmd
+C:\Program Files\Git\bin
+
+
+9. Click OK to confirm the changes.
+10. Click OK again.
+11. Restart your computer.
+4. Verify Git Availability in VS Code
+After restarting your computer:
+1. Open Visual Studio Code.
+2. Open the terminal window.
+3. Enter the following command:
+   git --version
+4. Press Enter.
+If the terminal displays the installed Git version, Git has been successfully configured and is recognized by Visual Studio Code."
+"A017","P017","Audacity","Troubleshooting","AI","# **Troubleshooting Error Opening Sound Device**
+
+The **Error opening sound device** message in Audacity may occur when an audio device is disabled, another application has exclusive control of the device, or the selected audio host is incompatible with the device. The following procedures describe how to resolve this issue on Windows.
+
+## **Enable the Audio Device in Windows**
+
+Windows may disable audio devices following system updates, driver changes, or extended periods of inactivity.
+
+1. Right-click the speaker icon in the bottom-right corner of the screen and select **Sounds**.
+2. In the Sound window, select the appropriate tab:
+   - **Recording** for microphones.
+   - **Playback** for speakers or headphones.
+3. Locate the audio device you want to use.
+4. If the device is disabled, right-click it and select **Enable**.
+5. Click **Apply**, if necessary, and then click **OK**.
+6. Reopen Audacity and check whether the error persists.
+
+## **Disable Exclusive Mode**
+
+Exclusive mode allows applications to take full control of an audio device, potentially preventing Audacity from accessing it.
+
+1. Open the Windows Sound Control Panel.
+2. Right-click the audio device and select **Properties**.
+3. Open the **Advanced** tab.
+4. Uncheck **Allow applications to take exclusive control of this device**.
+5. If the **Give exclusive mode applications priority** option is available, uncheck it as well.
+6. Click **Apply**, then **OK**.
+7. Restart Audacity and test the audio device again.
+
+## **Change the Audio Host**
+
+Audacity communicates with Windows audio devices through different audio hosts. Some hosts may work more reliably than others, depending on the system.
+
+1. Open Audacity.
+2. Locate the **Audio Setup** toolbar and find the **Host** setting.
+3. If the current host is **MME**, change it to **Windows DirectSound**.
+4. If the error persists, try **Windows WASAPI**.
+5. Select the appropriate input and output devices again, if necessary.
+6. Perform a test recording or playback to determine whether Audacity can open the sound device successfully.
+
+## **Check Device Selection and Application Conflicts**
+
+If the problem persists after completing the preceding procedures:
+
+- Verify that the correct audio device is selected in Audacity.
+- Check whether the default microphone or playback device in Windows matches the device you intend to use.
+- Check whether other applications, such as Discord, Zoom, Microsoft Teams, or browser tabs, are actively using the microphone.
+- Close any applications that may be interfering with Audacity.
+
+Reopen Audacity and test the audio device again."
+"A018","P018","Zotero","Troubleshooting","AI","Backing Up and Restoring Zotero Data
+Backing up your Zotero data is recommended even if you sync your data online. The following method preserves all your Zotero data, including links to citations in your documents, allowing you to continue working on them after restoring your data.
+Backing Up Your Data
+Before creating a backup, prepare an additional storage location, such as a USB drive, an external hard drive, or cloud storage. You may create a folder named Zotero Backup to store your backup files.
+1. Open Zotero.
+2. Open the Preferences window:
+   - On Windows, select Edit > Preferences.
+   - On Mac, select Zotero > Preferences.
+3. Select the Advanced tab and then the Files and Folders subtab.
+4. Under Data Directory Location, click Show Data Directory. This opens the folder containing your Zotero data.
+5. Close Zotero before proceeding.
+6. Select all files and folders in the Zotero data directory. Make sure to include the zotero.sqlite file and the storage folder.
+7. Copy all selected files and folders to your backup storage location.
+Restoring Your Data
+If your Zotero data is lost or damaged, you can restore it from your backup.
+1. Make sure Zotero is closed.
+2. Navigate to the Zotero data directory on your computer.
+3. Move up to the parent folder:
+   - On Windows, press Alt + Up Arrow.
+   - On Mac, press Command + Up Arrow.
+4. Rename the existing Zotero folder to another name, such as Zotero Old.
+5. Create a new folder named Zotero in the same location.
+6. Open your Zotero backup folder in a separate window.
+7. Copy all files and folders from the backup folder and paste them into the newly created Zotero folder.
+8. Open Zotero and verify that your data has been restored to the state it was in at the time of your last backup."
+"A019","P019","Blender","Troubleshooting","AI","# **Reporting a Bug**
+
+Before reporting a bug in Blender, verify that the issue still exists in the latest version, check whether it has already been reported, and identify the conditions under which it occurs. Providing a clear and reproducible bug report helps developers investigate and resolve the issue efficiently.
+
+## **Checking the Blender Version**
+
+1. Go to the Blender website and navigate to **Download > Experimental**. Alternatively, visit `blender.org/experimental`.
+2. Download the latest experimental build.
+3. Check the build date displayed in Blender to ensure that you are using a recent version.
+4. Attempt to reproduce the issue.
+
+The bug may have already been fixed in a newer version of Blender.
+
+## **Checking for Existing Bug Reports**
+
+Before submitting a new report, check whether another user has reported the same issue.
+
+1. Open the Blender developer portal.
+2. Select **Browse Bugs**.
+3. Select **Edit Query**.
+4. Enter keywords describing the issue or the affected feature, such as *crash* or *Grease Pencil*.
+5. Review the search results to identify potentially related reports.
+
+## **Simplifying and Reproducing the Issue**
+
+If the issue occurs in a complex scene, simplify the Blender file to identify the specific conditions that cause the problem.
+
+- Test whether the issue occurs with a simpler object or scene.
+- Remove unnecessary objects, characters, materials, layers, actions, scenes, and node setups.
+- If the issue involves modifiers, remove unnecessary modifiers to isolate the cause.
+- Test different configurations to determine which specific elements trigger the issue.
+
+For example, if deleting a material causes Blender to crash, test whether the crash occurs with different objects and material slots. Determine whether the issue affects all material slots or only a particular one.
+
+Save the simplified scene as a `.blend` file and verify that the issue can still be reproduced.
+
+If the original file contains confidential material belonging to a studio or client, remove or obscure that content before uploading the file.
+
+## **Creating a Bug Report**
+
+A developer portal account is required to submit a bug report. The account also allows you to follow the report and respond to questions from developers.
+
+1. In Blender, select **Help > Report a Bug**.
+2. Sign in to your developer portal account.
+3. Follow the instructions to access the bug report form.
+
+Opening the report form from Blender automatically fills in information about your Blender version, operating system, and graphics card.
+
+Complete the following fields:
+
+- **Title:** Enter a concise title that identifies the issue and the affected feature.
+- **System Information:** Review the automatically provided system information.
+- **Broken Version:** Specify the Blender version in which the issue occurs.
+- **Worked Version:** Provide the version in which the feature previously worked, if known. Otherwise, omit this information.
+- **Short Description of Error:** Describe the issue and any relevant observations.
+- **Exact Steps to Reproduce the Error:** Provide a clear sequence of actions that allows developers to reproduce the issue.
+
+Base the reproduction steps on the default startup scene or an attached Blender file that has been simplified as much as possible.
+
+## **Attaching Supporting Materials**
+
+Attach the simplified `.blend` file to the report so that developers can reproduce the issue directly.
+
+You can also include screenshots to clarify the reproduction steps. Copy an image to the clipboard and paste it into the report. If necessary, set the image display size to **Full**.
+
+Include any additional observations that may help developers identify the cause of the issue, such as whether the problem occurs only with a particular object type or material slot.
+
+## **Submitting the Bug Report**
+
+Review the title, description, reproduction steps, and attachments. Select **Create New Task** to submit the bug report.
+
+Follow the report and respond to any questions from developers.
+
+## **Testing Existing Bug Reports**
+
+Users can also assist developers by testing files attached to existing bug reports. Attempt to reproduce the reported issue and indicate whether it occurs on your system.
+
+Include relevant information about your operating system and graphics card when reporting your test results. Some bugs occur only under specific system configurations, so both successful and unsuccessful attempts to reproduce an issue can provide useful information."
+"A020","P020","GIMP","Troubleshooting","AI","# **Troubleshooting Image Export Errors**
+
+Image export errors in GIMP may occur due to missing file extensions, incompatible file formats, Windows permission restrictions, damaged plugins, or corrupted application settings. Follow the procedures below to identify and resolve the problem.
+
+## **Check the File Extension**
+
+GIMP may require you to specify the file extension manually when exporting an image.
+
+1. Select **Export As**.
+2. Check the file name in the file name field.
+3. Make sure the file name ends with the appropriate extension:
+   - `.png` for PNG images.
+   - `.jpg` or `.jpeg` for JPEG images.
+4. Try exporting the image again.
+
+Without a valid file extension, GIMP may be unable to determine the intended file format.
+
+## **Select a Compatible File Format**
+
+Ensure that the selected file format supports the properties of your image.
+
+JPEG does not support transparency. When an image containing transparent areas is exported as a JPEG, GIMP flattens the image and replaces the transparent areas with a solid background color.
+
+If you need to preserve transparency, select PNG instead. PNG is suitable for transparent logos, overlays, icons, and other graphics.
+
+## **Resolve Windows Permission Issues**
+
+Windows Defender may prevent GIMP from saving files to protected folders, such as Documents, Pictures, or Desktop. If you encounter a permission denied error, check the controlled folder access settings.
+
+1. Search for **Controlled folder access** in Windows.
+2. Open the settings.
+3. Select **Allow an app through Controlled folder access**.
+4. Select **Add an allowed app**.
+5. Check the list of recently blocked apps.
+6. If GIMP appears in the list, allow it.
+7. Try exporting the image again.
+
+## **Check Export Plugins**
+
+GIMP uses internal plugins to export images in different file formats. A missing or damaged plugin may prevent an image from being exported.
+
+1. Open the **Help** menu.
+2. Select **Procedure Browser**.
+3. Search for the PNG export procedure.
+
+If the procedure does not appear, the corresponding plugin may be missing, damaged, or quarantined by antivirus software. The plugin must be restored for the export function to work correctly.
+
+## **Reset Preferences**
+
+Corrupted application settings or directory paths may interfere with image export.
+
+1. Go to **Edit > Preferences**.
+2. Locate the reset option at the bottom of the Preferences window.
+3. Reset the preferences.
+
+Resetting preferences restores the default system directory paths and may resolve export errors caused by damaged settings.
+
+## **Flatten or Merge Layers**
+
+Some file formats, such as PDF and GIF, may not handle layered compositions in the same way as GIMP projects.
+
+If an export warning appears when exporting to one of these formats, you may need to flatten the image or merge the visible layers before attempting to export again.
+
+## **Reinstall GIMP**
+
+If the preceding procedures do not resolve the export error, perform a clean reinstallation of GIMP.
+
+1. Uninstall GIMP completely.
+2. Download the latest version from the official GIMP website.
+3. Install GIMP again.
+4. Try exporting the image.
+
+A clean reinstallation can restore missing modules, damaged plugins, and corrupted configuration files required for image export."

@@ -1,0 +1,25 @@
+Backing Up and Restoring Zotero Data
+Backing up your Zotero data is recommended even if you sync your data online. The following method preserves all your Zotero data, including links to citations in your documents, allowing you to continue working on them after restoring your data.
+Backing Up Your Data
+Before creating a backup, prepare an additional storage location, such as a USB drive, an external hard drive, or cloud storage. You may create a folder named Zotero Backup to store your backup files.
+1. Open Zotero.
+2. Open the Preferences window:
+   - On Windows, select Edit > Preferences.
+   - On Mac, select Zotero > Preferences.
+3. Select the Advanced tab and then the Files and Folders subtab.
+4. Under Data Directory Location, click Show Data Directory. This opens the folder containing your Zotero data.
+5. Close Zotero before proceeding.
+6. Select all files and folders in the Zotero data directory. Make sure to include the zotero.sqlite file and the storage folder.
+7. Copy all selected files and folders to your backup storage location.
+Restoring Your Data
+If your Zotero data is lost or damaged, you can restore it from your backup.
+1. Make sure Zotero is closed.
+2. Navigate to the Zotero data directory on your computer.
+3. Move up to the parent folder:
+   - On Windows, press Alt + Up Arrow.
+   - On Mac, press Command + Up Arrow.
+4. Rename the existing Zotero folder to another name, such as Zotero Old.
+5. Create a new folder named Zotero in the same location.
+6. Open your Zotero backup folder in a separate window.
+7. Copy all files and folders from the backup folder and paste them into the newly created Zotero folder.
+8. Open Zotero and verify that your data has been restored to the state it was in at the time of your last backup.

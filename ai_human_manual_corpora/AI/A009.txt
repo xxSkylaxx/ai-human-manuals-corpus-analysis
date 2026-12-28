@@ -1,0 +1,11 @@
+Changing the Language in GIMP
+GIMP allows you to change the interface language without downloading or installing a different language version.
+
+To change the interface language:
+1. Open the Edit menu and select Preferences.
+2. Navigate to the Interface section.
+3. Locate the language drop-down menu, which may currently display System Language.
+4. Open the drop-down menu and select your preferred language from the available options. For example, select Deutsch to change the interface language to German.
+5. Click OK to confirm your selection.
+6. Close and restart GIMP.
+Note: The language change does not take effect immediately. You must restart GIMP for the new language settings to apply.

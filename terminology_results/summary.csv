@@ -1,0 +1,19 @@
+﻿Subset,Metric,N,AI,Human,Delta,AI_higher,Tied,Human_higher,Sign_p_two_sided
+All eligible,agreement,19,0.78489587,0.72736956,0.05752631,7,6,6,1
+All eligible,dominant,19,0.85551426,0.83823194,0.01728232,7,6,6,1
+Accept VS Code and virtual keyboard abbreviations,agreement,19,0.81647482,0.8041866,0.01228822,4,10,5,
+Accept VS Code and virtual keyboard abbreviations,dominant,19,0.87656689,0.8826555,-0.00608861,4,10,5,
+At least 3 mentions each,agreement,14,0.70807297,0.68681973,0.02125324,5,3,6,
+At least 3 mentions each,dominant,14,0.80391221,0.82185374,-0.01794153,5,3,6,
+Multiple forms across pair,agreement,13,0.68561705,0.60154013,0.08407692,7,0,6,
+Multiple forms across pair,dominant,13,0.78882853,0.76356976,0.02525877,7,0,6,
+Excluding VS Code,agreement,16,0.78206385,0.73413826,0.04792559,5,6,5,
+Excluding VS Code,dominant,16,0.85342318,0.83982008,0.01360311,5,6,5,
+Installation,agreement,4,1.0,0.88095238,0.11904762,1,3,0,
+Installation,dominant,4,1.0,0.92857143,0.07142857,1,3,0,
+Configuration and Setting,agreement,5,0.79285714,0.59090909,0.20194805,3,1,1,
+Configuration and Setting,dominant,5,0.875,0.74242424,0.13257576,3,1,1,
+Feature Operation,agreement,5,0.73154671,0.71666667,0.01488005,2,1,2,
+Feature Operation,dominant,5,0.78695652,0.845,-0.05804348,2,1,2,
+Troubleshooting,agreement,5,0.65820047,0.75166667,-0.0934662,1,1,3,
+Troubleshooting,dominant,5,0.78899767,0.855,-0.06600233,1,1,3,

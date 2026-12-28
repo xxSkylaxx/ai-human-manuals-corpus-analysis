@@ -1,0 +1,15 @@
+Configuring Audio Preferences in REAPER
+Before recording or producing music in REAPER, configure the audio preferences to ensure that the software works with your audio interface.
+Selecting the Audio System and Interface
+1. Launch REAPER.
+2. Open the Options menu and select Preferences.
+3. Navigate to the Device section.
+4. If you are using Windows, select ASIO as the audio system. ASIO enables low-latency audio processing with your audio interface.
+5. Select your audio interface from the available options.
+Configuring Audio Inputs and Outputs
+Specify the range of inputs and outputs that you want to use with your audio interface.
+1. Set the first and last inputs to include all the required audio inputs.
+2. Set the first and last outputs to include all the required audio outputs.
+Ensure that the selected ranges cover all the inputs and outputs you intend to use. Inputs and outputs outside these ranges will not be available for selection on your tracks.
+Using the Configured Audio Interface
+Once the audio preferences have been configured, create audio tracks and select the appropriate inputs for each track. You can now begin working on your music production project.

@@ -1,0 +1,65 @@
+# **Coding with GitHub Copilot**
+
+GitHub Copilot assists with coding in Visual Studio Code by providing code completions, interactive code modifications, and assistance with problem-solving. You can interact with Copilot through ghost text, inline chat, and a dedicated chat interface.
+
+## **Enabling GitHub Copilot**
+
+Ghost text is automatically enabled after you install the GitHub Copilot extension and sign in to GitHub Copilot.
+
+To verify that Copilot is active, locate the GitHub Copilot icon in the status bar. To disable Copilot for a specific file or programming language, click the icon and select the appropriate option.
+
+## **Using Ghost Text**
+
+Ghost text provides code suggestions as you type. Copilot generates suggestions based on the code already present in your file. You can also trigger suggestions by writing a comment describing what you want to accomplish.
+
+Use the following keyboard shortcuts to interact with ghost text:
+
+- **Tab:** Accept the entire suggestion.
+- **Ctrl/Cmd + Right Arrow:** Accept part of the suggestion. Repeat to accept additional text.
+- **Esc:** Dismiss the suggestion.
+- **Ctrl/Cmd + Enter:** Open a side panel containing alternative suggestions.
+
+Copilot can anticipate subsequent coding actions based on the existing code. For example, when you declare a variable, Copilot may suggest an appropriate value or generate a function call using that variable.
+
+If the initial suggestion does not meet your requirements, open the alternative suggestions panel to view other possible completions.
+
+## **Using Inline Chat**
+
+Inline chat allows you to interact with Copilot directly within the editor and modify existing code.
+
+1. Highlight the block of code you want to modify.
+2. Press **Ctrl/Cmd + I** to open inline chat.
+3. Describe the changes you want Copilot to make.
+4. Review the proposed changes in the diff view, which displays additions and modifications to the code.
+5. Accept the changes if they meet your requirements.
+
+Proposed changes are not applied to your file until you accept them. Press **Esc** to dismiss the proposed changes without modifying the file.
+
+## **Using the Chat Interface**
+
+The dedicated chat interface provides assistance with problem-solving, brainstorming, and implementation decisions.
+
+To open the chat interface, click the Chat icon in the sidebar. You can then interact with Copilot to discuss coding problems and explore possible solutions.
+
+### **Changing the Chat Location**
+
+To display the chat interface alongside your code and project files:
+
+1. Click the secondary sidebar icon.
+2. Drag the chat interface into the secondary sidebar.
+
+### **Accessing Chat History**
+
+All chat conversations are saved. Click the History icon at the top of the chat interface to access previous conversations.
+
+## **Explaining and Fixing Code Errors**
+
+Copilot can explain coding problems, including compiler errors, and suggest fixes directly within the editor.
+
+When you encounter a problem in your code, open the light bulb or quick suggestion menu to access the available Copilot options. Use these options to obtain an explanation of the error or a proposed fix.
+
+## **Accessing Copilot in Other Areas**
+
+GitHub Copilot is also available in other areas of Visual Studio Code, including the terminal.
+
+Look for the sparkle icon, which indicates that Copilot assistance is available. Click the icon to access the Copilot functionality provided in that area.

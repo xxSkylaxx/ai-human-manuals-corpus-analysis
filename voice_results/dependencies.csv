@@ -1,0 +1,167 @@
+﻿Number,ID,HeadIndex,Head,Relation,Labels,Tokens,Text
+8,A001,3,installed,ROOT,nsubjpass auxpass,Blender be,Blender will be installed in the Program Files folder on the C: drive.
+37,A002,5,configured,advcl,nsubjpass auxpass,interface is,"Once your audio interface is configured, you can create audio tracks, select the appropriate inputs, and begin music production."
+50,A003,4,created,ROOT,nsubjpass auxpass,shortcut is,A desktop shortcut is created during the installation process.
+60,A004,3,installed,advcl,nsubjpass auxpass,Zotero is,"After Zotero is installed, your web browser will open and prompt you to install the Zotero Connector."
+85,A005,5,added,ROOT,nsubjpass auxpass,shortcut be,An Inkscape shortcut will be added to your desktop.
+94,A006,9,recommended,conj,nsubjpass auxpass,MME is,"Windows WASAPI is an alternative, but MME is recommended for the configuration described here, particularly when stereo recording is required."
+94,A006,21,required,advcl,nsubjpass auxpass,recording is,"Windows WASAPI is an alternative, but MME is recommended for the configuration described here, particularly when stereo recording is required."
+104,A006,13,listed,ccomp,nsubjpass auxpass,microphone is,Navigate to Audio Setup > Recording Device and check whether your microphone is listed.
+105,A006,5,listed,advcl,nsubjpass auxpass,microphone is,"If the microphone is not listed, select Audio Setup > Rescan Audio Devices."
+106,A006,9,connected,ccomp,nsubjpass auxpass,microphone are,Ensure that your microphone and its cables are correctly connected to your computer.
+108,A006,7,located,ROOT,nsubjpass auxpass,controls are,The microphone and output level controls are located at the top of the Audacity interface.
+110,A006,3,expressed,ROOT,nsubjpass auxpass,levels are,Audio levels are expressed in decibels (dB).
+121,A006,5,called,ROOT,nsubjpass auxpass,option be,This option may also be called Software Playthrough of Input.
+123,A006,7,enabled,conj,auxpass,be,This setting is optional and can be enabled according to your recording preferences.
+136,A007,5,displayed,ROOT,nsubjpass auxpass,categories are,The available preference categories are displayed on the left side of the Preferences window.
+142,A007,2,recommended,ROOT,nsubjpass auxpass,English is,English is recommended because it helps users recognize the relationship between keyboard shortcuts and their associated functions.
+144,A007,11,retained,conj,auxpass,be,The default settings are suitable for general use and can be retained unless specific adjustments are required.
+144,A007,16,required,advcl,nsubjpass auxpass,adjustments are,The default settings are suitable for general use and can be retained unless specific adjustments are required.
+148,A007,12,imported,conj,nsubjpass auxpass,ones be,"Blender provides several MatCaps by default, and additional ones can be imported."
+150,A007,4,imported,ROOT,nsubjpass auxpass,HDRIs be,Additional HDRIs can be imported if required.
+160,A007,6,obtained,ROOT,nsubjpass auxpass,ons be,Additional add-ons can be obtained through Extensions.
+161,A007,23,used,acl,auxpass,being,"For example, the Screencast Keys add-on displays keyboard inputs on the screen, allowing users to visualize the shortcuts being used."
+164,A007,4,downloaded,ROOT,nsubjpass auxpass,themes be,Additional themes can be downloaded through Extensions.
+170,A007,8,recommended,ROOT,nsubjpass auxpass,keyboard is,A keyboard with a dedicated numeric keypad is recommended for 3D work.
+171,A007,5,used,ROOT,nsubjpass auxpass,button is,The middle mouse button is used to navigate around objects in the 3D Viewport.
+174,A007,5,used,ROOT,nsubjpass auxpass,tablet be,A graphics tablet can be used for tasks such as sculpting and texturing.
+175,A007,5,performed,ROOT,nsubjpass auxpass,tasks be,These tasks can also be performed using a mouse.
+188,A007,5,recommended,ROOT,auxpass,is,Using only the GPU is recommended as an initial configuration.
+197,A007,3,configured,ROOT,nsubjpass auxpass,Blender be,Blender can be configured to work with external image and text editors.
+204,A007,7,configured,ROOT,nsubjpass auxpass,editor be,An external text editor can also be configured for scripting tasks.
+206,A007,4,recommended,ROOT,nsubjpass auxpass,saving is,Explicitly saving preferences is recommended to prevent configuration changes from being lost if Blender crashes.
+206,A007,11,lost,pcomp,auxpass,being,Explicitly saving preferences is recommended to prevent configuration changes from being lost if Blender crashes.
+228,A008,6,configured,ROOT,nsubjpass auxpass,preferences been,"Once the audio preferences have been configured, create audio tracks and select the appropriate inputs for each track."
+243,A010,9,arranged,relcl,nsubjpass auxpass,that be,"Each scene can contain multiple sources that can be arranged, resized, and layered."
+248,A010,12,added,advcl,nsubjpass auxpass,sources are,A newly created scene does not display any content until sources are added.
+260,A010,6,added,advcl,nsubjpass auxpass,camera been,"If the camera has already been added to OBS Studio, select Add Existing and choose the corresponding source instead of creating a new one."
+271,A010,3,repositioned,ROOT,nsubjpass auxpass,Sources be,Sources can be repositioned and resized within a scene.
+279,A010,7,moved,pcomp,auxpass,being,Locking a source prevents it from being moved accidentally.
+280,A010,2,arranged,ROOT,nsubjpass auxpass,Sources are,Sources are arranged in layers according to their order in the Sources panel.
+281,A010,6,displayed,ROOT,nsubjpass auxpass,Sources are,Sources higher in the list are displayed in front of sources lower in the list.
+286,A010,6,moved,ccomp,nsubjpass auxpass,sources be,Grouping allows multiple sources to be moved together as a single element.
+295,A010,8,repositioned,ROOT,nsubjpass auxpass,sources be,The sources within the group can now be repositioned together without moving each source individually.
+303,A011,3,used,ROOT,nsubjpass auxpass,Curves be,"Curves can be used to create objects such as wires, cords, ropes, vines, hair, pipes, and tubes."
+304,A011,6,edited,ROOT,nsubjpass auxpass,curves are,"Unlike mesh objects, curves are edited using control points and handles rather than vertices, edges, and faces."
+323,A011,3,configured,advcl,nsubjpass auxpass,Blender is,"If Blender is configured to use right-click selection, use Ctrl + Left-click instead."
+332,A011,11,adjusted,advcl,nsubjpass auxpass,handles are,Handle types determine how the curve behaves when its handles are adjusted.
+351,A011,12,displayed,ccomp,nsubjpass auxpass,portions are,The Fill Mode setting determines which portions of the curve geometry are displayed.
+377,A011,12,enabled,ccomp,nsubjpass auxpass,extension is,Open the Add-ons tab and ensure that the extension is enabled.
+411,A012,4,required,ROOT,nsubjpass auxpass,instrument is,A virtual instrument is required to generate sound from the incoming MIDI notes.
+426,A012,10,recorded,advcl,nsubjpass auxpass,notes are,MIDI overdub preserves previously recorded notes when additional notes are recorded during subsequent passes.
+469,A012,16,balanced,advcl,nsubjpass auxpass,instruments are,Adjust the levels of the individual tracks while listening to playback until the instruments are appropriately balanced.
+472,A013,4,enabled,ROOT,nsubjpass auxpass,text is,Ghost text is automatically enabled after you install the GitHub Copilot extension and sign in to GitHub Copilot.
+492,A013,4,applied,ROOT,nsubjpass auxpass,changes are,Proposed changes are not applied to your file until you accept them.
+499,A013,4,saved,ROOT,nsubjpass auxpass,conversations are,All chat conversations are saved.
+522,A015,6,applied,ROOT,nsubjpass auxpass,types be,Both types of gradients can be applied and modified using the Fill and Stroke panel and the Gradient tool.
+532,A015,16,displayed,advcl,nsubjpass auxpass,channel is,Select HSL from the color mode drop-down menu if the alpha channel is not displayed.
+542,A015,8,repeated,ccomp,nsubjpass auxpass,gradient is,The Repeat setting determines how the gradient is repeated beyond its endpoints.
+543,A015,5,repeated,ROOT,nsubjpass nsubjpass auxpass,None gradient is,None The gradient is not repeated.
+554,A015,5,selected,ROOT,nsubjpass auxpass,stops be,Gradient stops can also be selected by clicking their corresponding colors in the Stops index in the Fill and Stroke panel.
+567,A015,4,introduced,ROOT,nsubjpass auxpass,colors be,Additional colors can be introduced by double-clicking along the gradient path and assigning a color to the new stop.
+568,A015,5,used,ROOT,nsubjpass auxpass,gradient be,A linear gradient can be used to create a gradual color transition across a sky.
+574,A015,5,used,ROOT,nsubjpass auxpass,gradient be,A radial gradient can be used to simulate the appearance of a three-dimensional spherical object.
+582,A015,6,used,ROOT,nsubjpass auxpass,gradient be,A radial gradient can also be used to soften and fade the edges of a graphic.
+592,A016,14,installed,ccomp,nsubjpass auxpass,Git is,"If Visual Studio Code does not recognize Git commands, verify that Git is installed on your computer and that the required directories are included in the Windows PATH environment variable."
+592,A016,24,included,conj,nsubjpass auxpass,directories are,"If Visual Studio Code does not recognize Git commands, verify that Git is installed on your computer and that the required directories are included in the Windows PATH environment variable."
+616,A016,13,configured,ROOT,nsubjpass auxpass,Git been,"If the terminal displays the installed Git version, Git has been successfully configured and is recognized by Visual Studio Code."
+616,A016,16,recognized,conj,auxpass,is,"If the terminal displays the installed Git version, Git has been successfully configured and is recognized by Visual Studio Code."
+617,A017,15,disabled,advcl,nsubjpass auxpass,device is,"The Error opening sound device message in Audacity may occur when an audio device is disabled, another application has exclusive control of the device, or the selected audio host is incompatible with the device."
+622,A017,4,disabled,advcl,nsubjpass auxpass,device is,"If the device is disabled, right-click it and select Enable."
+641,A017,7,selected,ccomp,nsubjpass auxpass,device is,Verify that the correct audio device is selected in Audacity.
+646,A018,6,recommended,ROOT,nsubjpass auxpass,Backing is,Backing up your Zotero data is recommended even if you sync your data online.
+660,A018,5,lost,advcl,nsubjpass auxpass,data is,"If your Zotero data is lost or damaged, you can restore it from your backup."
+661,A018,4,closed,ccomp,nsubjpass auxpass,Zotero is,Make sure Zotero is closed.
+669,A018,9,restored,ccomp,nsubjpass auxpass,data been,Open Zotero and verify that your data has been restored to the state it was in at the time of your last backup.
+670,A019,24,reported,ccomp,nsubjpass auxpass,it been,"Before reporting a bug in Blender, verify that the issue still exists in the latest version, check whether it has already been reported, and identify the conditions under which it occurs."
+677,A019,6,fixed,ROOT,nsubjpass auxpass,bug been,The bug may have already been fixed in a newer version of Blender.
+691,A019,16,reproduced,ccomp,nsubjpass auxpass,issue be,Save the simplified scene as a .blend file and verify that the issue can still be reproduced.
+693,A019,5,required,ROOT,nsubjpass auxpass,account is,A developer portal account is required to submit a bug report.
+706,A019,17,simplified,relcl,nsubjpass auxpass,that been,Base the reproduction steps on the default startup scene or an attached Blender file that has been simplified as much as possible.
+728,A020,7,exported,advcl,nsubjpass auxpass,image is,"When an image containing transparent areas is exported as a JPEG, GIMP flattens the image and replaces the transparent areas with a solid background color."
+741,A020,11,exported,pcomp,auxpass,being,A missing or damaged plugin may prevent an image from being exported.
+746,A020,4,restored,ROOT,nsubjpass auxpass,plugin be,The plugin must be restored for the export function to work correctly.
+767,H001,6,created,ROOT,nsubjpass auxpass,item be,"No start menu item will be created and no blend-file association will be registered, but there is also no need for administrator rights."
+767,H001,15,registered,conj,nsubjpass auxpass,association be,"No start menu item will be created and no blend-file association will be registered, but there is also no need for administrator rights."
+771,H001,3,installed,ROOT,nsubjpass auxpass,Blender be,Blender can be installed from the Microsoft Store by searching for Blender in the Microsoft Store and installing it.
+772,H001,7,launched,ROOT,nsubjpass auxpass,Blender be,"After installation, Blender can now be launched from the Windows Start menu."
+775,H001,6,released,advcl,nsubjpass auxpass,update is,"When an update for Blender is released, it can be downloaded directly from the Blender website."
+775,H001,11,downloaded,ROOT,nsubjpass auxpass,it be,"When an update for Blender is released, it can be downloaded directly from the Blender website."
+776,H001,6,run,ROOT,nsubjpass auxpass,installer be,The Windows installer can then be run to install the updated version of Blender.
+778,H001,6,released,advcl,nsubjpass auxpass,update is,"When an update for Blender is released, it can be downloaded directly from the Blender website and extracted to the desired folder, where you can double-click the executable to run Blender."
+778,H001,11,downloaded,ROOT,nsubjpass auxpass,it be,"When an update for Blender is released, it can be downloaded directly from the Blender website and extracted to the desired folder, where you can double-click the executable to run Blender."
+782,H001,15,downloaded,ROOT,nsubjpass auxpass,it be,"When an update for Blender is available on the Microsoft Store, it will be downloaded and installed automatically."
+836,H004,15,built,ccomp,nsubjpass auxpass,packages are,"Unofficial packages are also available for various distros, but note that such packages are built by third parties, and we can only provide support for the official tarball and zotero-deb."
+837,H004,9,sandboxed,ROOT,nsubjpass auxpass,packages be,"In particular, third-party packages may be sandboxed, breaking various functionality."
+865,H006,5,accessed,ROOT,nsubjpass auxpass,dialog be,The Preferences dialog can be accessed using the Edit Menu (or by using the shortcut Ctrl + P).
+866,H006,7,found,ROOT,nsubjpass auxpass,Preferences be,"On a Mac, Preferences can be found under the Audacity Menu or its shortcut ⌘ + ,."
+867,H006,4,split,ROOT,nsubjpass auxpass,dialog is,The Preferences dialog is split into a number of sections each with its own dialog page.
+868,H006,7,made,relcl,nsubjpass auxpass,that be,"There are many settings that can be made in your Preferences, so do take some time to explore and understand these."
+870,H006,4,used,ROOT,nsubjpass auxpass,Menu be,"Transport Menu can be used to control Hear other tracks during recording (overdub), Enable audible input monitoring and Sound Activated Recording."
+876,H007,11,grouped,ROOT,nsubjpass auxpass,options are,"At the left of the editor, the available options are grouped into sections."
+878,H007,3,managed,ROOT,nsubjpass auxpass,preferences are,Default preferences are managed from the ☰ menu in the preferences window.
+879,H007,6,saved,ccomp,auxpass,are,"By default changes to preferences are saved on exit, this allows changes to the keymap and Quick Favorites menu to be stored and used between Blender Sessions."
+879,H007,22,stored,ccomp,nsubjpass auxpass,changes be,"By default changes to preferences are saved on exit, this allows changes to the keymap and Quick Favorites menu to be stored and used between Blender Sessions."
+880,H007,8,shown,ROOT,nsubjpass auxpass,button is,"When disabled, a Save Preferences button is shown to manually perform the operation."
+882,H007,11,disabled,ROOT,nsubjpass auxpass,save be,"After running Load Factory Preferences, auto-save will be disabled for the current session."
+887,H007,3,reverted,ROOT,nsubjpass auxpass,These be,These must be reverted through File ‣ Defaults.
+889,H007,6,highlighted,ccomp,nsubjpass auxpass,categories are,"Matching categories and panel headers are highlighted, this makes it easy to locate specific settings in large sections."
+892,H007,8,excluded,ROOT,nsubjpass auxpass,Extensions are,"The Extensions and Add-ons sections are excluded from this filter, as they provide their own search functionality."
+894,H007,11,stored,ccomp,nsubjpass auxpass,preferences are,See the directory layout section to see where your preferences are stored.
+902,H008,5,turned,xcomp,auxpass,be,This option needs to be turned on (ticked) if you wish to use REAPER for recording.
+904,H008,22,used,ccomp,auxpass,be,"In this example, eight inputs are available, allowing up to eightmicrophones or lines (in any combination) to be used simultaneously for recording."
+908,H008,12,processed,ccomp,nsubjpass auxpass,threads be,Audio ThreadPriorityAssigning a higher priority will ensure that audio threads will be processed ahead ofother threads (e.g. graphics).
+910,H009,47,set,ROOT,nsubjpass auxpass,Language be,"In the unlikely event that language detection fails, or if you want to use a different language, the easiest way is to change the language used in the Interface Preferences: Edit → Preferences, then go to the Interface section; Language can be set at the top."
+930,H010,5,used,ROOT,nsubjpass auxpass,buttons be,The arrow buttons can be used to change the order.
+937,H010,4,listed,relcl,nsubjpass auxpass,that is,A Source that is listed above another Source in the list will be on top and might hide what's beneath it.
+939,H010,4,selected,advcl,nsubjpass auxpass,Source is,"When a Source is selected in the Sources list, you will see a red box that shows up around it."
+940,H010,9,used,conj,auxpass,be,"This is the bounding box, and can be used to position sources within the preview as well as make the source larger or smaller."
+942,H010,11,cropped,ccomp,nsubjpass auxpass,it being,The edges will change to green to show it's being cropped.
+946,H010,10,discussed,relcl,nsubjpass auxpass,which is,"This is also how you access filters, which is discussed in the very next section!"
+949,H011,5,determined,ROOT,nsubjpass auxpass,shape is,Each spline's shape is determined by its Control Points.
+951,H011,2,made,ROOT,nsubjpass auxpass,Splines are,"Splines are made up of control points, which connect to form the spline."
+952,H011,4,selected,ROOT,nsubjpass auxpass,points be,Control points can be selected and transformed to adjust the spline's shape.
+955,H011,2,used,ROOT,nsubjpass auxpass,They are,They are used when converting meshes to curves for accurate representation of the original mesh.
+964,H011,5,selected,advcl,nsubjpass auxpass,point is,"When a control point is selected, its handles are highlighted in red, altering their usual color."
+964,H011,10,highlighted,ROOT,nsubjpass auxpass,handles are,"When a control point is selected, its handles are highlighted in red, altering their usual color."
+965,H011,17,confused,ccomp,nsubjpass auxpass,which be,"For example, Vector handles (normally green) appear yellow when selected, which can be confused with Automatic handles."
+973,H011,14,derived,ccomp,nsubjpass auxpass,direction is,The advantage over Bézier curves is that the direction in each control point is derived from the previous and next point.
+977,H011,4,based,ROOT,nsubjpass auxpass,setup is,The fur setup is based on Geometry Nodes and built with Hair Node Groups that come with Blender as bundled assets.
+979,H012,20,set,conj,nsubjpass auxpass,it is,"You have a number of options for recording MIDI, depending on what equipment you have and how it is set up."
+985,H012,7,played,ROOT,nsubjpass auxpass,MIDIKeyboard be,"REAPER's Virtual MIDIKeyboard, can be played usingyour mouse or PC keyboard."
+986,H012,2,displayed,ROOT,nsubjpass auxpass,Thiskeyboard is,"Thiskeyboard is displayed using thecommand View, Virtual MIDIKeyboard."
+987,H012,6,used,ROOT,nsubjpass nsubjpass auxpass,keys AltB be,The shortcut keys AltB can be used to toggle displayon and off.
+989,H012,19,connected,ccomp,nsubjpass auxpass,devices be,"However, you can use a MIDI patch bay to work round this restrictionby allowing multiple devices to be connected."
+993,H012,6,connected,ccomp,nsubjpass auxpass,keyboard is,"Ensure that your MIDI keyboard is connected to the computer, MIDI Input of your sound card or AudioDevice and that it is switched on."
+993,H012,23,switched,conj,nsubjpass auxpass,it is,"Ensure that your MIDI keyboard is connected to the computer, MIDI Input of your sound card or AudioDevice and that it is switched on."
+1016,H012,11,recorded,ROOT,nsubjpass auxpass,sounds are,With Audio theactual sounds made by the instrument or voice are recorded.
+1019,H012,7,fed,advcl,nsubjpass auxpass,instructions are,The music iscreated when those instructions are fed to a synthesizer.
+1021,H012,11,included,ROOT,nsubjpass auxpass,items be,"Despite these differences, both audio and MIDI items can be included on the same track."
+1056,H013,14,enabled,ccomp,nsubjpass auxpass,github.copilot.nextEditSuggestions.enabled is,"To use next edit suggestions (Copilot NES), verify that github.copilot.nextEditSuggestions.enabled is enabled."
+1060,H013,9,located,ccomp,nsubjpass auxpass,suggestion is,"The arrow indicates where the next edit suggestion is located, relative to your current cursor position."
+1062,H013,6,indicated,ROOT,nsubjpass auxpass,suggestions are,"By default, edit suggestions are indicated by the gutter arrow and the code changes are shown in the editor."
+1062,H013,16,shown,conj,nsubjpass auxpass,changes are,"By default, edit suggestions are indicated by the gutter arrow and the code changes are shown in the editor."
+1087,H013,8,trained,ROOT,nsubjpass auxpass,Models are,Different Large Language Models (LLMs) are trained on different types of data and might have different capabilities and strengths.
+1119,H013,26,shown,ROOT,nsubjpass auxpass,suggestions are,"auto (default): show larger edit suggestions side-by-side if there is enough space in the viewport, otherwise the suggestions are shown below the relevant code."
+1141,H015,5,activated,ROOT,nsubjpass auxpass,Tool be,The Gradient Tool can be activated in the tool bar.
+1144,H015,19,connected,relcl,nsubjpass auxpass,which are,"There will now appear two new handles on the object, one square, one circular, which are connected by a blue line."
+1158,H015,15,selected,ROOT,nsubjpass auxpass,button be,"For this, the button for radial gradients in the tool controls bar must be selected."
+1159,H015,14,symbolized,ROOT,nsubjpass auxpass,gradient is,"When an object has a radial gradient applied to it, the gradient is symbolized not by a straight line, but by an angle, that has a square handle in the middle, and two circular handles at the end of its arms."
+1167,H016,5,found,advcl,nsubjpass auxpass,command is,"If the command isn't found, follow the Git installation prerequisites, then restart VS Code."
+1182,H016,5,committed,advcl,nsubjpass auxpass,file is,"If the file is already committed, keep it tracked or use the procedure below to stop tracking it."
+1196,H016,12,ignored,conj,auxpass,is,"After the commit, your local file remains on disk and is ignored."
+1223,H016,11,mounted,conj,nsubjpass auxpass,drive is,"Check filesystem permissions, ownership, and whether the drive is mounted read-only."
+1278,H017,29,replaced,relcl,nsubjpass auxpass,xxxx is,"Error opening recording device - Error code -xxxx this means there is a problem with your Audacity, operating system or sound device recording settings, where xxxx is replaced by a numeric code see here for details."
+1279,H017,7,associated,relcl,nsubjpass auxpass,that is,this is a generic message that is associated with a failure to start the audio playback stream.
+1282,H017,19,enabled,advcl,nsubjpass auxpass,one is,The recording device message most commonly occurs on Windows when one of the sound device inputs is not properly enabled or otherwise cannot respond to Audacity's request to start recording.
+1285,H018,68,restored,advcl,nsubjpass auxpass,changes be,"While syncing is a great way to make sure you can restore your libraries if something happens to your computer, it's not a complete substitute for a proper backup: the Zotero servers only store the most recent version of your libraries, and it takes just a single (possibly automatic) sync to change the server copy (though some inadvertent changes can be restored from Zotero's automatic backups)."
+1290,H018,28,included,conj,auxpass,be,"Note that if you're using “download files as needed” for file syncing, your attachment files may not all exist locally and may not be included in a backup."
+1295,H019,10,taken,ROOT,nsubjpass auxpass,steps be,"Before reporting a bug, some basic steps should be taken to ensure that you are reporting a real issue."
+1298,H019,6,caused,ROOT,nsubjpass auxpass,crashes be,Many crashes and errors may be caused by bad settings or add-ons that have not been updated to work with the newest release of Blender.
+1298,H019,18,updated,relcl,nsubjpass auxpass,that been,Many crashes and errors may be caused by bad settings or add-ons that have not been updated to work with the newest release of Blender.
+1299,H019,17,required,ROOT,nsubjpass auxpass,you be,"If this is your first time using one of the Blender Projects sites, you will be required to register a new Blender ID before you can file a bug report."
+1301,H019,2,recommended,ROOT,nsubjpass auxpass,It is,It is recommended to initiate your bug report from within Blender.
+1310,H019,4,attached,ROOT,nsubjpass auxpass,Videos be,"Videos can also be attached, but please only do so if it is absolutely required to show the issue."
+1310,H019,15,required,advcl,nsubjpass auxpass,it is,"Videos can also be attached, but please only do so if it is absolutely required to show the issue."
+1322,H019,4,attached,ROOT,nsubjpass auxpass,Videos be,"Videos can also be attached, but please only do so if it is absolutely required to show the issue."
+1322,H019,15,required,advcl,nsubjpass auxpass,it is,"Videos can also be attached, but please only do so if it is absolutely required to show the issue."

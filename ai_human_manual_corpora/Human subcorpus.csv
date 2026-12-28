@@ -1,0 +1,829 @@
+﻿"ID","Pair_ID","Software","Task","Author","Text"
+"H001","P001","Blender","Installation","Human","Installing on Windows
+Check the Downloading Blender page to find the minimum requirements and the different versions that are available for Blender (if you have not done so yet).
+
+Download the zip-file or Windows Installer File.
+
+Important
+
+Blender supports both x64 and arm64 architectures on Windows. Make sure to download a variant that is compatible with your CPU’s architecture.
+
+Install from Windows Installer File
+The Windows installer will let you choose an installation folder, and will create an entry in the start menu as well as associate blend-files with Blender. It requires administrator rights.
+
+Install from Zip
+When choosing the zip-file, you have to manually extract Blender to the desired folder, where you can double-click the executable to run Blender.
+
+No start menu item will be created and no blend-file association will be registered, but there is also no need for administrator rights. You can register the file association manually by clicking Register on the System tab of the Preferences. Alternatively, you can run blender -r from the Command Line.
+
+To make the installation and configuration fully self-contained, set up a Portable Installation.
+
+Install from Microsoft Store
+Blender can be installed from the Microsoft Store by searching for Blender in the Microsoft Store and installing it.
+
+After installation, Blender can now be launched from the Windows Start menu.
+
+Updating on Windows
+On Windows there are a few ways to update Blender. This section covers the most common approaches.
+
+Updating from a Windows Installer File
+When an update for Blender is released, it can be downloaded directly from the Blender website. The Windows installer can then be run to install the updated version of Blender. To remove a previously installed version of Blender, use Windows settings or control panel to uninstall the desired version.
+
+Updating from a Zip
+When an update for Blender is released, it can be downloaded directly from the Blender website and extracted to the desired folder, where you can double-click the executable to run Blender. For more information on creating a portable version of Blender, see the section Install from Zip.
+
+Note, you do not have to overwrite your existing Blender installation. It’s perfectly possible to have multiple versions installed side by side.
+
+Updating from the Microsoft Store
+When an update for Blender is available on the Microsoft Store, it will be downloaded and installed automatically."
+"H002","P002","Reaper","Installation","Human","1.1 Downloading REAPERTo download REAPER, visit the download page http://www.cockos.com/reaper/download.php. Read the on-screen information carefully (especially about 32 bit and 64-bit) and be sure to select the correct version for yourcomputer. If you keep the program for more than 60 days then you must purchase a license. To purchase yourREAPER license, go to http://www.cockos.com/reaper/purchase.phpAfter downloading you will need to install the program. There are differences in the installation process forMacOS (Mac) and for Windows (PC).
+
+1.3 Installing REAPER on a Windows PCTo install REAPER on a PC withWindows you should follow thissequence:1. In Windows Explorer, findthe install file. The filename includes the currentversion number, e.g.reaper70-install.exe.2. Double click on this file tostart the install program.3. Click the I Agree button toaccept the conditions andcontinue.4. For a normal install, acceptthe default folder offered toyou (but see note below) -for example, C:\ProgramFiles\REAPER (x64).5. If you need to, enable thePortable install option(see note below), then clickNext.6. Select which elements you wish to install (if in doubt accept the default settings - see also section 1.4below) and click on Install.7. Wait while the program installs. When prompted, click on Close to close the Install program. You will beasked if you wish to run the program now: in this case, choose No.8. Follow any other on-screen instructions"
+"H003","P003","VS Code","Installation","Human","Download and install Visual Studio Code
+
+Install Visual Studio Code on Windows, macOS, or Linux, then open the application and choose where to start.
+
+AI features are optional. You don't need an account to use the core editor.
+
+Already installed? Get to know VS Code or go directly to a hands-on starting path.
+
+Install VS Code
+Review the system requirements before installing. On a managed device, check your organization's installation policies or contact your administrator.
+
+Windows
+Download the Windows User Installer (.exe).
+Run the installer and follow the prompts.
+Open VS Code from the Start menu.
+User setup doesn't require administrator permissions. For System setup, ZIP archives, or command-line setup, see the Windows installation guide.
+
+The download page provides Stable builds. To try upcoming changes, install Insiders, which runs alongside Stable.
+
+For installation and update troubleshooting, see the VS Code FAQ.
+
+Open your code
+Select File > Open Folder to open an existing project folder or a new folder you created. You can also clone a repository. When the folder and its files appear in the Explorer, your project is open.
+
+If prompted, only trust projects from sources you know. Workspace Trust lets you browse unfamiliar projects in Restricted Mode.
+
+Enable AI features
+To try AI, follow the GitHub Copilot setup guide, which covers sign-in, account access, and usage. For other providers and access options, explore AI in VS Code. Your organization might restrict the available AI features."
+"H004","P004","Zotero","Installation","Human","Installation Instructions
+Where do I download Zotero?#
+You can download Zotero on the Zotero download page. Be sure to also install the Zotero Connector for your browser.
+
+How do I install Zotero?#
+Mac#
+Open the .dmg you downloaded and drag Zotero to the Applications folder. You can then run Zotero from Spotlight, Launchpad, or the Applications folder and add it to your Dock like any other program.
+
+After installing Zotero, you can eject and delete the .dmg file.
+
+Windows#
+Run the setup program you downloaded.
+
+Linux#
+Official Tarball#
+Download the tarball, extract the contents, and run zotero from that directory to start Zotero.
+
+For Ubuntu and other distros that support .desktop files, the tarball includes a .desktop file that can be used to add Zotero to the launcher:
+
+Move the extracted directory to a location of your choice (e.g., /opt/zotero).
+Run the set_launcher_icon script from a terminal to update the .desktop file for that location. .desktop files require absolute paths for icons, so set_launcher_icon replaces the icon path with the current location of the icon based on where you’ve placed the directory.
+Symlink zotero.desktop into ~/.local/share/applications/ (e.g., ln -s /opt/zotero/zotero.desktop ~/.local/share/applications/zotero.desktop)
+Zotero should then appear either in your launcher or in the applications list when you click the grid icon (“Show Applications”), from which you can drag it to the launcher.
+
+You may need to re-run set_launcher_icon after certain Zotero updates. If something isn’t working, it may help to remove the current symlink (~/.local/share/applications/zotero.desktop), wait a few seconds for Zotero to disappear from the launcher, and recreate it.
+
+Debian/Ubuntu-based Distros#
+A longtime community member maintains zotero-deb, a lightweight wrapper for the official tarball that uses apt for installation and updates. If you’re not comfortable installing tarballs or are having trouble following the above instructions, this is what we recommend using.
+
+Other Packages#
+Unofficial packages are also available for various distros, but note that such packages are built by third parties, and we can only provide support for the official tarball and zotero-deb. In particular, third-party packages may be sandboxed, breaking various functionality.
+
+Chromebook#
+To set up Zotero on a Chromebook, see Installing on a Chromebook.
+
+How do I upgrade to a new version?#
+Zotero should update itself automatically by default, or you can go to the Help menu and select “Check for Updates…” to check for updates manually. You can also always manually install a new version of Zotero over your existing version without losing any data.
+
+Troubleshooting#
+If you’re running older software, check the system requirements to be sure Zotero is compatible with your system.
+
+If something still isn’t working, let us know in the Zotero Forums."
+"H005","P005","Inkscape","Installation","Human","Download Inkscape for Windows
+Download Inkscape to draw, edit and export vector graphics on Windows. The editor includes shape and path tools, typography, layers and SVG editing. It is free software, with no trial timer or subscription.
+
+Choose the architecture before the package
+Open Settings → System → About and read System type. An x64 processor normally uses the x64 build. Windows on Arm devices use the ARM64 build when available. “64-bit Windows” alone does not distinguish the two architectures.
+
+Package	Use it for	Check first
+MSI installer	A conventional Windows installation or managed deployment	Architecture, installation permissions and existing package type
+EXE installer	An interactive setup workflow where that release offers an EXE	Do not assume every architecture offers the same formats
+Compressed 7z archive	A separate folder or side-by-side version	Extract the entire archive; preserve its bundled subfolders
+Install and open the editor
+Save open documents and close Inkscape.
+Check the downloaded file's package type and architecture. If an existing installation uses another package type, follow the package's removal and upgrade instructions before switching.
+Run the installer, or extract the complete archive into an empty folder. Keep the default components unless you have a specific deployment requirement.
+Start Inkscape and open Help → About Inkscape to confirm the version.
+Create a small drawing, save it as SVG, reopen it and export a PNG. These are useful checks for your own installation.
+Version and compatibility
+Inkscape 1.4.4 is a maintenance release dated May 6, 2026 and includes Windows on Arm packages. Package availability can differ by architecture. See the release overview and Windows requirements before choosing a build."
+"H006","P006","Audacity","Configuration and Setting","Human","Audacity Setup and Configuration
+
+For many users, Audacity will just work ""out of the box"", and you can immediately begin playing or recording using the system-default playback and recording devices. However, because there are so many different types of computers and ways to configure them, some users may need to set up Audacity the first time they use it.
+
+Setting Your Audacity Preferences
+The main place to set up Audacity and customize it to work the way that you require is to use Audacity's Preferences dialog screens.
+
+Preferences let you change most of the default behaviors of Audacity. The Preferences dialog can be accessed using the Edit Menu (or by using the shortcut Ctrl + P). On a Mac, Preferences can be found under the Audacity Menu or its shortcut ⌘ + ,. The Preferences dialog is split into a number of sections each with its own dialog page. There are many settings that can be made in your Preferences, so do take some time to explore and understand these.
+
+The image below shows an example of the Audio Setup section of the Preferences dialog, showing default settings for Host and Channels.
+
+Accessed by: Edit > Preferences > Audio Settings    (on a Mac Audacity > Preferences > Audio Settings )
+
+Changing settings with Audacity's toolbars and menus
+Some of the more commonly used settings can be changed and reset from the main Audacity Window:
+
+Audio Setup Toolbar can be used to change the recording and playback devices, the recording host and the number of channels
+Selection Toolbar can be used to change the Selection Format units
+Transport Menu can be used to control Hear other tracks during recording (overdub), Enable audible input monitoring and Sound Activated Recording.
+Using these can be quicker than accessing the preferences dialog to change these settings.
+
+You can also reset Audacity settings to their factory-shipped state. This may occasionally fix unexpected or unwanted behavior."
+"H007","P007","Blender","Configuration and Setting","Human","This chapter explains how to change Blender’s default configuration with the Preferences editor.
+
+The Blender Preferences contains settings to control how Blender behaves. At the left of the editor, the available options are grouped into sections. A search field above the section list allows filtering preferences by name.
+
+Managing Preferences
+Default preferences are managed from the ☰ menu in the preferences window.
+
+The following items are available in this menu:
+
+Auto-Save Preferences
+By default changes to preferences are saved on exit, this allows changes to the keymap and Quick Favorites menu to be stored and used between Blender Sessions.
+
+When disabled, a Save Preferences button is shown to manually perform the operation.
+
+Revert to Saved Preferences
+Undoes any unsaved modifications, loading the previously saved state.
+
+Load Factory Preferences
+Completely undo all the modifications made to the preferences, resetting to the state used before making customizations.
+
+Note
+
+After running Load Factory Preferences, auto-save will be disabled for the current session.
+
+This allows you to switch back to the factory settings for testing or following tutorials for example, without the risk of accidentally auto-saving over the preferences you have manually configured.
+
+If you wish to save these as your preferences, run Save Preferences manually.
+
+Note
+
+This only resets the preferences and will not affect settings stored in the startup file. This includes app templates, area locations, and any Blender properties not part of the preferences.
+
+These must be reverted through File ‣ Defaults.
+
+Searching Preferences
+The search field at the top of the Preferences editor filters sections and panels based on the entered text.
+
+Matching categories and panel headers are highlighted, this makes it easy to locate specific settings in large sections.
+
+Ctrl-F focuses the search field.
+
+Alt-F clears the search text.
+
+Note
+
+The Extensions and Add-ons sections are excluded from this filter, as they provide their own search functionality.
+
+Tip
+
+It can be valuable to make a backup of your preferences in the event that you lose your configuration.
+
+See the directory layout section to see where your preferences are stored."
+"H008","P008","Reaper","Configuration and Setting","Human","1.15.1 Setting Up For Audio (PC Windows)To set up your AudioDevice, first chooseOptions, Preferencesfrom REAPER's Main Menu,then under Audio selectDevice.If using the PC's internalsound card, get to know itscontrol software (openedfrom the Windows ControlPanel). This can preventpreviously recordedmaterial from being mixedback in and re-recordedwith new material whennew tracks are overlaid. Ifyour sound card includesits own ASIO drivers thenthese are usuallypreferred. On the AudioDevice Preferences screen,you should set thefollowing options:
+
+Item CommentAudio System The other items on this screen will vary with the audio system selected. Choose ASIOand ASIO drivers if they are available for your sound card or Firewire or USB device.Otherwise, WASAPI or WaveOut will usually give better performance than will theDirect Sound setting: you might need to set WASAPI to Exclusive mode.Enable Inputs This option needs to be turned on (ticked) if you wish to use REAPER for recording.Input Range If your device has multiple inputs (up to 512), specify the first and last that you want tobe available. In this example, eight inputs are available, allowing up to eightmicrophones or lines (in any combination) to be used simultaneously for recording.Output Range If your device has multiple outputs (up to 512), specify the first and last that you wishto be available. Usually, your MASTER bus will direct output to a single pair of outputs,but you can use the others also if you wish.Request samplerate/block sizeTick these to set sample rate and block size for your audio device here (generallypreferred), or leave these blank if you wish to use your sound card's own controlsoftware to set these. If unsure, start with 44100 and 512.ASIOConfigurationIf your sound card/audio device uses ASIO drivers, then clicking this button will giveyou direct access to the control software for your sound card/audio device.Audio ThreadPriorityAssigning a higher priority will ensure that audio threads will be processed ahead ofother threads (e.g. graphics)."
+"H009","P009","GIMP","Configuration and Setting","Human","1.1. Changing the Language
+GIMP automatically detects and uses the system language. In the unlikely event that language detection fails, or if you want to use a different language, the easiest way is to change the language used in the Interface Preferences: Edit → Preferences, then go to the Interface section; Language can be set at the top.
+
+If you prefer to change language by setting environment variables, you can use:
+
+Under Linux
+In LINUX: in console mode, type LANGUAGE=en gimp or LANG=en gimp replacing en with fr, de, etc. according to the language you want. Background: Using LANGUAGE=en sets an environment variable for the executed program gimp.
+
+Under Windows
+Control Panel → System → Advanced → Environment button in “System Variables” area: Add button: Enter LANG for Name and fr, de, etc. for Value. Watch out! You have to click OK three successive times to validate your choice.
+
+If you change languages often, you can create a batch file to change the language. Open NotePad. Type the following commands (for French for instance):
+
+set lang=fr
+start gimp-3.2.exe
+
+Save this file as GIMP-FR.BAT (or another name, but always with a .BAT extension). Create a shortcut and drag it to your desktop.
+
+Under Apple macOS
+From System Settings, click General in the sidebar. Then select Language & Region. The desired language should be the first in the list.
+
+Another GIMP Instance
+You can use command line parameter -n to run multiple instances of GIMP. For example, gimp-3.2 starts GIMP in the default system language, and LANGUAGE=en gimp-3.2 -n starts another instance of GIMP in English. This can be very useful for translators."
+"H010","P010","OBS Studio","Configuration and Setting","Human","Scenes and Sources
+
+Scenes and Source
+
+Scenes and Sources are the meat of OBS Studio. These are where you set up your stream layout, add your games, webcams, and any other devices or media that you want in the output.
+
+Right click in the box under Scenes (or use the plus at the bottom) to add a scene if there are none listed yet. You can create as many Scenes as you want, and name them to easily distinguish between them. For example: Welcome, Desktop, Game, Break, End. The arrow buttons can be used to change the order. As an important note, all Scenes and Sources are global in OBS Studio, so they can not share a name. This means if you name a source Game, you can't have a Scene with the name Game.
+
+Once you have created a Scene, right click in the Sources box (or use the plus at the bottom) to add what ever you want to capture. Whether it's a specific window, a capture card or game, image, text or your entire display that you want to capture, there are several different sources available in OBS Studio for you to choose from. Try them out!
+
+Sources List
+
+You can re-align sources in the preview and change their order by using drag and drop in the list, or using the up and down arrow buttons. A Source that is listed above another Source in the list will be on top and might hide what's beneath it. This can also be useful for situations where you want something on top of another source, like a webcam to show over your game play. Any time you see an eye icon, you can click it to show or hide the associated item with it (this applies to filters as well) 
+
+When a Source is selected in the Sources list, you will see a red box that shows up around it. This is the bounding box, and can be used to position sources within the preview as well as make the source larger or smaller.
+
+Source with bounding box
+
+If you need to crop a source, hold the Alt key and drag the bounding box. The edges will change to green to show it's being cropped. You can see both techniques being used here to crop and enlarge only the part of the screen we want to show:
+
+Cropped Source
+
+If you later on change the Base (Canvas) Resolution of OBS Studio, you will have to re-align or re-size the sources. Changing the Output (Scaled) Resolution does not have this effect.
+
+The following Hotkeys are available in the preview to tweak the source position and size:
+
+Hold CTRL to disable Source/Edge snapping
+Hold ALT to enable cropping
+CTRL+F for fit to Screen
+CTRL+S for stretch to Screen
+CTRL+D for center to Screen
+CTRL+R to reset a source size/position
+You can also right-click each source in the list to access further options. This is also how you access filters, which is discussed in the very next section!"
+"H011","P011","Blender","Feature Operation","Human","Curve Structure
+Splines
+Splines are the fundamental components of curve objects, defining their shapes. A curve object can consist of multiple splines, similar to how a mesh object can contain multiple disconnected meshes. Each spline’s shape is determined by its Control Points. Splines come in several types: Poly, Bézier, and NURBS, each with its own algorithm for representing curves, as described in the Spline Types section.
+
+Control Points
+Splines are made up of control points, which connect to form the spline. Control points can be selected and transformed to adjust the spline’s shape. This is analogous to vertices in a mesh object.
+
+See also
+
+Curve Editing
+
+Spline Types
+Poly
+Poly splines are the simplest type, with no interpolation between control points. They are used when converting meshes to curves for accurate representation of the original mesh. While Poly splines are precise, Bézier or NURBS splines are generally preferred for smooth curves.
+
+Bézier
+Bézier splines use control points and handles to define their shape. A curve segment exists between two control points, with the handles controlling the curvature.
+
+In the illustration below, the control points are at the center of the pink lines, while the handles extend outward. The arrows represent the curve normals, indicating direction and tilt.
+
+Handle Types
+Bézier curves support four handle types, which can be changed with V:
+
+Automatic:
+Automatically adjusts handle length and direction for the smoothest curve. Displayed as red handles. Converts to Aligned when moved.
+
+Vector:
+Handles point directly toward adjacent control points, enabling straight lines or sharp corners. Displayed as blue handles. Converts to Free when moved.
+
+Aligned:
+Handles remain on a straight line, ensuring smooth, continuous curves. Displayed as green handles.
+
+Free:
+Handles move independently, allowing for asymmetric curves. Displayed as yellow handles.
+
+Note
+
+When a control point is selected, its handles are highlighted in red, altering their usual color. For example, Vector handles (normally green) appear yellow when selected, which can be confused with Automatic handles.
+
+To disable this effect, adjust the color settings in 3D Viewport ‣ Active Spline under Theme Preferences.
+
+NURBS
+NURBS (Non-Uniform Rational B-Splines) are mathematically precise splines, offering exact shapes. Unlike Bézier curves, which approximate shapes (e.g., a Bézier circle approximates a perfect circle), NURBS can represent exact geometry.
+
+For more information, refer to the Wikipedia page.
+
+Note
+
+If all control points have the same weight, their influences cancel out. Differences in weight cause the curve to move toward or away from specific control points.
+
+Catmull Rom
+Catmull Rom splines are a spline type which generates a smooth curve which passes through all control points. The advantage over Bézier curves is that the direction in each control point is derived from the previous and next point. This makes them less flexible, but since they don’t need to store extra data for the handles Catmull Rom splines are more lightweight. This makes them a good choice for hair curves or generated vegetation.
+
+Curve Primitives
+Empty Hair
+Adds an empty high-performance curves object and automatically:
+
+Assigns the active object as the Surface.
+
+Set the surface object as the parent of the new object.
+
+Adds a Geometry Nodes modifier to deform the curves on the surface.
+
+Fur
+Adds a fur setup to the selected objects. The fur setup is based on Geometry Nodes and built with Hair Node Groups that come with Blender as bundled assets.
+
+See Quick Fur for more information.
+"
+"H012","P012","Reaper","Feature Operation","Human","3.31 Recording MIDIYou have a number of options for recording MIDI, depending on what equipment you have and how it is set up.In every case, however, the principle is the same: You will need to use either REAPER's virtual keyboard or a MIDI input device, such as a keyboard attachedvia a MIDI In port on your sound card or other audio device. You will need to create a track (or assign an existing one) for your MIDI recording. You will need to assign an output device for your track. You will need to assign a Channel for the MIDI item. You will need to turn Input Monitoring on to be able to hear what you are playing.REAPER's Virtual MIDIKeyboard, can be played usingyour mouse or PC keyboard. Thiskeyboard is displayed using thecommand View, Virtual MIDIKeyboard. The shortcut keys AltB can be used to toggle displayon and off.MIDI Ports: MIDI architectureimposes a limit of 16 channels per device. However, you can use a MIDI patch bay to work round this restrictionby allowing multiple devices to be connected. REAPER allows up to 62 MIDI ports for input and 64 for output.Virtual MIDI ports can be defined and used via software such as MIDI Yoke or loopMIDI
+
+Procedure for Recording to a new MIDI Track1. Insert a new track into a project file. Arm this track for recording.2. Ensure that your MIDI keyboard is connected to the computer, MIDI Input of your sound card or AudioDevice and that it is switched on. In this example, we will use the REAPER Virtual MIDI Keyboard. Ifthis is not visible, press Alt B. Right click over any key that you wish to be your centre note.3. Right click on the track’s arm record button Select both Monitor Input and Record Input (Audio orMIDI): Select Input MIDI and choose the Virtual MIDI Keyboard . Select a Source Channels (e.g.channel 1) and a channel for mapped output from the Map output to menu (e.g., also channel 1).4. Make sure the track’soutput goes to themaster, and that themaster output goesto your hardwareaudio outputs.5. Open the FX Windowfor this track. Insert aSynthesizer such asthe VSTi ReaSynth(Cockos). Leave theReaS.ynthparameters at theirdefault settings.6. Press Ctrl R to startrecording. Play asimple tune on theVirtual Keyboard. Use your mouse or PC Keyboard – e.g., zxcvbvcxz will play half a scale up and down.When finished. Press Ctrl R again to stop recording. If prompted, save your media item.See also Recording MIDI from keyboard checklist later in this chapter.In Chapter 13 we will see how your MIDI data can be editedusing REAPER's built in midi editor.Procedure for Playing Back a MIDI ItemPlay the track. As it plays, you can alter the nature andshape of the sound by adjusting the soft synth parameters.When you have found a sound you like, you can click on the+ button in the FXWindow (indicated bythe mouse cursor,shown left) and thenchoose Save Presetto name andSave that set ofparameters. Yournamed preset can berecalled from thepreset drop down listany time. You canuse presets for all FXPlug-ins and Synths.With VSTi synths, youcan also import and export patch/bank files (see above).For more information including troubleshooting, see thesection Recording Thru MIDI Channels
+
+Note: The example above demonstrates an important difference between MIDI and Audio. With Audio theactual sounds made by the instrument or voice are recorded. It is possible to use FX like EQ and Compression toalter how the audio item sounds when played back, but the audio item itself stays the same.With MIDI, you are essentially recording a series of instructions that by themselves have no sound. The music iscreated when those instructions are fed to a synthesizer. By changing the parameters of the synthesizer'ssettings – or even by changing the synthesizer – we are able to produce a completely different sound.Despite these differences, both audio and MIDI items can be included on the same track.Note: Before recording, you can assign sequential input channels to a number of MIDI tracks in one action.Select the tracks, then click on the Input button for any one of them. From the menu, choose first Assigninputs sequentially, then MIDI (sequential inputs or channels), then select the MIDI device, then thechannel selection (e.g. for four tracks, perhaps channels 1 to 4)."
+"H013","P013","VS Code","Feature Operation","Human","Inline suggestions from GitHub Copilot in VS Code
+
+Copy as Markdown
+
+Use inline suggestions when you want to keep writing code yourself, with help completing code, comments, or tests and making related edits. GitHub Copilot suggests changes in the editor as you type. You review each suggestion and decide whether to accept it, accept part of it, or keep typing.
+
+Copilot uses your existing code as context for two kinds of suggestions:
+
+Ghost text suggestions: Dimmed text at your cursor suggests how to complete the code you're writing.
+
+Next edit suggestions: Based on your recent edits, Copilot suggests another change and where to make it.
+
+You don't need to start a chat for inline suggestions. You can also combine them with chat and agents as your task changes.
+
+Prerequisites
+Visual Studio Code installed on your machine. Follow these steps to set up VS Code.
+Access to a GitHub Copilot subscription. Follow these steps to set up GitHub Copilot. You can set up Copilot Free to get a monthly allowance of inline suggestions and AI credits.
+Ghost text suggestions
+Getting your first suggestions
+Copilot offers dimmed ghost text suggestions as you type: sometimes the completion of the current line, sometimes a whole new block of code.
+
+Try completing a small JavaScript function in a temporary file. Suggestions vary, so check the behavior rather than expecting an exact implementation.
+
+Create and save a file named inline-suggestions-practice.js in a temporary folder. Add this comment and function stub:
+
+
+// Sum the numbers in the array. Return 0 for an empty array.
+function sumNumbers(numbers) {}
+Place the cursor after the opening { and press Enter to start a line inside the function. Pause for a suggestion.
+
+If no suggestion appears, run Trigger Inline Suggestion from the Command Palette (Ctrl+Shift+P). If it still doesn't appear, check the inline suggestion troubleshooting steps.
+
+Review the suggested code. Press Tab to accept it, or Escape to dismiss it.
+
+To accept only part of a suggestion:
+
+Use Ctrl+Right to accept the next word.
+Run Accept Next Line Of Inline Suggestion from the Command Palette (Ctrl+Shift+P) to accept the next line.
+When the function is complete, copy it and these calls into a browser's JavaScript console, or run them in your existing JavaScript runtime. Compare the output with the comments:
+
+
+console.log(sumNumbers([1, 2, 3])); // 6
+console.log(sumNumbers([])); // 0
+console.log(sumNumbers([-2, 5])); // 3
+If a result differs, correct the code yourself or use inline chat to describe the failing case, then repeat the checks. For changes to project code, run the relevant tests before relying on an accepted suggestion.
+
+Alternative suggestions
+For a given input, Copilot might offer more than one suggestion. Hover over the suggestion to see the toolbar, then use its next and previous controls to compare alternatives. 
+
+Generate suggestions from code comments
+Instead of relying on Copilot to provide suggestions, you can provide hints about what code you expect by using code comments. For example, you could specify a type of algorithm or concept to use (for example, ""use recursion"" or ""use a singleton pattern""), or which methods and properties to add to a class.
+
+The following example shows how to instruct Copilot to create a class in TypeScript to represent a student, providing information about methods and properties:
+
+Next edit suggestions
+When one edit leads to another, next edit suggestions help you make the related changes. For example, after you add a parameter to a function, Copilot can suggest updates to code that uses it. Suggestions can appear at your cursor or elsewhere in the file, and can change a symbol, a line, or several lines.
+
+
+To use next edit suggestions (Copilot NES), verify that 
+github.copilot.nextEditSuggestions.enabled is enabled.
+Navigate and accept edit suggestions
+Press Tab to navigate to a suggested edit. Review the proposed change, then press Tab again to accept it or Escape to dismiss it.
+
+An arrow in the gutter indicates if there is an edit suggestion available. The arrow indicates where the next edit suggestion is located, relative to your current cursor position.
+
+You can hover over the arrow to explore the edit suggestion menu, which includes keyboard shortcuts and settings configuration:
+
+Copilot NES gutter menu expanded
+
+Important
+If you are a VS Code vim extension user, please use the latest version of the extension to avoid any conflicts in keybindings with NES.
+
+Reduce distractions by edit suggestions
+By default, edit suggestions are indicated by the gutter arrow and the code changes are shown in the editor. Enable 
+editor.inlineSuggest.edits.showCollapsed
+ to keep the suggested changes collapsed until you navigate to them. Alternatively, hover over the gutter arrow and select Show Collapsed from the menu.
+Use cases for next edit suggestions
+Catching and correcting mistakes
+
+Copilot helps with simple mistakes like typos. It'll suggest fixes where letters are missing or swapped, like cont x = 5 or conts x = 5, which should've been const x = 5.
+
+NES fixing a typo from ""conts"" to ""const""
+
+Copilot can also help with more challenging mistakes in logic, like an inverted ternary expression:
+
+NES fixing a ternary logic mistake
+
+Or a comparison that should've used && instead of ||:
+
+NES fixing an if statement mistake
+
+Changing intent
+
+Copilot suggests changes to the rest of your code that match a new change in intent. For example, when changing a class from Point to Point3D, Copilot will suggest adding a z variable to the class definition. After accepting the change, Copilot NES next recommends adding z to the distance calculation:
+
+NES gif for updating Point to Point3D
+
+Refactoring
+
+Rename a variable once in a file, and Copilot will suggest updating it everywhere else. If you use a new name or naming pattern, Copilot suggests updating subsequent code similarly.
+
+Copilot NES suggesting change after updating function name
+
+Matching code style. After copy-pasting some code, Copilot will suggest how to adjust it to match the current code where the paste happened.
+
+Enable or disable inline suggestions
+You can enable or disable inline suggestions either for all languages or for specific languages only. To enable or disable inline suggestions, select the Copilot menu in the Status Bar, and then check or uncheck the options to enable or disable inline suggestions. The option to disable inline suggestions for a specific language is dependent on the language of the active editor.
+
+Screenshot of the Copilot menu in the Status Bar with Snooze and Cancel Snooze buttons.
+
+Alternatively, modify the 
+github.copilot.enable
+ setting in the Settings editor. Add an entry for each language you want to enable or disable inline suggestions for. To enable or disable inline suggestions for all languages, set the value for * to true or false.
+To temporarily disable all inline suggestions in the editor, select the Copilot menu in the Status Bar, and then select the Snooze button to increment the snooze time by five minutes. To resume inline suggestions, select the Cancel Snooze button in the Copilot menu.
+
+Alternatively, use the Snooze Inline Suggestions and Cancel Snooze Inline Suggestions commands in the Command Palette.
+
+Use inline suggestions on metered connections
+When VS Code treats your network connection as metered, GitHub Copilot does not start new automatic ghost text or next edit suggestion requests. Requests already in progress continue.
+
+You can still request a suggestion explicitly. Run the Trigger Inline Suggestion command from the Command Palette.
+
+This behavior applies only to the built-in Copilot provider. It does not change how local-only or third-party completion providers behave.
+
+Change the AI model for suggestions
+Different Large Language Models (LLMs) are trained on different types of data and might have different capabilities and strengths. Learn more about how to choose between different AI language models in VS Code.
+
+To change the language model that is used for generating ghost text suggestions in the editor:
+
+Select Configure Inline Suggestions... from the Chat menu in the VS Code title bar.
+
+Select Change Completions Model..., and then select one of the models from the list.
+
+Note
+The list of available models might vary and change over time. When no alternative models are available, the option to change the model is not available.
+
+If you are a Copilot Business or Enterprise user, your Administrator needs to enable certain models for your organization by opting in to Editor Preview Features in the Copilot policy settings on GitHub.com.
+
+Tips & tricks
+Context
+To give you relevant inline suggestions, Copilot looks at the current and open files in your editor to analyze the context and create appropriate suggestions. Having related files open in VS Code while using Copilot helps set this context and lets Copilot get a bigger picture of your project.
+
+Guide suggestions with your code
+Inline suggestions use the code around your cursor as context. Make your intent clear in the code you want to complete:
+
+Use descriptive names and comments. Name functions for the behavior they implement. Use a short module comment to explain its purpose, and focused function comments to specify inputs, expected results, or constraints that aren't clear from the name.
+Include the imports you intend to use. Existing imports help indicate the libraries and APIs that fit your project. For example, importing your project's logging library provides a more specific starting point than leaving the logging choice unspecified.
+Provide a representative example. Keep a small, correct example of the intended API or coding pattern in a related open file. This can help when working with an unfamiliar library version. Don't leave temporary sample code in production files.
+Keep patterns consistent and review the result. Suggestions can repeat mistakes in surrounding code as well as useful patterns. Check the proposed APIs, dependencies, and behavior before accepting a suggestion.
+Combine suggestions with chat and agents
+Inline suggestions are one way to work with AI, not a choice that locks you out of other approaches:
+
+For a focused edit described in your own words, use inline chat.
+
+To ask questions or work through a larger change beside your code, use the Chat view.
+
+To assign tasks and manage agent sessions across projects, use the Agents window.
+
+You can keep using inline suggestions while working with chat or agents. If you already have an agent conversation, see how to continue a supported session in another interface.
+
+Settings
+Ghost text suggestions settings
+github.copilot.enable
+ - enable or disable inline completions for all or specific languages.
+editor.inlineSuggest.fontFamily
+ - configure the font for the inline completions.
+editor.inlineSuggest.showToolbar
+ - enable or disable the toolbar that appears for inline completions.
+editor.inlineSuggest.syntaxHighlightingEnabled
+ - enable or disable syntax highlighting for inline completions.
+Next edit suggestions settings
+github.copilot.nextEditSuggestions.enabled - enable Copilot next edit suggestions (Copilot NES).
+editor.inlineSuggest.edits.allowCodeShifting
+ - configure if Copilot NES is able to shift your code to show a suggestion.
+editor.inlineSuggest.edits.renderSideBySide
+ - configure if Copilot NES can show larger suggestions side-by-side if possible, or if Copilot NES should always show larger suggestions below the relevant code.
+auto (default): show larger edit suggestions side-by-side if there is enough space in the viewport, otherwise the suggestions are shown below the relevant code.
+never: never show suggestions side-by-side, always show suggestions below the relevant code.
+github.copilot.nextEditSuggestions.fixes
+ - enable next edit suggestions based on diagnostics (squiggles). For example, missing imports.
+editor.inlineSuggest.minShowDelay
+ - Time in milliseconds to wait before showing inline suggestions. Default is 0."
+"H014","P014","Zotero","Feature Operation","Human","Creating Bibliographies
+Word Processor Integration#
+Using Microsoft Word, LibreOffice, or Google Docs? Zotero’s word processor integration allow you to add citations and bibliographies directly from your documents.
+
+Quick Copy#
+quick_start/rtf-bib_450x480.png
+
+If you just want to quickly add references to a paper, email, or blog post, Zotero’s Quick Copy is the easiest way to go. Simply select items in the center column and drag them into any text field. Zotero will automatically create a formatted bibliography for you. To copy citations instead of references, hold down Shift at the start of the drag.
+
+To configure your Quick Copy preferences, open the Zotero settings and select Export. From this tab you can do the following:
+
+Select the export format
+Set up site-specific export settings
+Choose whether you want Zotero to include HTML markup when copying
+You can also use Edit → Copy Bibliography or press Ctrl/Cmd-Shift-C to copy bibliography entries to your system clipboard and then paste them into documents. To copy citations instead of bibliography entries, use Edit → Copy Citation or Ctrl/Cmd-Shift-A.
+
+In addition to bibliographic output, Quick Copy also supports export formats such as BibTeX and RIS.
+
+Right-Click to Create Citation/Bibliography#
+To create a bibliography or a citations list in Zotero, highlight one or more items, right-click them, and select “Create Bibliography from Item(s)…”. Then select a citation style for your citation/bibliography format and choose either to create a list of Citations/Notes or a Bibliography. Then choose one of the following four ways to create your citation/bibliography:
+
+Save as RTF will save the bibliography as a rich-text file.
+Save as HTML will save the bibliography as an HTML file for viewing in a web browser. This format will also embed metadata allowing other Zotero users viewing the document to capture bibliographic information.
+Copy to Clipboard will copy the bibliography to your clipboard for pasting into any text field.
+Print will send your bibliography straight to a printer.
+RTF Scan#
+With RTF Scan, you can write in plain text, and use Zotero to finalize your citations and bibliographies in the style you want."
+"H015","P015","Inkscape","Feature Operation","Human","Creating Gradients
+Large gradient tool icon Ctrl + F1 or G
+
+Inkscape allows you to comfortably create and modify gradients on-canvas. However, it is useful to always have the Fill and Stroke dialog within reach, so you can modify the colors easily.
+
+The Gradient Tool can be activated in the tool bar. To apply a gradient to an object, you need to first select an object. Then, click-and-drag over the object with the Gradient tool.
+
+There will now appear two new handles on the object, one square, one circular, which are connected by a blue line. The square symbolizes the beginning of the gradient, and the circle its end.
+
+By default, the tool creates linear gradients with two stops (i.e. 2 handles with one color each). The color of the start stop is opaque, the color of the end stop is entirely transparent. This way, your object will look as if it is fading out.
+
+To change a gradient’s direction and position, just move the square or the circular handle with the mouse.
+
+To edit a gradient’s colors:
+
+select one handle of the gradient (circular or square) with the Gradient tool
+
+in the Fill and Stroke dialog, select the color you want, or click on a color in the palette to assign it to the selected gradient stop.
+
+To create a gradient that has more than 2 colors, you can double-click with the Gradient tool on the blue line that spans between the handles. This will create a new, diamond-shaped handle. You can now change its color. The result will immediately show on the canvas. When you move the diamond-shaped handle along the line with the mouse, the colors of the gradient will move, too.
+
+You can transform a linear gradient into a radial one by using the top row button Radial gradient icon in the Fill and Stroke dialog. You can also replace the old gradient by creating a new one with the Gradient tool. For this, the button for radial gradients in the tool controls bar must be selected.
+
+When an object has a radial gradient applied to it, the gradient is symbolized not by a straight line, but by an angle, that has a square handle in the middle, and two circular handles at the end of its arms. The length of the arms represents the diameter of the radial gradient.
+
+There can be separate gradients applied to an object’s fill and to its stroke."
+"H016","P016","VS Code","Troubleshooting","Human","Troubleshoot source control
+
+Use this article to resolve common Git problems in Visual Studio Code. Start with the symptom that matches your problem, then use the Git Output window to collect more information if the suggested fix doesn't resolve it.
+
+Git not found
+If VS Code reports 'Git not found', it can't locate a Git executable in the environment where your repository is open.
+
+Run git --version in a terminal in that environment. For a remote workspace, check the remote environment, not only your local machine.
+
+If the command isn't found, follow the Git installation prerequisites, then restart VS Code.
+
+If Git works in the terminal but not in VS Code, check the Git Output window for the executable paths it tried. If needed, set 
+git.path
+ to the full path of the Git executable, then restart VS Code.
+When detection succeeds, the Git Output window shows the Git executable and version, and the Source Control view can open your repository.
+
+A commit fails because user.name or user.email is missing
+The error 'Make sure you configure your ""user.name"" and ""user.email"" in git' means Git doesn't have the author identity needed to create a commit. Signing in to your Git hosting service doesn't configure this identity.
+
+In a terminal opened in the repository folder, check the effective values:
+
+
+git config --get user.name
+git config --get user.email
+Set any missing or incorrect values for this repository:
+
+
+git config user.name ""<your-name>""
+git config user.email ""<your-email>""
+These commands affect only the current repository. To use the same identity across repositories, follow the global configuration steps.
+
+Retry the commit. The new commit uses the configured name and email. This doesn't change existing commits.
+
+Ignored files still appear in Source Control
+Git ignore rules apply to untracked files. Adding a file to .gitignore doesn't stop Git from tracking a file that is already committed or staged.
+
+In a terminal opened in the repository folder, check whether the file is in Git's index:
+
+
+git ls-files -- ""<file>""
+If the command lists the file, Git is tracking it. If you only staged a new file, unstage it and add an ignore rule. If the file is already committed, keep it tracked or use the procedure below to stop tracking it.
+
+If the command doesn't list the file, inspect the ignore rule that applies:
+
+
+git check-ignore -v -- ""<file>""
+Correct missing or negated patterns in .gitignore. A pattern beginning with ! makes a matching file eligible for inclusion again. See the Git ignore pattern reference for pattern syntax. After a matching ignore rule applies, the untracked file no longer appears as a change.
+
+The 
+files.exclude
+ setting hides files in the Explorer. It doesn't change Git tracking or ignore rules.
+Stop tracking a file without deleting the local copy
+Use this procedure only when an already committed file should no longer be part of the repository:
+
+Caution
+Removing a tracked file from Git's index stages a deletion from the repository, not from your working folder. Committing and pushing it changes tracking for everyone. When collaborators pull the commit, Git can remove their tracked copies. Coordinate this change before sharing it. The file remains in earlier commits.
+
+Add an ignore rule for the file to .gitignore.
+
+Remove the file from Git's index while keeping your working copy:
+
+
+git rm --cached -- ""<file>""
+Review and commit .gitignore and the staged deletion when you're ready to share the tracking change.
+
+After the commit, your local file remains on disk and is ignored. To hide a file from the Explorer without changing repository tracking, use 
+files.exclude
+ instead.
+Push is rejected because the remote has new commits
+A rejection containing non-fast-forward or fetch first means the remote branch has commits that your local branch doesn't contain. Git rejects the push to avoid overwriting remote history.
+
+Fetch the remote commits and review incoming and outgoing history. Confirm that you're working on the intended branch and remote.
+
+Commit your local changes or stash unfinished work before integrating the incoming commits.
+
+Pull the remote commits, using your team's merge or rebase workflow. If conflicts occur, resolve them and complete the operation.
+
+Push again. The push can succeed once your branch includes the remote history and you have permission to update it.
+
+Caution
+Don't force push to bypass this rejection. A force push can overwrite commits that others depend on. If you intentionally rewrote shared history, agree on a recovery plan with your collaborators first.
+
+If the error instead mentions permissions or branch protection, use the next section rather than pulling repeatedly.
+
+Permission denied, read-only repository, or protected branch
+These errors have different causes. Check the Git Output window for the failing command and the full error. Run git remote -v in the repository folder to confirm that the fetch and push URLs point to the intended repository.
+
+Expand table
+Symptom	Diagnosis and action
+Authentication failed or Permission denied (publickey)	Git couldn't authenticate. For HTTPS, check the account and credentials stored by your credential helper. For SSH, check your key and agent using the SSH authentication guidance. Retry after correcting the credentials.
+The remote reports that you don't have permission to push	Your account might have read access but not write access, or Git might be using credentials for the wrong account. Update the stored credentials, request write access from a maintainer, or push a branch to a fork you own.
+The remote rejects an update to a protected branch or reports a repository rule violation	Authentication succeeded, but the host's policy blocks the update. Push your work to an allowed feature branch and open a pull request, or follow the checks required by your repository. Changing credentials or force pushing doesn't bypass these rules.
+A local path reports Permission denied or Read-only file system	Git can't write to the working folder or .git directory. Check filesystem permissions, ownership, and whether the drive is mounted read-only. Restore write access for your account before retrying.
+Retry the failed operation after correcting its cause. Successful authentication doesn't grant repository write access or override branch protection.
+
+Push, pull, or sync doesn't finish
+A Git operation that doesn't finish often indicates that Git is waiting for authentication but the credential prompt isn't visible.
+
+Open the Git Output window and check the most recent command for an authentication error.
+
+Configure a Git credential helper for your operating system.
+
+Run the operation again and complete any sign-in prompt.
+
+Git Credential Manager is the recommended credential helper for Windows, macOS, and Linux. Git for Windows includes Git Credential Manager.
+
+Git authentication prompts appear repeatedly
+If 
+git.autofetch
+ is on, background fetches can trigger repeated authentication prompts even when you haven't selected a Git action. Automatic fetching is off by default in the editor window and on by default in the Agents window.
+
+Check the Git Output window to see which command triggered the prompt. Configure a Git credential helper to store valid credentials for the remote. If you don't want background fetches, turn off 
+git.autofetch
+. This stops those fetches but doesn't fix credentials needed for manual fetch, pull, or push operations.
+
+Git actions are unavailable after initializing a repository
+Push, pull, and sync require a remote repository. Initializing a local repository doesn't create a remote. To connect to an existing hosted repository, add a remote. To create a new GitHub repository, use Publish to GitHub.
+
+After adding a remote, push your committed branch and accept the prompt to publish it if it has no upstream. The branch then has an upstream for synchronization. Local actions, such as staging and committing, don't require a remote.
+
+VS Code reports that a repository is potentially unsafe
+Git blocks operations in a repository owned by a different operating-system user. This protects you from running Git configuration or hooks from an untrusted repository.
+
+Select Manage Unsafe Repositories in the Source Control view or notification. Review the repository location before you mark it as safe. Marking a repository as safe adds its location to Git's safe.directory configuration.
+
+On Windows, this can happen when you clone a repository from an application running as administrator and later open it from an application that isn't running as administrator.
+
+VS Code doesn't detect a repository in a parent folder
+VS Code doesn't automatically open Git repositories in parent folders because doing so can expose changes outside the folder you intended to work with.
+
+When VS Code detects a repository in a parent folder, use the notification or Source Control welcome view to open it. To always open repositories in parent folders, set the 
+git.openRepositoryInParentFolders
+ setting to always.
+Open the Git Output window
+VS Code uses your machine's Git installation for source control operations. The Git Output window records the Git executable, commands, errors, timestamps, and command duration.
+
+Open the Git Output window in one of these ways:
+
+In the Source Control view, select More Actions (...) > Show Git Output.
+Run Git: Show Git Output from the Command Palette (Ctrl+Shift+P).
+Open the Output panel (Ctrl+Shift+U) and select Git from the channel list.
+Screenshot showing the Git output channel in the Output panel.
+
+Review the most recent command and error message. The first error after the command is usually more useful than later errors that result from it.
+
+Tip
+By default, the Git Output window shows standard output only when a command fails. Use the 
+git.commandsToLog
+ setting to choose commands that should always log their standard output.
+Filter and search Git logs
+Use the Output panel filters to reduce the amount of log information:
+
+Select a log level such as trace, debug, info, warning, or error. The default level is info.
+Select a category such as git or repository. Select git to focus on commands executed by Git.
+Screenshot showing log level and category filters in the Git Output window.
+
+Use the search box (Ctrl+F) to find a command, repository path, or error. The search box supports regular expressions.
+
+Screenshot showing search results in the Git Output window.
+
+Collect trace logs
+Enable trace logging when the regular Git output doesn't contain enough information:
+
+Open the Git Output window.
+
+Select the gear icon in the Output panel header.
+
+Select Trace.
+
+Screenshot showing the trace log level selected in the Git Output window.
+
+Reproduce the problem and review the new log entries.
+
+Trace logs can contain repository paths, remote URLs, branch names, and other development information. Review the output and remove sensitive information before you share it."
+"H017","P017","Audacity","Troubleshooting","Human","Error opening sound device"" or ""Error opening recording device
+These error messages ask you to check the recording or playback device settings and the Audacity project sample rate. If the message mentions ""recording device"", it means there's a problem with your Audacity, operating system or sound device recording settings. If the message mentions ""playback device"", it means there is a problem with your playback settings.
+
+There are two forms of this message:
+
+Error opening recording device - Error code -xxxx this means there is a problem with your Audacity, operating system or sound device recording settings, where xxxx is replaced by a numeric code see here for details.
+Error opening sound device ... this is a generic message that is associated with a failure to start the audio playback stream.
+These messages can suggest a problem with the drivers of the sound device, or possibly that you are asking the device to do something it cannot do. For example you will see this error if you attempt to Record to more channels than your device supports, or if you try to overdub on a device that can either record or play back but not both.
+
+The recording device message most commonly occurs on Windows when one of the sound device inputs is not properly enabled or otherwise cannot respond to Audacity's request to start recording.
+
+For details of how to fix this please see Error opening sound device."
+"H018","P018","Zotero","Troubleshooting","Human","Backing Up Your Zotero Data#
+We strongly recommend that you regularly back up your Zotero data directory. While syncing is a great way to make sure you can restore your libraries if something happens to your computer, it’s not a complete substitute for a proper backup: the Zotero servers only store the most recent version of your libraries, and it takes just a single (possibly automatic) sync to change the server copy (though some inadvertent changes can be restored from Zotero’s automatic backups).
+
+Rather than backing up just your Zotero database, we recommend using a backup utility that automatically backs up your entire hard drive to an external device on a regular basis and keeps incremental backups so that you can restore to a given version. Most modern operating systems offer such functionality (e.g., Time Machine on Macs).
+
+If you really want to back up your Zotero data specifically, locate your Zotero data, close Zotero, and copy your data directory (the entire folder, including zotero.sqlite and storage and the other subfolders) to a backup location, preferably on another storage device. As with all important data, it’s a good idea to back up your Zotero data frequently, which is why we recommend an automated full-system backup instead.
+
+Note that if you’re using “download files as needed” for file syncing, your attachment files may not all exist locally and may not be included in a backup. Zotero Storage provides reliable storage of uploaded files, so you might choose to exclude the storage folder from your backup, but if you’d like a local backup of attachments as well, you would need to use “download files at sync time” on one computer and make a backup of the data directory from that computer.
+
+Warning: You shouldn’t use export (e.g., to Zotero RDF, BibTeX, or RIS) as a backup method. Exporting and re-importing a library doesn’t produce an exact copy — it will reset Date Added/Modified times and break links to existing citations in word processor documents, along with other potential changes."
+"H019","P019","Blender","Troubleshooting","Human","Reporting a Bug
+The best way to help the Blender team to fix a bug is to report the bug using the proper process.
+
+Before Reporting
+Before reporting a bug, some basic steps should be taken to ensure that you are reporting a real issue.
+
+Ensure you have installed Blender according to the guidance in this manual under Installing Blender.
+
+Follow the steps in this Troubleshooting section first, starting with loading factory settings. Many crashes and errors may be caused by bad settings or add-ons that have not been updated to work with the newest release of Blender.
+
+Registration Required
+
+If this is your first time using one of the Blender Projects sites, you will be required to register a new Blender ID before you can file a bug report. The screen will guide you through the process.
+
+Report from within Blender
+It is recommended to initiate your bug report from within Blender. Doing so allows Blender to automatically populate a number of fields in the bug report template including your computer configuration, operating system, and specific Blender build.
+
+To initiate a bug report:
+
+Select Topbar ‣ Help ‣ Report a Bug from the menu. This will open your default web browser to the bug reporting page on blender.org with some of your information prepopulated.
+
+Give the bug a clear, easy-to-understand title - try to avoid long run-on sentences.
+
+Enter details about the steps to reproduce the bug. Bugs that are not consistently reproducible may be more difficult to track down, so provide any additional information that you can. Make sure to fill in the Short description of error and the Exact steps for others to reproduce the error sections.
+
+Attach any pictures if you feel they will help the developers understand the issue more clearly. Videos can also be attached, but please only do so if it is absolutely required to show the issue.
+
+If a crash occurs, attach a crash log as discussed below: Attaching a Crash Log.
+
+Note
+
+If Blender crashes before fully starting, this process will not work for you. In that case, you will need to manually Report on the Web.
+
+Report on the Web
+The process here is similar to reporting from within Blender, with the added step of specifying details about your computer.
+
+To initiate a bug report:
+
+Open the bug reporting template on projects.blender.org.
+
+Give the bug a clear, easy-to-understand title - try to avoid long run-on sentences.
+
+Specify details about your computer and operating system in the System Information and Blender Version sections.
+
+Enter details about the steps to reproduce the bug. Bugs that are not consistently reproducible may be more difficult to track down, so provide any additional information that you can. Make sure to fill in the Short description of error and the Exact steps for others to reproduce the error sections.
+
+Attach any pictures if you feel they will help the developers understand the issue more clearly. Videos can also be attached, but please only do so if it is absolutely required to show the issue.
+
+If a crash occurs, attach a crash log as discussed below: Attaching a Crash Log.
+
+Attaching a Crash Log
+Attaching a crash log to your bug report (in the case of a hard crash) may help the development team to identify the problem more easily. Follow the directions in Crashes to locate the text file and upload it to the bug report."
+"H020","P020","GIMP","Troubleshooting","Human","4. How to fix problems exporting images
+
+4.1.  I am exporting to a jpeg image and my transparent area turned white or black
+When exporting images, you need to be aware that most image formats have limitations. A limitation of jpeg images is, that it does not support transparency. When exporting to jpeg, GIMP fills the transparent areas with the background color, which by default is white.
+
+To fix this, you will have to choose a different image format that does support transparency, such as png or tiff.
+
+4.2.  I am exporting to a gif image and the colors changed
+When exporting images, you need to be aware that most image formats have limitations. A limitation of gif images is, that it supports a maximum of 256 colors. For animated gif, this is 256 colors per frame; however, GIMP does not support exporting each frame with a different set of 256 colors. When exporting to gif, GIMP reduces the number of colors in your image to 256 by combining more or less similar colors together. This can cause noticeable changes in your image.
+
+To fix this, you will have to choose a different image format that does support more colors; or convert your image to Indexed Mode and manually adjust any colors before exporting to gif."

@@ -1,0 +1,42 @@
+﻿ID,Form,Context
+A003,Visual Studio Code,Installing Visual Studio Code on Windows Downloading Visual Studio Code 1. Open your web brows
+A003,Visual Studio Code,Installing Visual Studio Code on Windows Downloading Visual Studio Code 1. Open your web browser. 2. Search for Visual Studio Code downl
+A003,Visual Studio Code,ading Visual Studio Code 1. Open your web browser. 2. Search for Visual Studio Code download and navigate to the official Visual Studio Code website
+A003,Visual Studio Code,rch for Visual Studio Code download and navigate to the official Visual Studio Code website. 3. Click the download button for Windows. Visual Studio
+A003,Visual Studio Code,l Studio Code website. 3. Click the download button for Windows. Visual Studio Code is also available for Linux and macOS. 4. Wait for the installer
+A003,Visual Studio Code,cOS. 4. Wait for the installer to finish downloading. Installing Visual Studio Code 1. Open the downloaded installer to launch the installation wiza
+A003,Visual Studio Code,ion location and click Next. 4. Proceed with the creation of the Visual Studio Code folder by clicking Next. 5. Select all the additional installati
+A003,Visual Studio Code,"n. 7. Once the installation is complete, click Finish. Launching Visual Studio Code A desktop shortcut is created during the installation process. V"
+A003,Visual Studio Code,e A desktop shortcut is created during the installation process. Visual Studio Code launches automatically after you click Finish. You can maximize 
+A013,Visual Studio Code,"ding with GitHub Copilot** GitHub Copilot assists with coding in Visual Studio Code by providing code completions, interactive code modifications, a"
+A013,Visual Studio Code,"Other Areas** GitHub Copilot is also available in other areas of Visual Studio Code, including the terminal. Look for the sparkle icon, which indica"
+A016,VS Code,"Troubleshooting Git Not Found in VS Code If Visual Studio Code does not recognize Git commands, verify th"
+A016,Visual Studio Code,"Troubleshooting Git Not Found in VS Code If Visual Studio Code does not recognize Git commands, verify that Git is installed on"
+A016,VS Code, again. 11. Restart your computer. 4. Verify Git Availability in VS Code After restarting your computer: 1. Open Visual Studio Code. 2. O
+A016,Visual Studio Code, Availability in VS Code After restarting your computer: 1. Open Visual Studio Code. 2. Open the terminal window. 3. Enter the following command: gi
+A016,Visual Studio Code,"rsion, Git has been successfully configured and is recognized by Visual Studio Code."
+H003,Visual Studio Code,"Download and install Visual Studio Code Install Visual Studio Code on Windows, macOS, or Linux, then ope"
+H003,Visual Studio Code,"Download and install Visual Studio Code Install Visual Studio Code on Windows, macOS, or Linux, then open the application and choos"
+H003,VS Code,n account to use the core editor. Already installed? Get to know VS Code or go directly to a hands-on starting path. Install VS Code Revi
+H003,VS Code,know VS Code or go directly to a hands-on starting path. Install VS Code Review the system requirements before installing. On a managed d
+H003,VS Code,Installer (.exe). Run the installer and follow the prompts. Open VS Code from the Start menu. User setup doesn't require administrator pe
+H003,VS Code,"ide Stable. For installation and update troubleshooting, see the VS Code FAQ. Open your code Select File > Open Folder to open an existin"
+H003,VS Code,"and usage. For other providers and access options, explore AI in VS Code. Your organization might restrict the available AI features."
+H013,VS Code,Inline suggestions from GitHub Copilot in VS Code Copy as Markdown Use inline suggestions when you want to keep wr
+H013,Visual Studio Code,ne them with chat and agents as your task changes. Prerequisites Visual Studio Code installed on your machine. Follow these steps to set up VS Code.
+H013,VS Code,dio Code installed on your machine. Follow these steps to set up VS Code. Access to a GitHub Copilot subscription. Follow these steps to 
+H013,VS Code,"uration: Copilot NES gutter menu expanded Important If you are a VS Code vim extension user, please use the latest version of the extensi"
+H013,VS Code,"mand Palette. Use inline suggestions on metered connections When VS Code treats your network connection as metered, GitHub Copilot does n"
+H013,VS Code,more about how to choose between different AI language models in VS Code. To change the language model that is used for generating ghost 
+H013,VS Code,"Select Configure Inline Suggestions... from the Chat menu in the VS Code title bar. Select Change Completions Model..., and then select o"
+H013,VS Code,and create appropriate suggestions. Having related files open in VS Code while using Copilot helps set this context and lets Copilot get 
+H016,Visual Studio Code,"ource control Use this article to resolve common Git problems in Visual Studio Code. Start with the symptom that matches your problem, then use the "
+H016,VS Code,"mation if the suggested fix doesn't resolve it. Git not found If VS Code reports 'Git not found', it can't locate a Git executable in the"
+H016,VS Code,"t found, follow the Git installation prerequisites, then restart VS Code. If Git works in the terminal but not in VS Code, check the Git "
+H016,VS Code,"s, then restart VS Code. If Git works in the terminal but not in VS Code, check the Git Output window for the executable paths it tried. "
+H016,VS Code,"et git.path to the full path of the Git executable, then restart VS Code. When detection succeeds, the Git Output window shows the Git ex"
+H016,VS Code,"actions, such as staging and committing, don't require a remote. VS Code reports that a repository is potentially unsafe Git blocks opera"
+H016,VS Code,open it from an application that isn't running as administrator. VS Code doesn't detect a repository in a parent folder VS Code doesn't a
+H016,VS Code,istrator. VS Code doesn't detect a repository in a parent folder VS Code doesn't automatically open Git repositories in parent folders be
+H016,VS Code,"xpose changes outside the folder you intended to work with. When VS Code detects a repository in a parent folder, use the notification or"
+H016,VS Code,oryInParentFolders setting to always. Open the Git Output window VS Code uses your machine's Git installation for source control operatio
